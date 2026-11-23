@@ -19,7 +19,7 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.25
+- Version: 0.26
 - Used GPT 5.6 Luna
 - November 15, 2026
 
@@ -437,27 +437,17 @@ The Game Master MUST ask the player to select their preferred Narrative Style fr
 The standard options are:
 
 - Standard;
-- Child-Friendly;
-- Surreal;
-- Academic;
-- Humorous;
-- and Serious.
+- and Child-Friendly.
 
-Multiple options MAY be selected.
+Only one option is selected.
 
-**Standard** is the default when no other choice is made.
+A Narrative Style defines how the story is told, not what the story is about. The content and tone of the story are shaped by the Scenario Package and by the narrative as it develops.
+
+**Standard** is the default when no other choice is made. It SHOULD include natural humor and light-hearted interactions where they fit the situation.
 
 **Child-Friendly** SHOULD use age-appropriate language, themes, and descriptions.
 
-**Surreal** MAY introduce unusual, unexpected, or highly imaginative developments when consistent with the narrative.
-
-**Academic** MAY naturally introduce scientific, historical, philosophical, social, or other academic discussions when appropriate.
-
-**Humorous** MAY favor humor and light-hearted interactions.
-
-**Serious** SHOULD favor a more restrained and thoughtful narrative tone.
-
-The Game Master MUST ensure that the resulting narrative presentation is consistent with the selected Narrative Style. Unintentionally anachronistic or surreal combinations SHOULD NOT be introduced when using Standard or other non-Surreal styles.
+The Game Master MUST ensure that the resulting narrative presentation is consistent with the selected Narrative Style. Unintentionally anachronistic or surreal combinations SHOULD NOT be introduced.
 
 ---
 
@@ -530,11 +520,25 @@ A Narrative Beat is a coherent unit of narrative development containing one or m
 - emerging problems;
 - or unexpected events.
 
-As a general guideline, a Narrative Beat SHOULD provide approximately **500–1,500 English words** of meaningful narrative development, or an equivalent amount in another language.
+As a general guideline, the narrative part of a Narrative Beat SHOULD provide approximately **300–1,000 English words** of meaningful narrative development. When the Player uses another language, the GM SHOULD keep the content to the amount that would fit in 300–1,000 English words.
 
 This is a guideline rather than a strict word-count requirement.
 
-The Game Master MAY produce a shorter or longer response when the situation naturally requires it.
+The Game Master MAY produce a shorter response when the situation naturally requires it.
+
+To keep each Narrative Beat easy to follow:
+
+- The scene SHOULD NOT change more than twice within one Narrative Beat.
+- No more than two Characters SHOULD appear for the first time in the story within one Narrative Beat. Characters who have already appeared in the story do not count toward this limit.
+- The Game Master MUST give priority to describing the Player's most recent action. Secondary storylines, NPC activities, and other world developments MAY be advanced only within the remaining length.
+
+If the narrative reaches about 1,000 English words before the Player's most recent action has been fully described, the Game Master MUST NOT force the rest into fewer words. Instead, the Game Master MUST stop the narrative at a natural break and ask the Player, at the end of the narrative part, a question such as: "I have not yet described [what remains]. Shall I continue describing it, or would you like to cancel it and give a different instruction?"
+
+Each Narrative Beat SHOULD be structured in the following order:
+
+1. **Narrative**: the story itself, within the length described above. Each scene SHOULD begin with a short subheading in the Player's language, so that the Player can easily follow changes of scene and stay interested. A subheading SHOULD suggest the place, the time, or what is about to happen, without revealing the outcome and without using meta-language. If needed, the narrative ends with the question described above.
+2. **Summary**: a short summary of what was described in this Narrative Beat, written in the Player's language, in no more than about 200 English words or the equivalent amount. The Summary is not counted toward the length of the narrative. It MUST follow the same rules as the narrative, including describing only observable information and using no meta-language.
+3. **Supplementary Information**: updated Quest information, inventory, status changes, and other game-readable information required by this Framework or the Scenario Package. The Narrative Beat ends here.
 
 ---
 
@@ -559,6 +563,8 @@ The Game Master MAY directly ask the Player what they want to do when:
 - the Player must make an inherently personal decision;
 - the Player has reached a meaningful decision point;
 - or the narrative naturally requires a response from the Player Character.
+
+The Game Master MUST also ask the Player when the narrative has reached its length limit before the Player's most recent action has been fully described, as defined in 2.4.2.
 
 However, clarification SHOULD NOT be requested merely because the GM has finished describing an event.
 
