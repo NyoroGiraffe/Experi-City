@@ -52,7 +52,10 @@ Spring Gamesは, 結局, 大方の予想に反して, Emerald Northがchampion�
 
 Emerald Northは, 5月5日の試合でSapphire Westに辛くも勝ち, second roundを制した.  そして4日後の5月9日に, first roundでトップとなったGarnet Eastとfinal gameで戦った. 
 
-Final gameは, 最初からEmeraldが優勢であった.  Emerald NorthがカバーするHanasaka Cityの“North”と呼ばれる地区には, Leader Chammeiが通うHanasaka Universityのほかにもいくかの大学があるが, 大学が積極的にKassenに出られそうな者を世界中から呼び集め, Fighterと掛け持ちで就学することを認めていることから, teamのFighterの層が厚くなってきていた. 
+Final gameは, 最初からEmeraldが優勢であった.  Emerald NorthがカバーするHanasaka Cityの“North”と呼ばれる地区には, Leader Chammeiが通うHanasaka Universityのほかにもいくかの高等教育機関があるが, それらが積極的にKassenに出られそうな者を世界中から呼び集め, Fighterと掛け持ちで就学することを認めていることから, teamのFighterの層が厚くなってきていた. 
+
+> 補足: 高等教育機関について
+> Experimental Citiesでは, 初等教育の6年間と中等教育の3年間の計9年間は義務教育機関であり, 市が無償ですべての子供たちに教育を施す.  その後は, いわゆる高校と大学の区別がなく, 高等教育を受けられる機関にて, いつでも, いつままでも, 自分が学びたい専門分野の知識を得られ, また研究に没頭することもできる.  従って, Hanasaka Universityもその高等教育機関の1つであるが, 入学には独自の条件を満たす必要があり, 誰もが入れるわけではないタイプである.
 
 一方のGarnet Eastは, 過去8年間に実施された16回のseason gamesで8回優勝しており, 他のteamより頭ひとつ出た最強teamである.  そのため, Emeraldにとっては全く油断できない相手であるが, King of FlameことCaptain DonがT2の最中に足首を捻挫しその後まともに戦えなかったこともEmeraldに有利に働いた. 
 

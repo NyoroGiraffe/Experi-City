@@ -125,7 +125,7 @@ Kasgaの返答が自分の疑問を解消していないため, つい改めて�
 
 “そうね, 私は縁あってKassenのお手伝いをしてるんだけど, 最強のFighterとお友達になれたらなと思ってるの.  Sacraさんは, Sapphire Sharkの妹さんだし, まだデビュー前だけど, Maruokaでの活躍も聞いてるし, きっと強いだろうなと思って, それでお声がけしたの.  でも, 何もなしで近づくのも警戒されちゃうから, 馬術を教えますってことにしたの.  まあ, そんな感じかな.  分かってくれたかしら?”
 
-Keikoは, 高校を卒業した後, Sapphire Westと提携関係にある, 隣国MotoにあるMaruoka Castleの “Maruoka Lilies”というAlliance clubで2年間, Fighterとしての修行生活を送っていた. 
+Keikoは, 18歳の誕生日を迎えた後, Sapphire Westと提携関係にある, 隣国MotoにあるMaruoka Castleの “Maruoka Lilies”というAlliance clubで2年間, Fighterとしての修行生活を送っていた. 
 
 Castle OfficeのKassenの規則では20歳以上でないとHanasakaのclubのFighterにはなれないところ, Alliance clubは18歳以上であれば入団できたため, 20歳になったらFighterになりたいと思う者は, まずはどこかのAlliance clubに入って修行を積み, その後, Hanasakaのclubに移籍することが多かった.  Keikoは, Maruoka CastleのFighterだった時にすでに頭角を現していたのだ. 
 

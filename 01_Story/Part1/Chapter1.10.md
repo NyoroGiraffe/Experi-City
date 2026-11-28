@@ -41,7 +41,7 @@ Castle Officeが主催するKassenで使うWeaponsは, 条例で規制される�
 
 “Rusty-believersが実験をやめさせようとしてKassenの暴力性を語っているのなら, 全く賛成できないです.  彼らは結局, Hanasakaを攻撃できるネタがあれば何でも良くて, 例えば, Hanasakaの野菜工場でできたトマトがまずかったら, Hanasakaはけしからん, 普通の市に戻るべきだと主張するでしょう.”
 
-Yugoより1年早くCastle Officeに就職したが高校を卒業してすぐに入ったためにメンバーの中で一番若いYoenは, Experimental Citiesをdigital dystopiaとしか考えない者の言うことなど聞く価値がないと冷たく主張した. 
+Yugoより1年早くCastle Officeに就職した, 20歳になったばかりの, EISの中で一番若いYoenは, Experimental Citiesをdigital dystopiaとしか考えないような人間の言うことなど聞く価値がないと, 冷たくとがった主張をした. 
 
 “でも, 我々ができるのは, 事業者への検査とか, ふ, 不要なEquipmentの買い取りぐらいですよね.  そ, それ以上のことは, 警察に任せるしか...”
 

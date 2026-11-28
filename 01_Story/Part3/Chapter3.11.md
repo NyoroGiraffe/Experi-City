@@ -145,7 +145,7 @@ Keikoは, もちろんこの試合で, Donを, Team Matchの中でduelが生じ�
 
 細身で180センチを超える背丈があり, いつも笑顔を絶やさない人懐こい彼の名前はAres.  後にKeikoから最高のライバルと評され, 彼女と何度も名勝負を見せることになる彼は, この時は, この春にGarnetに入団したばかりの新人であった. 
 
-とはいえ彼はすでに注目されたFighterだった.  高校を卒業した後, Keikoと同様, Alliance clubで2年間修業していたのだが, Topaz Southと提携関係にあるWakayama CastleのWakayama Oceansに所属していたものの, Topazにはそのまま移籍せず, 一旦, 退団してフリーになり, Chammeiと同様, Keikoと戦いたいためSapphire Westには入らず, Fighterの育成に定評がある, DonがいるGarnet Eastに入りたいと思って門戸をたたいたのであった. 
+とはいえ彼はすでに注目されたFighterだった.  18歳になった後, Keikoと同様, Alliance clubで2年間修業していたのだが, Topaz Southと提携関係にあるWakayama CastleのWakayama Oceansに所属していたものの, Topazにはそのまま移籍せず, 一旦, 退団してフリーになり, Chammeiと同様, Keikoと戦いたいためSapphire Westには入らず, Fighterの育成に定評がある, DonがいるGarnet Eastに入りたいと思って門戸をたたいたのであった. 
 
 そしてGarnetとしても, AresがAlliance clubに所属していた時に十分な戦果を上げ, 新人だった時のKeikoを彷彿させると評されるほど, その実力を期待されていたため, 大歓迎であった. 
 
