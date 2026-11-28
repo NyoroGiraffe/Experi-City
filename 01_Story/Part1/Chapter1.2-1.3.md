@@ -41,7 +41,7 @@ Juliaが"ちょっとした小手調べ"にすぎないと考えた, “Vulcan�
 Kassenは, Hanasakaを含む島々一帯においてかつて実在していた武装集団の戦いをモチーフにはしているが, その歴史や伝統を世界の人にアピールする気はさらさらなく, あくまで社会的実験の1つとして新しく作り出されたスポーツであり, WeaponsもOutfitsも史実に基づき正確に再現されたものでは全くなく, 用語は, 基本的に英語であった. 
 
 >補足: "Weapons"や"Outfits"について
->詳細は, [Kassen](../../03_WorldBuilding/Kassen.md)を参照ください.
+>― 詳細は, [Kassen](../../03_WorldBuilding/Kassen.md)を参照ください.
 
 つまりKassenは, 世界中からやって来た様々な顔や体格のFighterたちが所定のルールに従ってみんなで行動できるようデザインされ運営されているスポーツであり, その武装集団が唱えていた精神論を勉強する必要もなく, また彼らがいた島国の出身者だからといって有利なことは何もなかった.
 
@@ -64,7 +64,7 @@ HanasakaでのKassenの人気とともに, “Moto”の各地にも自然発生
 Alliance clubは, Hanasaka CityでのKassenの試合には参加できないが, 市外において, ほかのAlliance clubと試合をおこなう (その試合を“Inter-Alliance game”という.) ことができ, その時に提携先のHanasakaのclubからFighterの派遣を受けることができる.  Keikoも, Sapphire WestとHimeji Egretsとの協業契約に基づき参加したのだ.
 
 >補足: 提携契約について
->逆に, Alliance clubの有能なFighterは提携先のHanasakaのclubが独占的にスカウトできる.  そのほかにも契約では諸々の取り決めがなされるが, あくまで両当事者の地位は対等で, いずれも1年ごとに契約を継続するか破棄するか選択できる.
+>― 逆に, Alliance clubの有能なFighterは提携先のHanasakaのclubが独占的にスカウトできる.  そのほかにも契約では諸々の取り決めがなされるが, あくまで両当事者の地位は対等で, いずれも1年ごとに契約を継続するか破棄するか選択できる.
 
 ### Scene 1.2.2: 
 
@@ -157,7 +157,7 @@ Keikoがジュースを買いに病室を出る前に, 彼女を担当してい�
 Sapphire WestのFighter Keikoが病院内で経験した出来事については, 30分後にはCastle Officeの“Green House”と呼ばれている事務所に, 外出先から戻ったばかりの, Directorの1人であるMonicaに報告されていた.
 
 >補足: Green Houseについて
->Castle OfficeはCastle Park内に複数の事務所を持ち, Lily Bridgeの近くにある木造2階建ての建物をmain officeと位置づけ, 緑色系の屋根を持つことからそこを“Green House”と呼んでいた.
+>― Castle OfficeはCastle Park内に複数の事務所を持ち, Lily Bridgeの近くにある木造2階建ての建物をmain officeと位置づけ, 緑色系の屋根を持つことからそこを“Green House”と呼んでいた.
 
 *“いやぁ, 危ないところだった.  病院に協力員を忍び込ませてFighter Keikoに毒薬を飲まそうとは, 敵もいきなり思い切ったことを仕掛けてきたものね...”*
 
@@ -200,7 +200,7 @@ Floraは, それぞれのExperimental Cityの立法, 行政, 司法を含めた,
 JuliaはMonicaの助言を踏まえて,  “例えば, Experi-Citiesの実験に反対する市外の‘Rusty-believers’との対立とか, Hanasakaの今の市長の考えに賛同する者とそうではない者との対立とかですか?”と例を示してみた. 
 
 >補足: Rusty-believersについて
->“Rusty-believers”は, Experimental Citiesの市民の視点での言葉で, 機械が人間社会を実質的に運営している事実をいつまでも受け入れられず, 自分たちの実験を妨害しようとする, 古臭い思想に捕らわれた厄介者を意味している.
+>― “Rusty-believers”は, Experimental Citiesの市民の視点での言葉で, 機械が人間社会を実質的に運営している事実をいつまでも受け入れられず, 自分たちの実験を妨害しようとする, 古臭い思想に捕らわれた厄介者を意味している.
 
 “そうね.  その2つは, ごちゃ混ぜにしてかき乱してくるでしょうね.  それに, 政治の話だけじゃなくて, 我々のKassen communityの課題のようなものまでネタにされて, 揺さぶりをかけてくる可能性もあるから注意してほしいの.  市民たちにとって大きなイベントであるKassenの試合に, 敵が目をつけないはずはないからね.”
 
@@ -263,7 +263,7 @@ Hanasakaに敵対的なAIによって自分たちも標的の1つになってい
 彼女は, すべてのExperimental Citiesの市民が従うべき基本道理であり, また大事にすべき価値観を示した“Philosophy”や, それに基づきKassenに込められた思いや施策をよく理解し, Fighterのみならず, ファンやcommunityの人たちに, その意義を明るく優しく示していた.  ゆえに彼女は, Kassen communityの多くの人から敬愛され, community内で多少の不和が生じても, 彼女の前では恰好の悪いことができず自制が働き, 決定的な対立や紛争には発展せず, 組織の集合体を健全に束ねる機能を果たしていたのであった. 
 
 >補足: “Philosophy”について
->正式には“Philosophy of the Experimental Cities”といい, Experimental Citiesにおいて, 最上位の規範に位置づけられる.
+>― 正式には“Philosophy of the Experimental Cities”といい, Experimental Citiesにおいて, 最上位の規範に位置づけられる.
 
 ところが, Experimental Citiesの取り組みに強く反対する者たち, すなわちRusty-believersからは, その模範的存在であるKasgaは, とても分かりやすい憎悪や批判の対象になり始め, 悪魔のボスに見えていた. 
 
@@ -284,7 +284,7 @@ Hanasaka CastleのOuter Moatの最北端から500メートル余りさらに北�
 その中の, 大した特徴もなく, ぼんやりしながら歩いていると見過ごしてしまいそうな, ある雑居ビルの2階と3階を借り受けて, Kassenに使うEquipmentの装飾を専門に請け負うworkshop “Nemophila”が, 表に大きな看板を掲げることもなくひっそりと営業していた. 
 
 >補足: Workshopについて
->Equipmentの製造, 装飾, 修理などをおこなう事業者のうち, EquipmentをFighterやteamの注文に応じてカスタマイズする事業者は, “Equipment workshop”または単に“workshop”と呼ばれる.
+>― Equipmentの製造, 装飾, 修理などをおこなう事業者のうち, EquipmentをFighterやteamの注文に応じてカスタマイズする事業者は, “Equipment workshop”または単に“workshop”と呼ばれる.
 
 Kassenの試合に使うWeaponsやOutfitsは, すべてCastle Officeが定めるEquipmentの規格に則って作られ, これらの大きさや形はもちろん材質や耐久性, さらにそれらに組み込まれる電子機器の仕様も規格で決められている. 
 
@@ -339,7 +339,7 @@ Lerhiは部屋に入るなり自分が携帯するNexus Unitを右手に持っ�
 Lerhiは黙ってうなずいた.  Nemophilaは, HanasakaのCity Officeの部局の1つであるPolice Departmentの許可を得たうえで, 本物の刀剣の製造と販売もおこなっていたのだ. 
 
 >補足: City Officeの組織構成について
->City Officeは, 市長の下, Finance Department, Police Department, Emergency Services Department, Health Department, Education Departmentなどの複数の部局から構成される行政機関である.  Police Departmentは略して“PD”と呼ばれることも多い.  単に警察と呼ばれることももちろん多い.
+>― City Officeは, 市長の下, Finance Department, Police Department, Emergency Services Department, Health Department, Education Departmentなどの複数の部局から構成される行政機関である.  Police Departmentは略して“PD”と呼ばれることも多い.  単に警察と呼ばれることももちろん多い.
 
 “Swordを8本, お願いしたい.”
 
