@@ -48,7 +48,7 @@ Sapphire WestのVice-Leader Falconは, FAS (Flag Attacker Squad) の一員とし
 First roundとsecond roundの合計勝ち数は, Garnet Eastはsecond roundではまだ勝ち星がなく3のままで, 獲得したDefense AreaはOuter moatの外縁の“Area-L”, “Area-3”, “Area-I”であった.  一方, Sapphire Westも同じく勝ち数3で, そのうちsecond roundで1勝しているので, Defense Areaは“Area-C”, “Area-9”に加えてOuter Defense Zoneの“Western-section”を取得していた. 
 
 >補足: Defense Areaの取り方について(1)
->First roundでは城の外縁の8つのAreaからしか選べず, それらすべてがどこかのclubに選択されれば, Outer Defense Zoneの4つのsectionのいずれかを選べるようになる.
+>― First roundでは城の外縁の8つのAreaからしか選べず, それらすべてがどこかのclubに選択されれば, Outer Defense Zoneの4つのsectionのいずれかを選べるようになる.
 
 また, 前日の3日にAutumn Gamesの全試合を終了したTopaz Southも同じく勝ち数3で, Defense Areaは“Area-M”, “Area-6”に加えてOuter Defense Zoneの“Southern-section”を取り, 同じく全試合終了済みのEmerald Northはsecond roundで勝ち星を2つ取り, “Area-12”とOuter Defense Zoneの“Northern-section”を押さえていた. 
 
@@ -63,7 +63,7 @@ KassenをDefense Areaの争奪戦として再定義した目的は, 何もFighte
 そうなると最も取りたいのはやはり名実ともに満足できる, Main Keep Areaであろう.  今は焼失しているが城の象徴であるCastle Keepがあるうえ, Palaceもあるので多くの観光客が集まってくるのは間違いなく, ここが最も効果を期待できる. 
 
 >補足: Defense Areaの取り方について(2)
->人流を考えると, 外縁からOuter Moatを渡ってOuter Defense Zoneに入る橋があるArea-L, Area-I, Area-C, Area-Mと, あるいはそこからInner Moatを渡ってMain Keep Areaに入る橋があるSouthern-sectionとNorthern-sectionも経済的に魅力的なエリアであった. 
+>― 人流を考えると, 外縁からOuter Moatを渡ってOuter Defense Zoneに入る橋があるArea-L, Area-I, Area-C, Area-Mと, あるいはそこからInner Moatを渡ってMain Keep Areaに入る橋があるSouthern-sectionとNorthern-sectionも経済的に魅力的なエリアであった. 
 
 もっとも, 試合の順番や勝敗によって, 取りたいところを思いどおりに取れるわけではなく, またclubごとにどこを押さえたいか趣向が異なるため, 獲得したDefense Areaは, 閉会式から10日間に限り, clubの間で交換したり切り売りしたりすることもできるようにしていた.
 

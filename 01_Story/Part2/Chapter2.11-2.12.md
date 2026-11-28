@@ -62,7 +62,7 @@ Kasga Wisteria, the Unifier”
 しかし後にCastle Officeから来た事務連絡では, fieldに入るFighterの数は1 clubで10人までに絞るよう要請があったため, Hanasakaに誰を派遣するかで大もめになるのは必至であった. 
 
 >補足: Kasgaのメッセージの非代替性について
->Castle OfficeがKasgaの名で出すデジタルの書簡はすべてブロックチェーン技術を使った“NFT” (非代替性トークン) が付けられている.  それによって, そのデータは真正性を担保され, またそれだけで財産的価値がある.
+>― Castle OfficeがKasgaの名で出すデジタルの書簡はすべてブロックチェーン技術を使った“NFT” (非代替性トークン) が付けられている.  それによって, そのデータは真正性を担保され, またそれだけで財産的価値がある.
 
 7月8日, 小雨がぱらつく中, HanasakaのclubはKasgaの参集命令に応じて各々の拠点からHanasaka Arenaに向かっていた.  また今回は, 市外にある16のAlliance clubにもKasgaの名で参陣の依頼書が出され, もちろんすべてのclubが今こそ我らの名を上げんと快諾し一番乗りを目指せとHanasakaに集まって来ていた. 
 
@@ -331,7 +331,7 @@ Director Prishaは, 東側スタンドにあるKassen Representative Councilの�
 *"Harunaさん, 私は..., あなたを守り切れなかったことを今でも悔やんでいます.  だから, 次は絶対に失いません.  Kasgaさんは我々が必ずお守りします.  どうか, Hanasakaの守り神よ, 天国で優しく私たちを見守ってください.”
 
 >補足: CCPについて
->"CCP”は, Castle Officeの人たちが使っていた用語で, Floraの攻撃力と防御力の合計値を意味する.  正式にはCombined Combat Powerという.
+>― "CCP”は, Castle Officeの人たちが使っていた用語で, Floraの攻撃力と防御力の合計値を意味する.  正式にはCombined Combat Powerという.
 
 ---
 <a id="chapter2.12"></a>
@@ -403,7 +403,7 @@ Season gamesでfirst roundとsecond roundとあるうち, firstのほうは“tr
 つまり, firstとsecondの両roundの計12試合を通して, まずOuter Moatの外縁の8区画, すなわち, Outer Moatの北東にかかる“Lily Bridge”, 南東にかかる“Iris Bridge”, 南西にかかる“Cosmos Bridge”, 北西にかかる“Magnolia Bridge”の, 4つの橋とその周辺を含む計4つのエリアと, それぞれの橋の間の計4つのエリアを, 1勝するごとに1か所ずつ取っていき, 次にその内側のOuter Defense Zoneを構成する, “Eastern-section”, “Southern-section”, “Western-section”, “Northern-section”の4区画を, 同じように1勝ごとに1か所ずつ取ることとした. 
 
 >補足: Defense Areaの呼び方について
->Outer Moatの外縁の4つの橋とその周辺の区画を, 橋の名前の頭文字を取ってそれぞれ, Area-L, Area-I, Area-C, Area-Mと呼ぶ.  そしてそれぞれの橋の間については, 北を上に見たときに, 時計の針で, 3時, 6時, 9時, 12時の方向にあることから, Arae-3, Area-6, Area-9, Area-12と呼ぶ.  従ってArea-12から時計回りに, Area-L, Area-3, Area-I, Area-6, Area-C, Area-9, Area-Mの, 8つのDefense Areaがある.
+>― Outer Moatの外縁の4つの橋とその周辺の区画を, 橋の名前の頭文字を取ってそれぞれ, Area-L, Area-I, Area-C, Area-Mと呼ぶ.  そしてそれぞれの橋の間については, 北を上に見たときに, 時計の針で, 3時, 6時, 9時, 12時の方向にあることから, Arae-3, Area-6, Area-9, Area-12と呼ぶ.  従ってArea-12から時計回りに, Area-L, Area-3, Area-I, Area-6, Area-C, Area-9, Area-Mの, 8つのDefense Areaがある.
 
 もちろん実際にseason gamesの後, その取得したDefense Areaを次のseason gamesが始まるまでの間, そのclubのFighterたちが警護をになうことにする.  ただ実務上は, Castle Guardiansの人間の警備員や, 犬に似た陸上の中型の多目的ロボット“mech-dog”や監視用の飛行ロボット“mech-dragonfly”などが警備業務をおこなうため, Fighterたちは時々, そこに現れて観光客相手のパフォーマンスとして警護をしているっぽいことをするぐらいと考えられていた. 
 
@@ -508,7 +508,7 @@ Akioのたどたどしい説明を補ったのはResilinであった. 
 “さすがAkioさん.  私も同じような疑問を持っていました.  人間が武器を持って, 人間だけで戦う時代は終わりました.  戦争であれ, 警察と犯罪組織の戦いであれ, ギャングどうしの争いであれ, まずは‘Enhancers’で自分を強化するのは当たり前で, しかも‘mech-animals’を引き連れて, 人間とmech-animalsがパーティーを組んで戦うのも当たり前になってきました.  だから, Fighterの皆さんが, 本気でKasgaさんや城を守りたいと考えているのなら, そういう戦い方ができることが必須です.”
 
 >補足: Mech-animalsについて
->“Mech-animals”とは, mech-horse, mech-dog, mech-hawk, mech-dragonfly等, 鳥や昆虫を含めた動物たちを模して造られたロボットの総称である.
+>― “Mech-animals”とは, mech-horse, mech-dog, mech-hawk, mech-dragonfly等, 鳥や昆虫を含めた動物たちを模して造られたロボットの総称である.
 
 “ちょっと待って, Resilinさん.  現代の戦い方がそうなのは分かりますけど, それは警察の仕事でしょ?  なぜ民間人のFighterたちが本気でそんなことをしないといけないのですか?  彼らは, 確かに自分たちが彼女と城を守ると言っていますが, それは単にそういう振る舞いをするだけのことじゃないのですか?”
 
@@ -526,8 +526,8 @@ Hanasaka Cityには議会がなく, 市民から寄せられる膨大な要望�
 
 Hanasaka市民は, 人間以上に人間を知り尽くしているFloraの判断とそれと連動している情報システム群による運営を全面的に信用している.  そして, たびたび有権者を失望させる人間の議員やたびたび人々を恐怖に陥れる独裁者によって制定される法律や指令など, うさん臭くて従えないというのが彼らの一般的な感覚なのである. 
 
->補足: FloraとPolitisなどの情報システムの関係
-> PolitisなどExperimental Citiesの情報システムで処理される作業のうち, 非定型的な課題が発生したときのそれに対する判断は, 中枢頭脳であるFloraによっておこなわれる.  Floraは, 市の様々な課題を俯瞰し, システム間で矛盾した意思表示がなされないよう調整している. 
+>補足: FloraとPolitisなどの情報システムの関係について
+> ― PolitisなどExperimental Citiesの情報システムで処理される作業のうち, 非定型的な課題が発生したときのそれに対する判断は, 中枢頭脳であるFloraによっておこなわれる.  Floraは, 市の様々な課題を俯瞰し, システム間で矛盾した意思表示がなされないよう調整している. 
 
 ちなみに, Hanasaka Cityには人間の裁判官が裁く裁判所も存在しない.  “Themis”という裁判システムが対立する両者の意見を踏まえて判決を言い渡す. 
 

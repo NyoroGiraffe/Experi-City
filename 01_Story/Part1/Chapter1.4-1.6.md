@@ -85,7 +85,7 @@ Experimental Citiesは, 実験の趣旨を理解し, 少なくともその趣旨
 Kasgaは, ぜひと言って芝生の端に引き下がり, Keikoは急いで, 足元に置いていたspearの“blade”を包んでいる布製のカバーを外し, 左手を前にして両手でshaftの中央よりやや後ろを握り締め, “spear-head”から“butt-end”まで2メートル20センチあるKassen仕様のspearをゆっくり水平に倒し, 右足を後ろに引き, 腰をやや落とし, spear-headをわずかに上に向けた状態で中段の構えをとった. 
 
 >補足: spearについて
->Spearは, 相手に接触させ打撃を与える“blade”の部分と, 手で操縦する“shaft”の部分に大きく分かれ, bladeの先端を“spear-head”または“edge”といい, spear-headとは反対側のshaftの端を“butt-end”という.
+>― Spearは, 相手に接触させ打撃を与える“blade”の部分と, 手で操縦する“shaft”の部分に大きく分かれ, bladeの先端を“spear-head”または“edge”といい, spear-headとは反対側のshaftの端を“butt-end”という.
 
 そして, 一息入れた後, “えい!”の掛け声と同時に, 真正面に想定する相手の胸の辺りに目がけてspearを突き出し, 瞬く間に引いた. 
 
@@ -204,7 +204,7 @@ Flora”
 そのため, 今日これから会う人物がその該当者ではないと思える要素があることを期待した.  さらに言えば, この4条件を満たす人はいないほうが良いと思って, その架空の封筒を再びバッグの中に戻した.
 
 >補足: AR view上でのデータの出し入れについて
->Kasgaが持っていた封筒は架空の電子的なものであるため, 彼女が持っている, 物理的に存在しているショルダーバッグに入れるという行為をしなくても, Nexus Unitもしくは情報システム側に保管することはできる.  しかしバッグから出す, あるいは入れるという動作を通して, データの出し入れをするほうが直感的に分かりやすい人もいるため, AR view上でそうした処理ができるようになっており, 彼女もそういう行動をとっている.
+>― Kasgaが持っていた封筒は架空の電子的なものであるため, 彼女が持っている, 物理的に存在しているショルダーバッグに入れるという行為をしなくても, Nexus Unitもしくは情報システム側に保管することはできる.  しかしバッグから出す, あるいは入れるという動作を通して, データの出し入れをするほうが直感的に分かりやすい人もいるため, AR view上でそうした処理ができるようになっており, 彼女もそういう行動をとっている.
 
 ### Scene 1.4.4: 
 
@@ -432,7 +432,7 @@ Spring Gamesの10日目の4月24日, この日は14時から, first roundの最�
 彼らはその日の未明に起きたHanasaka Cityのヘッドライン・ニュース, つまり, Hanasaka Castleの“Main Keep Area”に建っていたみやげ屋の店舗と, 4人のスターFighter, すわわち, Garnet Eastの“King of Flame”, Sapphire Westの“Sapphire Comet”, Emerald Northの“Emerald Angel”, そしてTopaz Southの“Elegant Lightning”の自宅で不審火があったことを話題にしていた. 
 
 >補足: “Main Keep Area”について
->“Main Keep Area”とは, Castle Keepや城主の邸宅であった“Palace”などが建つ城の中枢部分を指し, 単に“Keep Area”という場合もある.  Hanasaka Castleのそれはおおよそ正五角形で, それを取り囲むのが“Inner Moat”である.
+>― “Main Keep Area”とは, Castle Keepや城主の邸宅であった“Palace”などが建つ城の中枢部分を指し, 単に“Keep Area”という場合もある.  Hanasaka Castleのそれはおおよそ正五角形で, それを取り囲むのが“Inner Moat”である.
 
 幸い死傷者はなく, また各Fighterの自宅についてはボヤ程度であったものの, この放火はKassenあるいはHanasaka Cityに対する警告と考えざるを得ないと考えたYugoは, “やはりExperi-Citiesに反対する者の犯行だと思いませんか?”と, Polinaに聞いてみた. 
 

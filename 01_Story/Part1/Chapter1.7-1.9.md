@@ -54,7 +54,7 @@ Chammeiは, smart glassesを外して, 特等席の正面に見えるCastle keep
 まずは, 南東側のコーナーにある出入口からTopaz Southがfieldに入ってきた.  Captainに続いて, Vice-CaptainのAbilioとLeaderのNelioの兄弟が, “mech-horse”と呼ばれる, 人や貨物の運搬に使用される動物の馬に似せたロボットに乗って現れると, 歓声がさらに大きくなった.
 
 >補足: 動物に似たロボットについて
->この物語で出てくる動物型のロボットの種類や詳細は, [Technologies](../../03_WorldBuilding/Technologies.md)を参照ください.
+>― この物語で出てくる動物型のロボットの種類や詳細は, [Technologies](../../03_WorldBuilding/Technologies.md)を参照ください.
 
 “TopazのFighterは, 思ったより黒っぽいOutfitsを着ているんだね.”
 
@@ -67,7 +67,7 @@ Torso (torso protector) は, KassenのEquipmentの規格によってその形が
 Fighterたちが着用するTorsoは, 表面が滑らかであった.  表面がでこぼこだとWeaponsなどが当たった時に正しく反応しない恐れがあるためである.  他方, UnifierのKasgaが着用するものは, 彼女自身は戦う必要がないため, 中世の時代にHanasakaの辺りの島々で使われていたよろいと同様に, 表面に細かいうろこ状の切り込みを入れた, 見た目が美しいものであった. 
 
 > 補足: Outfitsの表面について
-> その島国でかつて使われていたよろいは, 長さ５センチから７センチ程度の縦長の革や鉄でできた, 穴の開いた四角いうろこ状の部品をふんだんに使い, それらに丈夫なひもを通してつなげ, 着る人の体形に合わせて作られていた. 
+> ― その島国でかつて使われていたよろいは, 長さ５センチから７センチ程度の縦長の革や鉄でできた, 穴の開いた四角いうろこ状の部品をふんだんに使い, それらに丈夫なひもを通してつなげ, 着る人の体形に合わせて作られていた. 
 > しかしながら, この小さい部品を数多く使うのは制作に時間がかかるため, 戦乱に明け暮れる中世の時代になり, よろいを大量に効率的に作る必要性が出てくると, 胴の部分は, そうした部品を使わず, 幅の広い革や鉄の何枚かの板を組み合わせて作るようになった.  
 > そしてそうした量産型には, 板の表面を滑らかにしているものと, 板の表面にうろこ状の切り込みを入れて, それ以前に使われていたその小さな部品を組み合わせたかのように見せるものが作られるようになった.
 > KassenのFighterたちが着用するTorsoは前者であり, UnifierのKasgaが着用するものは後者である. 
@@ -85,7 +85,7 @@ Fighterたちが着用するTorsoは, 表面が滑らかであった.  表面�
 彼らが言っている‘馬’は, 動物の馬ではない.  人間たちが予測不能に激しく動き回るKassenの試合の中で動物の馬を使役するのは馬に過度なストレスを与え, 動物愛護の観点から好ましくないと考えられていたからだ.  それにそもそもHanasaka Cityでは動物を働かせることを, 原則, 禁止していた.  そのためKassenでは, 人間が乗れる四足歩行の, ロバほどの大きさの運搬ロボット“mech-horse” を使っているのである. 
 
 >補足: mech-horseについて
->このmech-horseはKassenのために作られたものではなく, 自転車よりも安定性のある乗り物としてHanasakaでは警察官も路上で使うことがあり, 免許があれば一般市民も使うことができる.  Hanasakaの中では動物の馬はめったに見ないため, 普通は“馬”と言えばmech-horseを指す.
+>― このmech-horseはKassenのために作られたものではなく, 自転車よりも安定性のある乗り物としてHanasakaでは警察官も路上で使うことがあり, 免許があれば一般市民も使うことができる.  Hanasakaの中では動物の馬はめったに見ないため, 普通は“馬”と言えばmech-horseを指す.
 
 Kassenの試合において, mech-horseは同時に11機まで使用でき, Captain, Vice-Captain, Squad Leader, そして各teamに5人いるBow Fighterは乗ることができる.  またmech-horseは, 乗れない者も含めて, 任意の地点に動かしたり, 並走させたりして, 相手の攻撃から守る盾として使うこともできる. 
 
@@ -218,7 +218,7 @@ Biliusは, いすに座って休憩をとっていたKeikoが試合中に顔に�
 基本的に, 使用言語が異なる者どうしで, smart glassesやsmart gogglesを付けずに, 相手が不得意な言語で会話することは失礼だとHanasakaでは考えられていたため, Keikoは慌てて手元に置いてあったsmart gogglesを着けた. 
 
 >補足: Smart gogglesについて
->Smart gogglesは, 身体を激しく動かす場合や, 面積がより広い視界でたくさんの情報を得たい場合にsmart glassesの代わりに装着するもので, KassenのFighterたちも試合中に使用している.
+>― Smart gogglesは, 身体を激しく動かす場合や, 面積がより広い視界でたくさんの情報を得たい場合にsmart glassesの代わりに装着するもので, KassenのFighterたちも試合中に使用している.
 
 “まあ, 気にせんでええから.  とにかくfirst-halfは負けんかったらいい.  引き分けで上等や.”
 
@@ -245,7 +245,7 @@ First-halfとsecond-halfのいずれも, 最初のTeam Match, すなわちT1ま�
 そのうえで, loungeでしばらく体を休めて水分等を補給できるのだが, Representative Match (“Shoot-off”または“Singles Match”) はこの15分の間におこなわれる.  従って, それに出るFighter (Shoot-offは5人) は, Equipment Resetを真っ先に受けてすぐにfieldに出て, それが終わった後にやっと休憩ができるのである.
 
 >補足: Equipment Resetについて
->Singles Matchが終わった後, それに出場したFighterは再びEquipment Resetをしてもらうため, その後のわずかな時間しか休めず, 体力を十分回復できないまま次のTeam Matchに入らざるを得なかった.  もっとも, すべてのFighterに対するEquipment Resetが完了しない間は次のTeam Matchは始まらない.
+>― Singles Matchが終わった後, それに出場したFighterは再びEquipment Resetをしてもらうため, その後のわずかな時間しか休めず, 体力を十分回復できないまま次のTeam Matchに入らざるを得なかった.  もっとも, すべてのFighterに対するEquipment Resetが完了しない間は次のTeam Matchは始まらない.
 
 Biliusたちが束の間の貴重な休憩をとった後, first-halfの2回目のTeam Match (T2)が始まった. 
 
@@ -374,7 +374,7 @@ Kassenでは人間のumpireはいない.  Hanasakaの人たちは, 人間には
 さらに, battle areaの5メートルほど上空を16機の“mech-dragonfly”と呼ばれる, トンボに似た小型の飛行監視ロボットが上からFighterたちの行動を見張っている. 
 
 >補足: Mech-dragonflyについて
->Mech-dragonflyは, 羽ばたいて飛行するタイプのものもあるが, Kassenで使われているのは, 羽の形をしたフレームの先に空気を下に押し出す小さなプロペラがあり, それで揚力を得ているタイプである.
+>― Mech-dragonflyは, 羽ばたいて飛行するタイプのものもあるが, Kassenで使われているのは, 羽の形をしたフレームの先に空気を下に押し出す小さなプロペラがあり, それで揚力を得ているタイプである.
 
 “Representative Match 2.  Topaz South, Vice-Captain Abilio.  そしてSapphire West, Leader Keiko.  Mech-horseなし.  使用するWeapons, spearとsword.”
 
@@ -447,7 +447,7 @@ Arm-guardを2回打たれたのは, KeikoがAbilioに2分間攻めさせるた�
 Keikoはswordをscabbardに納め, 再び2人がcenter-lineを挟んでspearを構えて, にらみ合いが始まった.  Swordで奇襲されたAbilioに対しては, 先ほどのように仕掛けにくい.  観客が見守る中, smart gogglesのAR viewのトップに表示された残り時間は1分と数秒になっていた. 
 
 >補足: 試合時間の確認について
->Umpireであるmech-giraffeが持つ時計の進行は, そのまま同期してArena内の電光掲示板や各FighterのAR viewに映し出されるのでFighterたちも正確な時間が把握できる.
+>― Umpireであるmech-giraffeが持つ時計の進行は, そのまま同期してArena内の電光掲示板や各FighterのAR viewに映し出されるのでFighterたちも正確な時間が把握できる.
 
 もうあまり時間がなかった.  それにこの日は気温が高く, 2人とも体力を消耗しており, 早く決着をつけたいと考えていた. 
 
