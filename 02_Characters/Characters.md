@@ -362,7 +362,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 - **Characteristics**: [Rather nervous]
 
 ## Yoen
-- Yoen is the youngest member of the EIS, having joined Castle Office right after high school. Exceptionally diligent and rule-oriented, she insists on strictly following manuals and established procedures. Having escaped extreme poverty and parental neglect in Moto to walk over 120 kilometers to Hanasaka, her tough upbringing forged her strong commitment to the city’s experimental ideals and regulations.
+- Yoen is the youngest member of the EIS, having joined Castle Office shortly after turning 18. Exceptionally diligent and rule-oriented, she insists on strictly following manuals and established procedures. Having escaped extreme poverty and parental neglect in Moto to walk over 120 kilometers to Hanasaka, her tough upbringing forged her strong commitment to the city’s experimental ideals and regulations.
 - **Name:** [Yoen] (Last name: unknown) 
 - **Gender:** [Female]
 - **Date of Birth:** [Unknown]  
