@@ -28,7 +28,7 @@ Smart Glasses provide an augmented reality interface for both visual and audio i
 
 ### Micro-Chips
 
-Most adult citizens carry Micro-Chips implanted in both hands. These chips provide secure personal identification and allow seamless interaction with public systems. They help verify identity, support access control, and enable fast and reliable system authentication.
+All citizens aged 18 and older carry Micro-Chips implanted in both hands. These chips provide secure personal identification and allow seamless interaction with public systems. They help verify identity, support access control, and enable fast and reliable system authentication.
 
 → [Gadgets and Small Items used in Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html)
 
