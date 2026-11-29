@@ -10,7 +10,7 @@ tags:
 
 ## Abstract
 
-In Experimental Cities, UBI allows citizens to work, create, and contribute without making survival their main concern. Society values personal growth, cooperation, creative expression, and Narrative Happiness rather than wealth or inherited status. Competition remains, but it is mainly voluntary. Citizens build their identities through present actions and relationships, while new forms of leadership can emerge from trust, ability, and service to the community.
+In Experimental Cities, UBI allows citizens to work, learn, create, and contribute without making survival their main concern, and to mix work and learning throughout their lives. Society values personal growth, cooperation, creative expression, and Narrative Happiness rather than wealth or inherited status. Competition remains, but it is mainly voluntary. Citizens build their identities through present actions and relationships, while new forms of leadership can emerge from trust, ability, and service to the community.
 
 ---
 
@@ -37,6 +37,16 @@ AI and robots perform much of the work that does not require distinctively human
 - **Community contribution:** Citizens are encouraged to help with agriculture, forestry, fisheries, and infrastructure maintenance. They may take part in these activities during their free time, even when the work offers little or no direct pay. Such participation can be a natural way to give back to the community that supports them through UBI.
 
 In this society, holding a management position or controlling decisions does not automatically make someone more valuable than a person doing practical work. Human contribution is not measured only by income, rank, or authority.
+
+### Work and Learning Throughout Life
+
+In societies where people must earn money to live, life tends to be divided into childhood for study and adulthood for work. Once people start working, they rarely have the time or money to return to school, and learning often ends around age twenty. This is a loss both for individuals, who stop growing in directions they might have chosen, and for the community, which loses the skills and new ideas its adults could have gained.
+
+Experimental Cities regard a well-educated citizenry as essential to the community's survival and development. Because UBI guarantees basic needs, citizens do not have to choose between studying and surviving. They may work for some years, study for a while, study while working, pause, and return to learning at any age. After compulsory education, citizens may enter Institutions of Higher Education (often called "IHE") at any time, and there is no graduation. Fees are low enough to be paid from UBI, and most institutions teach skills that can be used at work.
+
+Work and learning support each other. Problems met at work become reasons to study, and new knowledge changes how people see their work. A life in which work and learning mix until the end allows each citizen's story to keep growing, which is closely connected to Narrative Happiness.
+
+Because there is no graduation, there are no diplomas that function as lifelong titles. Citizens do not say they "graduated from" a school, only that they "have studied at" it. Educational background therefore does not become a new form of inherited rank, and decisions about work rest on what people can actually do.
 
 ### Essential Workers and Crisis Priority
 

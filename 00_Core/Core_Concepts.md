@@ -130,6 +130,16 @@ Experimental Cities reduce survival-based competition through UBI, automation, h
 
 ---
 
+## Lifelong Learning
+
+**Lifelong Learning (Short):** With survival guaranteed, work and learning can mix throughout life, and learning has no finish line.
+
+In societies where people must earn a living, life tends to split into childhood for study and adulthood for work, and learning often stops around age twenty. Experimental Cities regard an educated citizenry as essential to the community's survival and development. Because UBI removes the need to choose between studying and surviving, citizens may enter Institutions of Higher Education (IHE) at any age, pause, and return. There is no graduation after compulsory education, so learning becomes part of each citizen's life story rather than a lifelong title.
+
+→ See: [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
+
+---
+
 ## Population as a Means
 
 **Population as a Means (Short):** Population is a condition for human flourishing, not a goal to maximize or minimize.
@@ -302,6 +312,16 @@ A fictional judicial system operating within the Governing Intelligence, deliver
 
 ---
 
+## IHE (Institutions of Higher Education)
+
+**IHE (Short)**: Low-cost schools open to citizens of any age after compulsory education, with no graduation.
+
+After nine years of free compulsory education, the Experimental Cities draw no line between "high school" and "university." All post-compulsory schools are called Institutions of Higher Education, often shortened to "IHE" by citizens. Most teach practical, work-relevant skills for fees payable from UBI. Some set entry conditions to confirm that applicants can follow advanced courses. Comprehensive universities exist but are rare. Citizens never "graduate"; they "have studied at" an IHE.
+
+→ See: [**Experimental Cities — Education and Lifelong Learning**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
+
+---
+
 ## Kassen
 
 **Kassen (Short)**: A sport of structured competition under identical conditions for all participants.
@@ -455,6 +475,8 @@ Experi-City challenges the assumption that AI dominance leads to human decline. 
 - [**Experimental Cities Do Not Aim to Increase Population**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A05_Population.html)
 - [**Why Experimental Cities Survive Without an Army**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A06_Defense.html)
 - [**A Second Life: Living On in the Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A07_SecondLife.html)
+- [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html)
+- [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 
 
 ---

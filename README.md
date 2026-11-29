@@ -16,7 +16,7 @@ tags:
 	- Story: Japanese
 	- Other materials: English
 - **Story Latest Version:** 1.2.08
-- **Last Update to the Repository**: November 28, 2026
+- **Last Update to the Repository**: November 29, 2026
 - [**Official Website**](https://nyorogiraffe.github.io/Experi-City/)
 - [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 - [**Core Concepts (Definitions)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
@@ -181,6 +181,8 @@ The following notes contain the foundational information required to understand 
 - [**A Second Life: Living On in the Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A07_SecondLife.html): An analysis how a virtual layer of the Experimental Cities lets every citizen's story continue after death — and what it asks of the living in return. Analyzed by Claude Sonnet 5.
 
 - [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html): An analysis of why Flora, the governing AI of the Experimental Cities, never turns citizens into scores, and instead understands them through their life stories. Analyzed by Claude Opus 5.5.
+
+- [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html): An analysis of why the Experimental Cities let citizens mix work and learning throughout life, with no high-school stage, no university ladder, and no graduation after compulsory education. Analyzed by Claude Opus 5.5.
 
 ---
 <a id="plan"></a>

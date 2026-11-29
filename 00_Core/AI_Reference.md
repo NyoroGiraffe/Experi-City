@@ -82,7 +82,18 @@ _This document provides a comprehensive structural reference for Experi-City Han
 - **Encouraged Social Activities:** UBI encourages citizens to actively participate in unpaid or low-reward volunteer and social services for the betterment of the community.
 - **Dedicated Work Ethic:** Freed from financial insecurity and threat of poverty, citizens do not shirk their responsibilities. Instead, residents perform their chosen roles with genuine sincerity and pride, driven by personal choice and social purpose rather than economic fear.
 
-#### **7. Daily Life Restrictions & Social Rules**
+#### **7. Education & Lifelong Learning**
+
+- **Educated Citizenry as a Community Foundation:** The city regards raising citizens' level of education as essential to the survival and development of the community. Because UBI removes the need to earn a living, citizens mix work and learning throughout their lives instead of dividing life into a study phase and a work phase.
+- **Compulsory Education (9 Years, Content-Based):** Six years of elementary school and three years of middle school are free and compulsory; the duty to provide them rests with the city. "Nine years" means nine years' worth of content: most children finish around age 15, highly able children may finish earlier, and breaks are allowed. School choice is free.
+- **Institutions of Higher Education ("IHE"):** There is no separate "high school" or "university" stage. All post-compulsory schools are called IHEs. Citizens may enter at any age, study any field for as long as they like, pause, and return. Children may attend an IHE before completing compulsory education.
+- **No Graduation:** Only elementary and middle schools have graduation. Citizens never "graduate from" an IHE; they say they "have studied at" it. Academic titles and diploma-based rank do not exist.
+- **Low-Cost, Practical Learning:** Most IHEs teach work-relevant skills, often to working students, with fees payable from monthly UBI. There are no world-famous elite or expensive schools.
+- **Entry Conditions:** Some IHEs (universities and specialized schools alike) use entrance examinations solely to confirm that applicants can follow advanced courses, not to rank people.
+- **Other Institutions:** Comprehensive universities exist but are rare. Research institutes and museums cover many fields.
+- **Mixed-Age Learning:** IHE classrooms mix teenagers with adults of all ages; exceptionally able young learners can join advanced research immediately.
+
+#### **8. Daily Life Restrictions & Social Rules**
 
 - **Ban on Private Cars & Manual Driving:** Private ownership of personal automobiles is strictly forbidden, as is manual human driving on public roads. All transit relies on Vulcan-controlled public autonomous vehicles and shared fleets.
 - **Prohibition of Quadrupeds and Bird Meat:** Trading or consuming meat from four-legged animals or birds is strictly forbidden to preserve agricultural land for staple crops. Only plant-based meat, cultured meat, seafood, and edible insects are permitted.
@@ -92,14 +103,14 @@ _This document provides a comprehensive structural reference for Experi-City Han
 - **No Private Graves:** Private family tombs are forbidden; deceased citizens are commemorated collectively in public memorial parks.  
 - **Protection of Minors:** Impoverished, abused, or runaway minors entering from outside receive unconditional shelter, safety, and automatic citizenship within 48 hours.
 
-#### **8. Interface Technology & Kassen Culture**
+#### **9. Interface Technology & Kassen Culture**
 
 - **Nexus Unit & Smart Glasses:** Citizens carry screenless communication devices (Nexus Units) paired with Smart Glasses that project augmented reality (AR) overlays, navigation data, and real-time speech translation.
 - **Micro-Chip ID & AR First-Name Display:** Adult citizens carry hand-implanted micro-chips for identification and health tracking. Smart Glasses project each person's verified first name in AR within 5 meters to foster polite interaction.
 - **Mech-Animals:** Animal-shaped robots handle public safety, including Mech-dogs (patrols), Mech-hawks (aerial watch), and micro insect drones like Mech-roaches (surveillance) and Mech-bees (defense).
 - **Kassen Sport & Narrative Happiness:** A popular, non-lethal sport simulating castle warfare, featuring 50:50 gender ratios and 3-meter-tall robotic umpires (Mech-giraffes). Symbolic leader Kasga inspires citizens to pursue "Narrative Happiness"—building meaningful personal life stories rather than accumulating financial wealth.
 
-#### **9. Political Factions & Threat Matrix**
+#### **10. Political Factions & Threat Matrix**
 
 - **Hanafolk vs. "Rusty-Believers":** Citizens ("Hanafolk") embrace AI governance as a peaceful social evolution, while external anti-AI groups ("Rusty-Believers") condemn Hanasaka as a "Digital Dystopia" where humans live like dependent pets.
 - **Pro-Mayor Faction vs. Castle Office:** Traditional political leaders in the City Office who favor human authority conflict with Castle Office (which manages Kassen and Castle Park) over Kasga's immense social influence.

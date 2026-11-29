@@ -23,6 +23,7 @@ tags:
 The **League of Experimental Cities** is an international organization governing **23 independent cities** established around the globe as centers for social experimentation. The League of Experimental Cities has no physical headquarters.
 
 ---
+
 ## Conceptual framework for the governance and management of Experimental Cities
 
 ## 1. **"Philosophy"**
@@ -145,6 +146,18 @@ In Experimental Cities, while it is common for multiple citizens to share a hous
 In Experimental Cities, minors from outside the city who are in financial distress are provided with protection without any conditions.
 
 → See: [**Population**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A05_Population.html)
+
+## **13. Education and Lifelong Learning**
+
+- **Compulsory Education:** Nine years' worth of elementary and middle school content is provided free by the city, with free choice of school, and most children finish around fifteen, though some finish earlier or later.
+- **Institutions of Higher Education (IHE):** There is no distinction between "high school" and "university"; all post-compulsory schools are called institutions of higher education, often shortened to "IHE," and citizens may enter them at any age.
+- **No Graduation:** Only elementary and middle schools have graduation, so citizens say they "have studied at" an IHE, never that they "graduated from" it.
+- **Low Fees:** Most IHEs teach work-relevant skills for fees low enough to be paid from the monthly UBI.
+- **Entry Conditions:** Some IHEs, whether universities or specialized schools, use entrance examinations only to confirm that applicants can follow advanced courses.
+- **Other Institutions:** Comprehensive universities exist but are rare, and research institutes and museums cover many fields.
+- **Mixed-Age Learning:** Young people at IHEs learn alongside citizens of all ages.
+
+→ See: [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 
 ---
 <a id="defense"></a>
