@@ -28,7 +28,7 @@ Smart Glasses provide an augmented reality interface for both visual and audio i
 
 ### Micro-Chips
 
-All citizens aged 18 and older carry Micro-Chips implanted in both hands. Even if they are under 18, many people have microchips implanted once their physical growth during puberty has stabilized. These chips provide secure personal identification and allow seamless interaction with public systems. They help verify identity, support access control, and enable fast and reliable system authentication.
+All citizens aged 18 and older carry Micro-Chips implanted in both hands, unless there are special circumstances preventing it. Even if they are under 18, many people have microchips implanted once their physical growth during puberty has stabilized. These chips provide secure personal identification and allow seamless interaction with public systems. They help verify identity, support access control, and enable fast and reliable system authentication.
 
 → [Gadgets and Small Items used in Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html)
 
