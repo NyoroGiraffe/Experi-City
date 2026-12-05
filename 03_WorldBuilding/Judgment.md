@@ -50,11 +50,19 @@ Together, these applications express a common principle: delegate collective and
 
 ## Trust in Governing Intelligence
 
-The acceptance of Flora appears to rest not on blind trust in AI, but on voluntary participation, visible results, and consistent public services. Residents can experience the benefits of the system, including economic security and reliable judgments, rather than relying only on promises about AI's intentions.
+Delegating judgment means handing over decisions that affect one's life. Citizens are willing to do this not because they believe AI never makes mistakes, but for reasons that have grown over time.
 
-This suggests that trust in governing AI must be supported by how the system actually treats people. Greater intelligence alone does not guarantee responsible governance. An AI must use its capabilities to protect human dignity, respect personal freedom, and support meaningful lives.
+Their starting point is distrust of human decision-makers: people with the same limits and biases as themselves, who may also act for their own benefit. On its own, however, "AI is better than humans" is only a weak reason to delegate. Several further foundations make delegation something citizens actively accept.
 
-High intelligence does not guarantee that every judgment is correct. Responsible delegation therefore depends not only on an AI's capabilities, but also on its commitment to human dignity and its ability to account for the consequences of its decisions.
+- **A decider without self-interest:** Flora and her systems have no personal desires, so a decision cannot be bent toward the decider's own gain. Citizens trust the motive behind each judgment, even when the judgment itself turns out to be imperfect.
+- **A decider whose success depends on the people affected:** Flora's purpose is citizens' Narrative Happiness, and her own strength grows when they are happy. A bad decision for citizens is a bad decision for her.
+- **A record of consistent decisions:** Public services work reliably every day, and judgments are applied consistently. Residents experience the results of delegation rather than relying only on promises.
+- **Delegation that remains chosen:** People who did not want to delegate judgment to AI can leave, and those who stay have chosen to. Flora herself is willing to give up her authority if the overwhelming majority of citizens wish it. Decisions about each person's own life are never delegated.
+- **A human origin and shared stories:** Flora was built by many peaceful developers around the world, and she turns difficult events into stories that citizens can understand and learn from together.
+
+Greater intelligence alone does not guarantee responsible governance, and high intelligence does not guarantee that every judgment is correct. Responsible delegation therefore depends on an AI's commitment to human dignity and personal freedom, and on its ability to account for and correct the consequences of its decisions.
+
+→ See also: [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html)
 
 - [**Super-Intelligence Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
 - [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)

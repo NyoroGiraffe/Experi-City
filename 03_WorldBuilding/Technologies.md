@@ -81,7 +81,9 @@ A thin film applied over the face to alter a person’s appearance for the purpo
 
 ## **4. Micro-chips**:
 
-Identification and management chips embedded in the base of the thumb and index finger of all citizens over the age of 18. They are essential for accessing municipal services, health management, and safety systems managed by the central AI **Flora** in the Experimental Cities.
+Identification and management chips embedded in the base of the thumb and index finger of all citizens over the age of 18. They are essential for accessing municipal services, health management, and safety systems managed by the central AI **Flora** in the Experimental Cities. Many people under 18 also receive chips once their physical growth during puberty has stabilized.
+
+- **Disposable Adhesive Chips:** Simple, single-use chips attached with tape or a sticker to the skin or underwear, for people without implanted chips, such as children, adults with medical conditions, and visitors. They are cheap to replace because they are easily lost, peel off, or are ruined in the laundry.
 
 → [Related Information: Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 
@@ -145,6 +147,13 @@ Identification and management chips embedded in the base of the thumb and index 
 - **Mech-bee:** A **flying attack robot** that injects toxins, anesthetics, or malicious nano-machines via a needle. They can also attach flammable liquids to targets.
 
 - **Mech-fly:** A multi-purpose hybrid weighing roughly 0.1gram that combines the scouting and attacking functions of the Mech-roach and Mech-bee. The cost per unit for a mech-fly had fallen to about 1 XC. 
+
+### **Mech-Animals in Crime Prevention**
+
+- **Watching over people outside the network:** Mech-animals of various kinds, such as mech-dragonflies, mech-roaches, and mech-dogs, automatically gather near people who are not carrying a Nexus Unit or who have no implanted micro-chips. Anyone who senses danger can also call them through a Nexus Unit or Smart Glasses.
+- **Stopping people who ignore warnings:** When a person, including a child, ignores warnings and continues to threaten or harm others, mech-animals may stop them on the spot, for example by a mech-bee injecting an anesthetic or a mech-dog firing an anesthetic round.
+
+→ [Related Information: Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 
 ---
 

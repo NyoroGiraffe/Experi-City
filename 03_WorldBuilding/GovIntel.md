@@ -129,6 +129,23 @@ A system that strictly manages annual energy and water usage limits for citizens
 
 The Police Department’s crime prevention analysis system and the Emergency Services Department’s anomaly detection and alert system work in conjunction with citywide sensors and information terminals (Nexus Units) carried by individual citizens to detect signs of crime and disasters.
 
+**1. Predicting Situations, Not People**
+
+These systems respond to conditions and actions, not to predictions about what kind of person someone is. They do not label anyone as dangerous based on personality, background, or emotional state. When concrete evidence points to a specific risk, they may closely follow a specific person, including their location and body data, but only under strict conditions: the monitoring starts from an event, is limited to that matter, ends when the suspicion is resolved without leaving a lasting label, is not disclosed to other humans, and can be reviewed afterward.
+
+**2. Graduated Intervention**
+
+When harm is about to occur, such as stalking, threats, bullying, or violence, the systems respond in steps:
+
+- **Warning:** Both the person causing harm and the person at risk are warned through Smart Glasses, Nexus Units, or nearby mech-animals.
+- **Restriction:** The aggressor's actions may be restricted, for example by requiring them to keep a set distance from another person or limiting their entry to certain places.
+- **Stopping by force:** If warnings are ignored or harm is imminent, mech-animals may stop the person on the spot, for example by a mech-bee injecting an anesthetic or a mech-dog firing an anesthetic round.
+- **Separate setting:** People who repeatedly cause serious trouble, whether adults or children, may be asked to live for a time in a separate setting with medical and psychological support, with the conditions for returning made clear from the start.
+
+The same steps apply to children, with care not to frighten them more than necessary, but harming others is not tolerated because the one doing it is young.
+
+→ See: [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html)
+
 
 ---
 

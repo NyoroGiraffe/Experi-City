@@ -16,7 +16,7 @@ tags:
 	- Story: Japanese
 	- Other materials: English
 - **Story Latest Version:** 1.2.09
-- **Last Update to the Repository**: November 30, 2026
+- **Last Update to the Repository**: December 5, 2026
 - [**Official Website**](https://nyorogiraffe.github.io/Experi-City/)
 - [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 - [**Core Concepts (Definitions)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
@@ -183,6 +183,8 @@ The following notes contain the foundational information required to understand 
 - [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html): An analysis of why Flora, the governing AI of the Experimental Cities, never turns citizens into scores, and instead understands them through their life stories. Analyzed by Claude Opus 5.5.
 
 - [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html): An analysis of why the Experimental Cities let citizens mix work and learning throughout life, with no high-school stage, no university ladder, and no graduation after compulsory education. Analyzed by Claude Opus 5.5.
+
+- [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html): An analysis of how the Experimental Cities prevent crime and protect everyone within their borders, including people without implanted microchips, through a watching network that citizens do not find oppressive. Analyzed by Claude Opus 5.5.
 
 ---
 <a id="plan"></a>
