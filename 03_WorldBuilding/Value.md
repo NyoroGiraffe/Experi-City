@@ -48,11 +48,25 @@ Work and learning support each other. Problems met at work become reasons to stu
 
 Because there is no graduation, there are no diplomas that function as lifelong titles. Citizens do not say they "graduated from" a school, only that they "have studied at" it. Educational background therefore does not become a new form of inherited rank, and decisions about work rest on what people can actually do.
 
+### Hiring and Evaluation
+
+Most companies and organizations leave hiring to a personnel evaluation system run by the city. The system considers only what applicants have actually learned and what work they have done, ignoring proxies such as origin, wealth, or the names of schools. It places great weight on what applicants say in interviews, comparing it with the record of their actual lives, and judges whether their presence is likely to create good stories in the workplace or help colleagues improve unhappy ones.
+
+For work that cannot be performed by AI or robots, a certain level of skill may be required. However, a person whose presence would keep generating Narrative Unhappiness among others is not hired, regardless of skill.
+
+The same system evaluates work after hiring. Evaluations are based on measured data, such as counts of observable behavior, and are returned as advice about the work, not as judgments of a person's worth or rankings carried from one workplace to another. A hiring decision is a proposal that the applicant may decline, and citizens may leave their jobs at any time.
+
+The system also decides pay, transfers, and dismissals. Citizens believe that people should not have to hurt their own coworkers, and see no reason for humans to override decisions based on measured data and transparent, fair rules. Before such decisions take effect, people are guaranteed a chance to be heard: to defend themselves against dismissal or pay cuts, and to state their wishes about transfers or pay increases, which may involve dangerous or hard work. The system may reconsider and change its conclusion, but the system decides; a person who cannot accept the decision may leave, with UBI protecting their livelihood.
+
+Because field managers also do the work themselves and are respected for their skill rather than their authority, they do not hire, evaluate, or dismiss their colleagues. Citizens generally prefer such decisions to be made by a system without personal desires rather than by other humans, in the same way they accept the rulings of Themis.
+
+→ See: [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html)
+
 ### Essential Workers and Crisis Priority
 
 Essential workers maintain social infrastructure and public safety and protect the lives and health of citizens. Their work may require specialized skills, practical judgment, and the ability to respond to difficult or unexpected situations.
 
-As AI takes over many management and administrative tasks, skilled human workers who can maintain essential services and respond to real-world needs become especially important. Those with valuable expertise and proven abilities are likely to receive good compensation, even though UBI already guarantees their basic needs. Such compensation can recognize their skills, responsibilities, and the value of investing in their training and development.
+As AI takes over many management and administrative tasks, skilled human workers who can maintain essential services and respond to real-world needs become especially important. Such workers may receive additional compensation, even though UBI already guarantees their basic needs. However, pay differences between ordinary workers and those in leading positions are very small. Expertise alone does not raise pay; compensation reflects actual contribution to society, with special allowances for dangerous work or hard work that people do not want to do.
 
 Essential workers also have a special position in extreme crises. If a disaster makes it impossible to provide assistance to everyone, those maintaining essential services may receive priority assistance because the community depends on their continued work. Other citizens must accept that, in such circumstances, they may be left without assistance.
 

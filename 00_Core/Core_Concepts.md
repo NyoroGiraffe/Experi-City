@@ -477,6 +477,8 @@ Experi-City challenges the assumption that AI dominance leads to human decline. 
 - [**A Second Life: Living On in the Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A07_SecondLife.html)
 - [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html)
 - [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
+- [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html)
+- [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html)
 
 
 ---
