@@ -9,6 +9,12 @@ tags:
 
 # **NCRPG Scenario Package Template**
 
+- Template Version: 1.0
+- For NCRPG Framework Version: 0.26
+- December 12, 2026
+
+The Template Version is independent of the NCRPG Framework Version. Either one may be updated without the other. Each Scenario Package SHOULD show the Template Version its [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY] block is based on.
+
 To get started with [NCRPG](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
 ---
