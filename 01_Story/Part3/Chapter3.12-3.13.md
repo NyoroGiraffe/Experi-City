@@ -229,7 +229,7 @@ Donは, SapphireがKeikoをおとりにして, 左右のBlockからGarnetのFigh
 
 Keikoに後ろを取られないようmech-horseの首をひたすら回転させ続けたDonは, たまらずKeikoに, “待て.”と言って, 攻撃の一時停止を求めてmech-horseから下り, Keikoと真っ向勝負に出ようとした. 
 
-だが, 彼がそこから下りてKeikoと対峙したその時, 彼の背後からガツッとspearを突いた者がいた.  振り返ると, mech-horseの上から無表情にDonを見下ろすSoaがいた.  しかし次の瞬間, Soaは手綱を持つ左手を引いてmech-horseの首を左に向けてその場を急いで立ち去った.  Donが振り返りざまにspearを振り回して打ち払われるおそれがあるからだ. 
+だが, 彼がそこから下りてKeikoと対峙したその時, 彼の背後からガツッとspearを突いた者がいた.  振り返ると, mech-horseの上から無表情にDonを見下ろすSoaがいた.  しかし次の瞬間, Soaは手綱を持つ左手を引いてmech-horseの首を左に向けてその場を急いで立ち去った.  Donが振り返りざまにspearを振り回して打ち払われる恐れがあるからだ. 
 
 再びDonが自分の顔を正面に戻すと, そこにはKeikoはいかなった.  Captain Donのピンチと見たGarnetのFighterたちが集まってきたから逃げ出したのだ. 
 
