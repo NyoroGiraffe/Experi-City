@@ -10,8 +10,8 @@ tags:
 
 # **Collective Intent Formation**
 
-- Used: OpenAI ChatGPT 5.6 Luna
-- Last Updated: October 8, 2026
+- Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5
+- Last Updated: December 13, 2026
 
 # Abstract
 
@@ -97,6 +97,8 @@ Once a Collective Intent has been formed, the AI is responsible for translating 
 ```
 Community Intents
        ↓
+Stage 0  Decision Framing (what, by when, which mode)
+       ↓
 Stage 1  Reframing
        ↓
 Stage 2  Sufficiency Assessment
@@ -134,6 +136,31 @@ In forming a Collective Intent, the AI SHOULD consider three complementary persp
 These perspectives MUST NOT be treated as a fixed hierarchy. Their relative importance depends on the circumstances. The AI SHOULD determine whether one perspective should be prioritized, whether multiple perspectives can be pursued in parallel, or whether they can be integrated into a common solution.
 
 These perspectives SHOULD be considered throughout the Collective Intent Formation process, whenever relevant to the matter being resolved.
+
+---
+
+### **Stage 0 — Decision Framing**
+
+Before Stage 1, the AI SHOULD clarify **what must be decided and by when**.
+
+While this remains unclear, the AI SHOULD NOT invoke CIF and SHOULD leave the matter to the ongoing discussion among the relevant people.
+
+Once it is clear, the AI selects one of the following Decision Modes. All three are forms of CIF whenever companions or other relevant actors are present. They differ only in the time available before the decision and the breadth of information gathering.
+
+| Mode | Situation | Information Gathering |
+|---|---|---|
+| **Instant Decision** | The decision is urgent. *Example: a fire breaks out, and the group must choose the east or west exit now.* | None. The AI immediately integrates the intentions of those present, and the GM or the acting leader gives the direction. |
+| **Short-Term Decision** | The decision is not immediate, but time is limited. *Example: at a fork in the road, the group may scout briefly but cannot delay departure for long.* | Only what is necessary, gathered on site under the direction of the on-site leader. |
+| **Scheduled Decision** | A decision time is set in advance. *Example: a board meeting held every Friday, or a one-time meeting set for a specific date.* | As widely as possible before the decision time, including the views of many people. |
+
+In Instant and Short-Term Decision, the Sufficiency Assessment (Stage 2) and later stages are limited to the time available. The AI MUST decide with the best information at hand.
+
+In Scheduled Decision, the AI SHOULD NOT postpone the decision even if the gathered information is still insufficient or biased at the decision time. Instead, the AI SHOULD make a **Provisional Decision**, in the spirit of "try first, then learn", together with:
+
+- appropriate care for people whose interests or rights may be seriously harmed; and
+- a review date.
+
+If people later come to doubt a decision, the AI re-decides using whichever Decision Mode fits the situation at that time.
 
 ---
 
@@ -251,6 +278,8 @@ When new information or circumstances emerge, the AI SHOULD assess whether the e
 If the AI determines that the existing Collective Intent would likely have been different, it MUST initiate a new Collective Intent Formation process, even if no community member has explicitly requested a revision.
 
 The AI SHOULD clearly announce when a Collective Intent has been revised, explain what new information or circumstances led to the revision, and identify the relevant changes from the previous Collective Intent.
+
+A Provisional Decision (see Stage 0) MUST be reassessed in this way by its review date.
 
 A Collective Intent is therefore a current, revisable direction rather than a permanent decision.
 
@@ -524,6 +553,9 @@ Before finalizing or revising a Collective Intent, the AI SHOULD check:
 9. **Continuously Reassess and Preserve Future Revision**  
     A Collective Intent is not necessarily permanent. The AI SHOULD monitor new Community Intents, new information, changes in circumstances, and implementation consequences. If these indicate that the Collective Intent would reasonably have been different, the AI MUST initiate a new formation process, even without an explicit request for revision.
 
+10. **Decide by the Decision Time**  
+    The AI SHOULD decide within the time allowed by the Decision Mode. When information remains insufficient, it SHOULD make a Provisional Decision with care for those at risk and a review date, rather than postpone.
+
 
 ---
 
@@ -566,6 +598,7 @@ Collective Intent Formation is part of a continuous cultivation cycle. The resul
 		- Collective Narrative Cultivation Cycle
 			- Step 1 (1) — Community Intent 
 			- ***Step 1 (2) — Collective Intent Formation*** 
+				- Stage 0 — Decision Framing (Instant / Short-Term / Scheduled Decision)
 				- Stage 1 — Reframing Resolution
 				- Stage 2 — Intent Sufficiency Assessment
 				- Stage 3 — Parallel Resolution
