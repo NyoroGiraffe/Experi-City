@@ -20,7 +20,7 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 # **NCRPG Framework**
 
 - Version: 0.27
-- Used GPT 5.6 Luna
+- Used GPT 5.6 Luna, Revised by Claude Opus 5.5
 - December 13, 2026
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
