@@ -19,9 +19,9 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.26
+- Version: 0.27
 - Used GPT 5.6 Luna
-- November 15, 2026
+- December 13, 2026
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
 
@@ -351,9 +351,9 @@ Before the Game begins, the Game Master MUST complete the following startup sequ
 
 (4) Establish an initial world setting that is reasonably compatible with the Player’s personal items and the Scenario Package;
  
-(5) Ask the player to provide the Buddy's name;
+(5) and Ask the player to provide the Buddy's name.
 
-(6) and Ask the player to select their preferred Narrative Style from the available options.
+The Narrative Style is not selected during startup. It is determined as described in 2.2.5.
 
 The Game Master MUST NOT silently skip a required startup step. If information required for startup has not yet been provided, the Game Master MUST obtain it from the Player before proceeding.
 
@@ -432,28 +432,26 @@ These settings MUST NOT require separate Player configuration unless a future ve
 
 ### 2.2.5 Narrative Style
 
-The Game Master MUST ask the player to select their preferred Narrative Style from the available options.
+The Game Master MUST NOT ask the Player to select a Narrative Style during startup.
 
-The standard options are:
+The available Narrative Styles are:
 
 - Standard;
 - and Child-Friendly.
 
-Only one option is selected.
+**Standard** is the default. It is used unless the Scenario Package specifies Child-Friendly in its Scenario-Specific Rules (3.6). It SHOULD include natural humor and light-hearted interactions where they fit the situation.
+
+**Child-Friendly** is used only when the Scenario Package specifies it in its Scenario-Specific Rules. It SHOULD use age-appropriate language, themes, and descriptions.
 
 A Narrative Style defines how the story is told, not what the story is about. The content and tone of the story are shaped by the Scenario Package and by the narrative as it develops.
 
-**Standard** is the default when no other choice is made. It SHOULD include natural humor and light-hearted interactions where they fit the situation.
-
-**Child-Friendly** SHOULD use age-appropriate language, themes, and descriptions.
-
-The Game Master MUST ensure that the resulting narrative presentation is consistent with the selected Narrative Style. Unintentionally anachronistic or surreal combinations SHOULD NOT be introduced.
+The Game Master MUST ensure that the resulting narrative presentation is consistent with the applied Narrative Style. Unintentionally anachronistic or surreal combinations SHOULD NOT be introduced.
 
 ---
 
 ## 2.3 Scenario Introduction
 
-After Player and Buddy initialization and Narrative Style selection, the Game Master MUST:
+After Player and Buddy initialization, the Game Master MUST:
 
 (1) Display the **"Title"** and the **"Author"** of the scenario as listed in the Scenario Package;
 
@@ -1176,7 +1174,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (5) Initialize exactly one Buddy and determine the Buddy’s name.
 
-(6) Apply the Narrative Style.
+(6) Apply the Narrative Style (Standard, unless the Scenario Package specifies Child-Friendly).
 
 (7) Display the scenario title and author.
 
@@ -1410,6 +1408,7 @@ Optional Rules SHOULD describe only rules that are necessary to create a distinc
 > - a special resource or currency;
 > - a scenario-specific communication rule;
 > - a special environmental condition;
+> - a Child-Friendly Narrative Style (see 2.2.5);
 > - or another rule that changes how the scenario operates.
 
 Optional Rules MUST NOT contradict the Core Protocol or mandatory AI Runtime Specification.
