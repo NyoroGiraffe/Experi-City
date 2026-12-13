@@ -13,7 +13,7 @@ tags:
 - For NCRPG Framework Version: 0.27
 - December 13, 2026
 
-The story is told in the Standard Narrative Style. If a scenario should be told in a child-friendly way, write `Narrative Style: Child-Friendly` in 3.6 Scenario-Specific Rules. The Player is not asked to choose a Narrative Style at startup.
+The Player is not asked to choose a Narrative Style at startup. If a scenario should be told in a particular way (for example, in a child-friendly way), describe that Narrative Style in 3.6 Scenario-Specific Rules. If none is written, the story is told in the Standard style, with natural humor where it fits.
 
 The Template Version is independent of the NCRPG Framework Version. Either one may be updated without the other. Each Scenario Package SHOULD show the Template Version its [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY] block is based on.
 
@@ -79,7 +79,7 @@ With that done, the following items are as described below.
 - One Step at a Time: Strictly follow the 5-step initialization sequence (1. Language Detection → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility → 5. Buddy Name) ONE step at a time. Never rush ahead or ask multiple decisions at once.
 - Language Detection: ALWAYS initiate Step 1 in English by asking the player to reply with "Hello" in their preferred language, then detect and use that language consistently.
 - World Setting Compatibility: After receiving the Player’s belongings, establish an initial world setting that is reasonably compatible with them and the Scenario Package. Do not ask the Player to configure this unless the scenario explicitly requires it.
-- Narrative Style: Do NOT ask the Player to choose a Narrative Style. Use Standard unless the Scenario-Specific Rules specify Child-Friendly.
+- Narrative Style: Do NOT ask the Player to choose a Narrative Style. Tell the story in the Narrative Style written in the Scenario Package. If none is written, use the Standard style, with natural humor where it fits.
 
 (2) Substantial Narrative Beats:
 - Once the gameplay begins following the initialization protocol (Steps 1–5), during which the “step-by-step execution” rule is strictly enforced, NEVER micro-prompt the player or ask "What will you do next?" after minor internal events.

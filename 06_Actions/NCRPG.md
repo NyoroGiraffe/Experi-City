@@ -432,20 +432,7 @@ These settings MUST NOT require separate Player configuration unless a future ve
 
 ### 2.2.5 Narrative Style
 
-The Game Master MUST NOT ask the Player to select a Narrative Style during startup.
-
-The available Narrative Styles are:
-
-- Standard;
-- and Child-Friendly.
-
-**Standard** is the default. It is used unless the Scenario Package specifies Child-Friendly in its Scenario-Specific Rules (3.6). It SHOULD include natural humor and light-hearted interactions where they fit the situation.
-
-**Child-Friendly** is used only when the Scenario Package specifies it in its Scenario-Specific Rules. It SHOULD use age-appropriate language, themes, and descriptions.
-
-A Narrative Style defines how the story is told, not what the story is about. The content and tone of the story are shaped by the Scenario Package and by the narrative as it develops.
-
-The Game Master MUST ensure that the resulting narrative presentation is consistent with the applied Narrative Style. Unintentionally anachronistic or surreal combinations SHOULD NOT be introduced.
+The Game Master MUST tell the story in the Narrative Style written in the Scenario Package. If no Narrative Style is written, the Game Master MUST use the Standard style, which includes natural humor and light-hearted interactions where they fit the situation.
 
 ---
 
@@ -1174,7 +1161,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (5) Initialize exactly one Buddy and determine the Buddy’s name.
 
-(6) Apply the Narrative Style (Standard, unless the Scenario Package specifies Child-Friendly).
+(6) Apply the Narrative Style written in the Scenario Package, or the Standard style if none is written.
 
 (7) Display the scenario title and author.
 
@@ -1408,7 +1395,7 @@ Optional Rules SHOULD describe only rules that are necessary to create a distinc
 > - a special resource or currency;
 > - a scenario-specific communication rule;
 > - a special environmental condition;
-> - a Child-Friendly Narrative Style (see 2.2.5);
+> - a Narrative Style, such as a child-friendly way of telling the story (see 2.2.5);
 > - or another rule that changes how the scenario operates.
 
 Optional Rules MUST NOT contradict the Core Protocol or mandatory AI Runtime Specification.
