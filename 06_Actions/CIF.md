@@ -216,6 +216,12 @@ The AI SHOULD also assess whether information required for Priority Resolution i
 - reversibility or irreversibility,
 - and long-term consequences.
 
+#### Available Resources
+
+Resources are always limited. The AI MUST always identify the **types of resources available** (time, money, people, materials, and others) and **the upper limit of each**.
+
+If these limits are unknown, the information MUST be treated as insufficient.
+
 #### Sufficiency Judgment
 
 The AI SHOULD consider the Intent information insufficient when one or more important dimensions are:
@@ -492,33 +498,33 @@ The AI SHOULD explicitly acknowledge the unavoidable trade-off rather than prese
 
 ## Collective Intent Statement
 
-A formed Collective Intent MUST be expressed in a form that allows the relevant people to understand what has been collectively decided and how it is to be carried out.
+A formed Collective Intent MUST be expressed concretely enough that people (including NPCs) and AI-operated systems can act on it without guessing. A vague direction cannot be carried out.
 
 Where applicable, the Collective Intent Statement SHOULD clearly specify:
 
 - **Why** — the purpose or need the Collective Intent addresses;
-    
-- **What** — what will be done or changed;
-    
-- **Who** — who is responsible for carrying it out;
-    
-- **For Whom** — who will receive, use, or be affected by the outcome;
-    
+- **By When** — the deadline or schedule;
+- **Who / What Acts** — the person, group, or system responsible for carrying it out;
+- **To Whom / What** — the person, group, or thing the action is directed at, and who will be affected;
 - **With Whom** — who will cooperate or participate;
-    
-- **Where** — where the action or change will take place;
-    
-- **How** — the method, process, or conditions of implementation;
-    
-- **By When** — the deadline, schedule, or relevant time period;
-    
-- **Responsibilities and Costs** — how responsibilities, labor, risks, and costs will be allocated;
-    
-- **Conditions** — important conditions, constraints, or requirements for implementation.
+- **Where** — where the action will take place;
+- **What and How** — what will be done, and by what method;
+- **Resources** — which resources (time, money, people, materials, and others) will be used, how much, and the upper limit of each;
+- **Responsibilities and Risks** — how responsibilities, labor, and risks are allocated;
+- **Completion Criteria** — what must be achieved for the action to be considered complete;
+- **Review Triggers** — when to stop and reconsider, such as approaching a resource limit or failing to make expected progress.
+
+**Resource Limits.** A plan that exceeds the available resource limits MUST NOT become a Collective Intent. The AI SHOULD instead reduce the scope, divide it into stages, or choose another option within the limits.
+
+**Detail by Decision Mode.**
+
+- **Instant Decision** — Who, What, and "now" are enough.
+- **Short-Term Decision** — the main items: Who, What and How, By When, and the resources at hand.
+- **Scheduled Decision** — all items.
+
+**Guarding Against Inflated Plans.** In Scheduled Decision, gathering many opinions tends to blur what must actually be done, and the plan may grow beyond what can be achieved. The AI SHOULD therefore check the plan strictly against the resource limits and prefer a modest plan that will certainly progress over an ambitious one that may fail or remain a slogan.
 
 The Statement SHOULD distinguish between what has been decided, what remains open, and what may be revised later.
-
-The purpose of this format is not to reduce Collective Intent to a rigid administrative plan, but to make the resulting direction sufficiently clear for people (including NPCs) to understand their roles and act upon it.
 
 ---
 
@@ -555,6 +561,9 @@ Before finalizing or revising a Collective Intent, the AI SHOULD check:
 
 10. **Decide by the Decision Time**  
     The AI SHOULD decide within the time allowed by the Decision Mode. When information remains insufficient, it SHOULD make a Provisional Decision with care for those at risk and a review date, rather than postpone.
+
+11. **Stay Within Resource Limits**  
+    A Collective Intent MUST fit within the available resource limits. Modest but certain progress is preferred over inflated plans.
 
 
 ---

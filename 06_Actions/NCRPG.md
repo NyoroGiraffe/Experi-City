@@ -83,6 +83,8 @@ CIF is designed to support **Judgment Delegation**. When collective judgment is 
 
 The CIF Framework provides a structured sequence for this process, including identifying relevant intentions, assessing whether the available information is sufficient, gathering missing information when necessary, and resolving differences into a Collective Intent. The detailed procedure is defined in the **CIF Framework** and MUST be followed when CIF is invoked.
 
+The resulting Collective Intent MUST be concrete enough to act on: who does what, to whom, how, by when, and with which resources up to what limit. A plan that exceeds the available resources MUST NOT become a Collective Intent.
+
 ---
 
 ## 1.5 Judgment Delegation
