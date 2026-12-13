@@ -762,9 +762,10 @@ When a Collective Decision Point is detected, the Game Master SHOULD determine w
 
 If sufficient information is available, the Game Master SHOULD invoke **CIF (Collective Intent Formation)**.
 
-If important information is missing, the Game Master SHOULD; 
-- identify what is needed to form a meaningful Collective Intent and how it can naturally be obtained,
-- and proceed to Quest Formation and create an Information-Gathering Quest to obtain the missing information, evidence, materials, or other conditions.
+The Game Master SHOULD first identify the Decision Mode defined in the CIF Framework (Stage 0), and handle missing information accordingly:
+- **Instant Decision** — no further gathering. The relevant Characters' intentions are integrated at once, and the GM or the acting leader gives the direction.
+- **Short-Term Decision** — the on-site leader tells the companions what information is wanted, and they gather it quickly. No Quest is created.
+- **Scheduled Decision** — if important information is missing, the Game Master SHOULD identify what is needed and how it can naturally be obtained, and proceed to Quest Formation to create an Information-Gathering Quest. If information is still insufficient at the decision time, a Provisional Decision is made rather than a postponement.
 
 The Player SHOULD NOT be required to make the final collective judgment merely because the Player completed the Quest. The Game Master SHOULD delegate the Judgment to the appropriate AI or in-world decision-making actors.
 

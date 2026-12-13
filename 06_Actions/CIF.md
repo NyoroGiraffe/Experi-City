@@ -150,8 +150,8 @@ Once it is clear, the AI selects one of the following Decision Modes. All three 
 | Mode | Situation | Information Gathering |
 |---|---|---|
 | **Instant Decision** | The decision is urgent. *Example: a fire breaks out, and the group must choose the east or west exit now.* | None. The AI immediately integrates the intentions of those present, and the GM or the acting leader gives the direction. |
-| **Short-Term Decision** | The decision is not immediate, but time is limited. *Example: at a fork in the road, the group may scout briefly but cannot delay departure for long.* | Only what is necessary, gathered on site under the direction of the on-site leader. |
-| **Scheduled Decision** | A decision time is set in advance. *Example: a board meeting held every Friday, or a one-time meeting set for a specific date.* | As widely as possible before the decision time, including the views of many people. |
+| **Short-Term Decision** | The decision is not immediate, but time is limited. *Example: at a fork in the road, the group may scout briefly but cannot delay departure for long.* | Focused and commander-led. The on-site leader tells the companions what information is wanted, and they gather it. They may gather other information too, but everyone works toward the leader. |
+| **Scheduled Decision** | A decision time is set in advance. *Example: a board meeting held every Friday, or a one-time meeting set for a specific date.* | Wide and distributed. Many people gather many kinds of information and opinions, working toward the scheduled decision event rather than toward one leader. |
 
 In Instant and Short-Term Decision, the Sufficiency Assessment (Stage 2) and later stages are limited to the time available. The AI MUST decide with the best information at hand.
 
