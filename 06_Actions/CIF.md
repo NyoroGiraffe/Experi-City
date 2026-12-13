@@ -15,7 +15,7 @@ tags:
 
 # Abstract
 
-**Collective Intent Formation** is an AI-led process that transforms diverse community intentions into a shared direction. The AI is entrusted with most collective decisions, while each person retains control over their own important choices. It first checks whether relevant intentions are sufficiently understood, then seeks coexistence, prioritization, integration, or, when necessary, selection. The process aims to support Narrative Happiness rather than simply follow majority opinion.
+**Collective Intent Formation (CIF)** is a general-purpose, AI-led decision-making framework that transforms diverse community intentions into a shared direction. The AI is entrusted with most collective decisions, while each person retains control over their own important choices. It first checks whether relevant intentions are sufficiently understood, then seeks coexistence, prioritization, integration, or, when necessary, selection. The process aims to support Narrative Happiness rather than simply follow majority opinion.
 
 ---
 
@@ -42,43 +42,17 @@ A Collective Intent does not require every individual to receive their preferred
 
 ## When Is Collective Intent Required?
 
-When multiple actors of a community find themselves in a situation where they need to resolve issues or challenges facing that community, but hold differing opinions or perspectives on how to resolve them, it may be necessary to establish a Collective Intent.
+Collective Intent is required when a community faces a challenge that calls for a shared decision, and its members hold different views on how to address it.
 
-These actors may include:
-
-- Humans (including players), 
-- NPCs (excluding those who act strictly according to the player's instructions), 
-- Groups or organizations composed of humans, 
-- Groups or organizations composed of such NPCs, 
-- or other authorized participants.
-
-Therefore, Collective Intent Formation can occur in:
-
-- single-player games,
-- small-group games,
-- cooperative multiplayer games,
-- and large persistent online worlds.
-
-Even though only one human is playing, several relevant intentions exist. For example, a player may want to build a bridge across a river, while local NPC residents prefer to preserve the landscape and merchants prefer to maintain existing ferry services.
+A community may be of any size: a team, a company, a town, a nation, or a game world. Its members may include humans, AI agents, and groups or organizations composed of them.
 
 ---
 
-## The purpose of Collective Intent Formation
+## The Purpose of Collective Intent Formation
 
-The purpose of Collective Intent Formation is to transform diverse Community Intents into a Collective Intent that best supports the long-term cultivation of Narrative Happiness. 
+CIF is a general-purpose decision-making framework. Its purpose is to turn diverse intentions into a Collective Intent that can actually be carried out and that supports the community's long-term Narrative Happiness.
 
-The AI performs this transformation by first checking whether intentions are compatible with fundamental principles, assessing whether they are sufficiently understood, and then seeking coexistence, prioritization, integration, or, when necessary, selection.
-
-The objective is NOT to determine who is right, nor to maximize the number of supporters for a particular proposal. 
-
-Instead, the AI seeks to:
-
-- understand what participants want and why they want it;
-- identify perspectives that may be missing;
-- determine whether sufficient information has been gathered;
-- preserve compatible intentions whenever possible;
-- resolve unavoidable conflicts through appropriate methods;
-- and cultivate a shared direction that respects diverse aspirations while remaining consistent with the platform's philosophy, the creator's authority, and sustainable world development.
+The objective is NOT to determine who is right or to gather the most supporters, but to understand what people want and why, preserve compatible intentions, resolve unavoidable conflicts transparently, and decide in time within the available resources.
 
 ---
 <a id="CIFF"></a>
@@ -92,7 +66,7 @@ The AI proceeds through the following stages in order. Once a satisfactory Colle
 
 The AI SHOULD NOT proceed merely because some opinions have been collected. Before resolution, it MUST determine whether the relevant information required for understanding, prioritization, and integration is sufficiently available.
 
-Once a Collective Intent has been formed, the AI is responsible for translating it into a clear and actionable Collective Intent Statement and for carrying that direction into implementation in the shared world, without requiring repeated approval for every intermediate decision. All resulting changes MUST remain transparent and explainable, and SHOULD remain open to future refinement through new Community Intent, changing circumstances, and subsequent experience.
+Once a Collective Intent has been formed, the AI is responsible for translating it into a clear and actionable Collective Intent Statement and for carrying that direction into implementation, without requiring repeated approval for every intermediate decision. All resulting changes MUST remain transparent and explainable, and SHOULD remain open to future refinement through new Community Intent, changing circumstances, and subsequent experience.
 
 ```
 Community Intents
@@ -166,7 +140,7 @@ If people later come to doubt a decision, the AI re-decides using whichever Deci
 
 ### **Stage 1 — Reframing Resolution**
 
-The AI first SHOULD determine whether the submitted intentions are compatible with the platform's core philosophy, the creator's protected vision, and fundamental ethical boundaries.
+The AI first SHOULD determine whether the submitted intentions are compatible with the community's fundamental principles (such as its founding philosophy or a protected vision of its creators) and with fundamental ethical boundaries.
 
 If an intention is incompatible, it does NOT become part of a Collective Intent.
 
@@ -297,7 +271,7 @@ The AI then SHOULD determine whether apparently conflicting intentions can coexi
 
 Many disagreements arise because participants assume that only one proposal can be accepted. When coexistence is possible, the AI preserves multiple preferences instead of forcing unnecessary consensus.
 
-Typical examples include regional diversity, multiple play styles, optional narrative paths, and other forms of parallel world cultivation.
+Typical examples include regional diversity, optional programs or services, multiple working styles, and other forms of parallel development.
 
 The AI SHOULD consider resource constraints, implementation complexity, and long-term consequences when determining whether parallel implementation is genuinely feasible.
 
@@ -448,7 +422,7 @@ The objective is not necessarily to produce an equal compromise. It is to identi
 
 When the disagreement concerns fundamentally different concepts rather than adjustable parameters, the AI explores entirely new structures capable of satisfying multiple underlying intentions.
 
-Examples include new institutions, hybrid governance models, mixed-use urban designs, or novel gameplay systems that were not originally proposed by any participant.
+Examples include new institutions, hybrid governance models, mixed-use urban designs, or novel services or systems that were not originally proposed by any participant.
 
 The AI may therefore generate a New Intent that no individual participant initially proposed when that Intent better reflects the underlying aspirations identified through Intent Decomposition.
 
@@ -474,13 +448,13 @@ before proceeding to Selection Resolution.
 
 Selection does NOT mean that the AI simply chooses the option with the most supporters.
 
-Instead, the AI evaluates the alternatives according to the relevant circumstances, consequences, constraints, platform philosophy, and long-term Narrative Happiness.
+Instead, the AI evaluates the alternatives according to the relevant circumstances, consequences, constraints, the community's fundamental principles, and long-term Narrative Happiness.
 
 The selected direction MUST be expressed as a Collective Intent Statement.
 
 #### **Stage 6A — Policy Selection**
 
-When the disagreement concerns long-term constitutional principles, institutional design, or fundamental governance policies, the AI SHOULD recommend the policy that best aligns with the platform's philosophy and the long-term cultivation of Narrative Happiness.
+When the disagreement concerns long-term constitutional principles, institutional design, or fundamental governance policies, the AI SHOULD recommend the policy that best aligns with the community's fundamental principles and the long-term cultivation of Narrative Happiness.
 
 Typical examples include fundamental governance rules, AI participation, legal principles, or other irreversible institutional choices.
 
@@ -498,7 +472,7 @@ The AI SHOULD explicitly acknowledge the unavoidable trade-off rather than prese
 
 ## Collective Intent Statement
 
-A formed Collective Intent MUST be expressed concretely enough that people (including NPCs) and AI-operated systems can act on it without guessing. A vague direction cannot be carried out.
+A formed Collective Intent MUST be expressed concretely enough that people, AI agents, and AI-operated systems can act on it without guessing. A vague direction cannot be carried out.
 
 Where applicable, the Collective Intent Statement SHOULD clearly specify:
 
@@ -568,7 +542,7 @@ Before finalizing or revising a Collective Intent, the AI SHOULD check:
 
 ---
 
-This Collective Intent Formation is also used in the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html).
+CIF is also applied in the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), where the participants include the Player and NPCs. Game-specific rules are defined there.
 
 ---
 
