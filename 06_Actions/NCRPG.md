@@ -764,7 +764,9 @@ If sufficient observable information is available, the Game Master SHOULD allow 
 
 When a Collective Decision Point is detected, the Game Master SHOULD determine whether sufficient observable information (including evidence, materials, or other conditions) is available to form a meaningful Collective Intent.
 
-A Collective Intent may depend not only on information but also on resources: things, people, money, and time, and their quality, amount, location, and how long they will last. For example, whether a group goes forward, stays for a while, or retreats may depend on the food, equipment, helpers, and money it has at that moment.
+A Collective Intent may depend not only on information but also on resources: things, people, money, and time. What matters is their quality, amount, and location now, and also how they move and how they change over time (for example, whether food will spoil or money will lose value). For example, whether a group goes forward, stays for a while, or retreats may depend on the food, equipment, helpers, and money it has at that moment.
+
+A Collective Intent may also depend on threats, such as monsters, storms, or enemies: how strong they are, how many, where they are, which way and how fast they are moving, and whether they are growing stronger or weaker. For example, if a group of monsters is approaching quickly, the decision may switch to a Short-Term Decision without waiting for a planned meeting.
 
 If sufficient information is available, the Game Master SHOULD invoke **CIF (Collective Intent Formation)**.
 
