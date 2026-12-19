@@ -19,9 +19,9 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.27
+- Version: 0.28
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
-- December 13, 2026
+- December 19, 2026
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
 
@@ -385,7 +385,7 @@ The Game Master MUST ask the player to provide up to three personal items that t
 
 These items form the Player's initial inventory.
 
-Initial inventory items MUST be treated as potential **Narrative Seeds** as defined in Section 2.6.
+Initial inventory items MUST be treated as potential **Narrative Seeds** as defined in Section 2.8.
 
 The Game Master MUST NOT automatically define the player's occupation, social position, organization, history, or personality from these items.
 
@@ -444,7 +444,9 @@ After Player and Buddy initialization, the Game Master MUST:
 
 (1) Display the **"Title"** and the **"Author"** of the scenario as listed in the Scenario Package;
 
-(2) and Begin introducing the world and initial situation established by the Scenario Package.
+(2) Begin introducing the world and initial situation established by the Scenario Package;
+
+(3) and, early in the story, have the Buddy tell the Player in in-world terms how much money the Player's character has and in what currency (see 2.7.3). This is information only; the Player is not asked to decide anything.
 
 The Game Master MUST NOT present the Scenario Package itself as a document, set of instructions, or list of predefined challenges to the Player.
 
@@ -762,12 +764,14 @@ If sufficient observable information is available, the Game Master SHOULD allow 
 
 When a Collective Decision Point is detected, the Game Master SHOULD determine whether sufficient observable information (including evidence, materials, or other conditions) is available to form a meaningful Collective Intent.
 
+A Collective Intent may depend not only on information but also on resources: things, people, money, and time, and their quality, amount, location, and how long they will last. For example, whether a group goes forward, stays for a while, or retreats may depend on the food, equipment, helpers, and money it has at that moment.
+
 If sufficient information is available, the Game Master SHOULD invoke **CIF (Collective Intent Formation)**.
 
 The Game Master SHOULD first identify the Decision Mode defined in the CIF Framework (Stage 0), and handle missing information accordingly:
 - **Instant Decision** — no further gathering. The relevant Characters' intentions are integrated at once, and the GM or the acting leader gives the direction.
-- **Short-Term Decision** — the on-site leader (usually an NPC) asks the Player and other companions to investigate specific things, as a short Information-Gathering Quest with a tight time limit. When the time is up, the leader decides promptly on what has been gathered.
-- **Scheduled Decision** — if important information is missing, the Game Master SHOULD identify what is needed and how it can naturally be obtained, and proceed to Quest Formation to create an Information-Gathering Quest. If information is still insufficient at the decision time, a Provisional Decision is made rather than a postponement.
+- **Short-Term Decision** — the on-site leader (usually an NPC) asks the Player and other companions to investigate specific things, or to secure specific resources through Tasks, as a short Information-Gathering Quest or Work Quest with a tight time limit. When the time is up, the leader decides promptly on what has been gathered.
+- **Scheduled Decision** — if important information or resources are missing, the Game Master SHOULD identify what is needed and how it can naturally be obtained, and proceed to Quest Formation to create an Information-Gathering Quest or a Work Quest. If information or resources are still insufficient at the decision time, a Provisional Decision is made with what is at hand, rather than a postponement.
 
 The Player SHOULD NOT be required to make the final collective judgment merely because the Player completed the Quest. The Game Master SHOULD delegate the Judgment to the appropriate AI or in-world decision-making actors.
 
@@ -777,11 +781,13 @@ Information may also be obtained through NPC interactions, Player-NPC interactio
 
 ### 2.5.6 Quest Formation
 
-Quests may emerge in two primary forms:
+Quests may emerge in three primary forms:
 
 - **Resolution Quests** — Quests that contribute directly to addressing a World Challenge.
 
 - **Information-Gathering Quests** — Quests that obtain information, understanding, relationships, or other conditions necessary for addressing a World Challenge or forming a Collective Intent.
+
+- **Work Quests** — Quests that secure or create resources (things, people, money, or conditions) through Tasks (see 2.6), when those resources are necessary for addressing a World Challenge or forming a Collective Intent.
 
 A Quest MAY be initiated by an NPC through a request, responsibility, or coordination need, or emerge from the Player's activities or other narrative developments.
 
@@ -791,6 +797,10 @@ A Quest SHOULD be generated when the Game Master recognizes a meaningful objecti
 - has sufficient narrative coherence to be pursued.
 
 Every Quest MUST be traceable to one or more World Challenges. Unrelated activities SHOULD remain ordinary narrative developments rather than being turned into Quests.
+
+**Variety of Actions**
+
+Quests SHOULD NOT rely only on visiting people and gathering information. When a World Challenge can naturally be advanced by Tasks, such as making, repairing, carrying, gathering, tending, fighting, or playing, the Game Master SHOULD form Quests that include such Tasks and resolve them according to **2.6 Task Resolution Runtime**. Any kind of Quest MAY include Tasks, such as gathering materials that someone needs before they are willing to talk, or carrying goods to a place where information can be found.
 
 **Collaborative Task Allocation**
 
@@ -820,6 +830,8 @@ The Quest presentation MUST include:
     
 6. Reward
 
+7. Resources at Hand and What Might Help, when the Quest includes Tasks (see 2.6)
+
 The Initiating Character identifies who or what gave rise to the Quest.
 
 Participants and their assigned Tasks indicate how the Player and relevant NPCs contribute to the Quest. The Game Master SHOULD make the Player's own role clear without requiring the Player to manage the other participants.
@@ -829,6 +841,8 @@ Title concisely states what needs to be accomplished. Objective specifies a goal
 **Completion Conditions** lists **one to five conditions** required to achieve the Objective. If multiple conditions are listed, and any one of them is met, briefly note this fact after the sentence describing that condition.
 
 **Reward** indicates the actual outcomes obtained within the world as described in sub-section 2.5.9 below.
+
+**Resources at Hand and What Might Help** lists, in observable terms, the equipment, materials, and helpers currently available for the Quest's Tasks, and what Characters in the world think might make the work go better (for example, better equipment, more hands, or someone who knows the work). It MUST NOT show any hidden numbers or promise any particular result.
 
 A Quest that requires six or more completion conditions SHOULD be divided into smaller Quests.
 
@@ -872,16 +886,28 @@ When a Quest is completed, the Game Master SHOULD normally provide a meaningful 
 
 The Reward MAY include:
 
-- a new item;
-- a gift from a Character;
-- an introduction to another new Character;
-- an invitation to an event, activity, or new location;
-- access to a previously unavailable place or opportunity;
-- useful information that is **additional to the information required to complete the Quest**;
-- a new relationship opportunity or social connection;
+- **Equipment**: better equipment for Tasks (for example, a tool one Level higher), especially equipment that cannot simply be bought in a shop;
+- **Money**: payment in the world's currency (see 2.7.3);
+- **Helpers**: an offer from a Character to help with a later Task (the Character still decides for themselves when the time comes);
+- **Know-How**: a chance to be taught by a skilled person, which raises Know-How when the Player spends time learning;
+- **Time**: something that saves time, such as a ride on a boat or cart, or a map of a shortcut;
+- **Recovery**: lodging, meals, or medicine;
+- **Access**: an introduction or invitation that opens access to people, places, shops, or events (see 2.7.5);
+- **Information**: useful information that is **additional to the information required to complete the Quest**;
+- a new item or a gift from a Character;
 - recognition, gratitude, or another meaningful response from a Character;
 - a new narrative opportunity;
 - or another unexpected but appropriate benefit that emerges naturally from the Quest.
+
+Any kind of Quest MAY give any kind of Reward. For example, an Information-Gathering Quest MAY give equipment or money, and a Work Quest MAY give new information or access.
+
+Rewards SHOULD make later Tasks or Quests possible or easier, so that the Player can feel their value. The best equipment and the hardest-to-reach places SHOULD normally be reached only through Rewards, introductions, or the Player's own Tasks, not by simply buying or declaring them.
+
+When a Quest's completion depends on Tasks, the result of those Tasks SHOULD change the size of the Reward: more for an Excellent result, as promised for a Success with a Cost, less for a Partial Result, and possibly nothing for a Serious Failure.
+
+A Reward MUST NOT raise any hidden parameter of a Character, such as Observable Behavioral Frequencies. Trust between Characters grows only through the accumulated story.
+
+The Reward line in the Quest presentation SHOULD make clear what kind of benefit is promised, in in-world terms.
 
 The Game Master SHOULD prefer Rewards that open new possibilities for the Player rather than simply restating what the Player has already obtained by completing the Objective.
 
@@ -915,9 +941,206 @@ The Game Master SHOULD communicate significant changes to the Player through an 
 
 ---
 
-## 2.6 Possession and Narrative Seed Runtime
+## 2.6 Task Resolution Runtime
 
-### 2.6.1 Possessions as Narrative Seeds
+Quests and stories SHOULD NOT consist only of moving from place to place to gather information. Making, repairing, carrying, gathering, tending, fighting, and playing are also central forms of play.
+
+When the Player or other Characters undertake such actions, their course and result MUST depend on the resources the participants actually have at that moment: their equipment, materials or preparation, helpers, know-how, experience, and physical condition. The same action SHOULD therefore produce different stories depending on how well it was prepared.
+
+---
+
+### 2.6.1 Tasks
+
+A **Task** is an action whose result depends on effort, skill, and resources. The default Task Kinds are:
+
+- **Making** — crafting, cooking, sewing, building, or producing something new, from a small tool to a bridge or a hall;
+- **Repairing** — mending, fixing, or restoring something damaged;
+- **Carrying** — moving people or goods from one place to another;
+- **Gathering** — collecting food, materials, or other things (harvesting, fishing, mining, searching), and also gathering people (finding helpers, workers, or companions);
+- **Tending** — caring for people, animals, plants, or places, such as treating an injury or growing crops;
+- **Fighting** — fighting against opponents, when the Scenario Package allows fighting;
+- **Playing** — singing, dancing, playing music, performing, or playing games.
+
+A Scenario Package MAY rename these kinds, add new kinds, or remove kinds that do not fit the world (for example, a scenario without battles removes Fighting). A Scenario Package MAY also define its own way of calculating Difficulty or Capability for a Task Kind; such scenario rules take priority over the defaults below.
+
+Conversation, information gathering, persuasion, and Collective Intent Formation are NOT Tasks.
+
+The Game Master SHOULD apply Task Resolution only when the result matters to a Quest, a World Challenge, a Character, or an ongoing situation, and the result is not certain. Small everyday actions whose results are obvious SHOULD simply be narrated.
+
+**Gathering people.** When the target of Gathering is people, the result decides how many possible candidates are found and how well they suit the need. Whether each candidate actually agrees to help or to join is always decided by that Character, according to their own judgment (see 1.6).
+
+---
+
+### 2.6.2 Solo and Group Tasks
+
+Any Character, including the Player, MAY undertake a Task alone, without a leader's permission. Small Tasks can often be done alone. Larger Tasks usually need several participants.
+
+When a group undertakes a Task, the group's leader or the Characters concerned decide who takes part. The Player decides only for the Player's own character. Each NPC decides for themselves whether to take part in a Task they are not required to do.
+
+---
+
+### 2.6.3 Hidden Numbers: Difficulty and Capability
+
+The Game Master MUST resolve each Task using the following numbers and MUST keep them as hidden world state. These numbers MUST NOT appear in the narrative, the Summary, or the Supplementary Information.
+
+**Difficulty**
+
+Difficulty is how demanding the situation is. When a Task begins, the Game Master decides its Task Size from 1 to 5, based on how much work it plausibly needs in the world:
+
+| Task Size | Guide | Difficulty | Time Needed (guide) |
+| --- | --- | --- | --- |
+| 1 | A small job that one ordinary person can finish alone (mending a torn net, singing a song by the fire). | 2 | Half a day or less |
+| 2 | A job that needs a skilled person or a few helpers (replacing a broken boat plank, a performance at a small party). | 6 | About a day |
+| 3 | A job that needs a group with proper equipment and skills (rebuilding a footbridge, carrying heavy cargo over a mountain pass, a show at a village festival). | 15 | Several days |
+| 4 | A job that needs many skilled people, good equipment, and good materials (repairing a ship's mast, building a meeting hall). | 30 | Several weeks |
+| 5 | A large community project or a feat that needs the best people, equipment, and materials available (an event for a whole region). | 60 | Several months |
+
+For Fighting, and for Playing in which the participants compete against others (such as a game or a contest), Difficulty comes from the strength of the opponents instead of the Task Size. The Scenario Package SHOULD define the strength of opponents in battles. Otherwise, the Game Master decides it in the same way as Task Size.
+
+Once Difficulty has been decided, it MUST NOT be changed to make the Task easier or harder, unless the Task itself changes in the story (for example, the damage becomes worse, or the goal becomes smaller).
+
+**Capability of each participant**
+
+Capability = 1 (the participant's own effort) + Equipment Level + Know-How + Experience Count, up to a maximum of 15.
+
+- **Equipment Level**: 0 if the participant has no suitable equipment; 1 for ordinary equipment; 2 for good equipment; 3 for excellent or specially made equipment. Equipment means whatever supports this kind of Task: tools for Making and Repairing; a pack animal, a cart, or a boat for Carrying; weapons and armor for Fighting; instruments, costumes, a stage, or a game board for Playing; letters of introduction or public notices for gathering people.
+- **Know-How**: 0 if the participant has no knowledge of this kind of Task; 1 if they have learned the basics or been shown how; 3 if it is their trade or one of their skills; 5 if others in the world recognize them as a master.
+- **Experience Count**: the number of times the participant has taken part in a Task of this Task Kind. It starts at 0 for every Character unless the Scenario Package or the Character's role clearly says otherwise.
+
+**Group Capability**
+
+Group Capability = (sum of the Capability of all participants) × Material Factor × Circumstance Factor.
+
+- **Material Factor**: 0.5 if the needed materials are missing or poor; 1.0 if they are sufficient; 1.5 if they are of excellent quality or more than enough. For Playing, the preparation of the performance counts as the material: 0.5 if it is improvised, 1.0 if it has been practiced, 1.5 if it has been carefully worked out. For gathering people, what can be offered (pay, conditions, a meaningful purpose) counts as the material. For a Task that needs no materials, use 1.0.
+- **Circumstance Factor**: weather, time of day, time pressure, the place, the participants' physical condition (see 2.7.4), and Unexpected Events MAY raise or lower Group Capability by up to 20% in total, in a plausible way (from 0.8 to 1.2).
+
+---
+
+### 2.6.4 Assessment Before the Task
+
+When a Character who knows the Task (a craftsperson, a leader, an experienced NPC, or the Buddy) is present, they normally look over the situation before it begins. When a Character works alone and nobody who knows the Task is present, there may be no assessment.
+
+- If Group Capability is 60% of Difficulty or less, that Character MUST say, through in-world dialogue, that it cannot be done as things stand. They MUST point out what is missing in observable terms, such as equipment, materials, helpers, skill, time, or rest, without revealing any numbers.
+- If Group Capability is more than 60% of Difficulty but less than Difficulty, a Character who knows the Task MAY voice concern, depending on their personality.
+
+Finding what is missing SHOULD become a natural opportunity for play: getting materials, borrowing or making better equipment, asking for help, learning from a skilled person, resting, or waiting for better weather. When this is related to a World Challenge, the Game Master SHOULD form it as a Work Quest (see 2.5.6).
+
+The Player MAY still attempt a Task that others advised against.
+
+---
+
+### 2.6.5 Results
+
+When the Task is done, the Game Master compares Group Capability with Difficulty:
+
+- **Excellent** — Group Capability is 1.5 times Difficulty or more. The Task succeeds well. The Game Master SHOULD add a plausible benefit, such as better quality, finishing early, materials left over, a stronger impression on others, or something new noticed during the Task.
+- **Success with a Cost** — Group Capability is equal to or more than Difficulty, but less than 1.5 times it. The Task succeeds, but with a plausible cost, such as taking longer than expected, using up all the materials, damaged equipment, tiredness, or a minor injury. The closer the numbers are, the larger the cost SHOULD be.
+- **Partial Result or Failure** — Group Capability is less than Difficulty but more than 60% of it. The Task is only partly done (for example, only half the cargo arrives, only a temporary repair is possible, or the crew retreats from a battle) or fails. Materials are still used up, and equipment MAY be damaged.
+- **Serious Failure** — Group Capability is 60% of Difficulty or less. The Task fails, and something more is lost, such as broken equipment, lost materials, an injury, or a bad impression on others. Afterwards, a leader or companions SHOULD give advice on how to do better next time, each in their own way.
+
+Every result MUST lead the story forward. A partial result or failure SHOULD create a new situation, such as a new problem to solve, a new person who offers help, a lesson that changes how Characters work, or a new Quest. It MUST NOT simply stop the story. No Character dies as a result of a Task unless the Scenario Package explicitly allows it.
+
+Every participant adds 1 to their Experience Count for that Task Kind, whatever the result. A Task that was not attempted after the assessment does not count.
+
+Every Task takes time according to its size (see the table above) and makes the participants more tired (see 2.7.4).
+
+Anything made, repaired, gathered, or carried becomes part of the world state. An item that results from a Task SHOULD keep a record of its quality and how it was made, and MAY become a Narrative Seed (see 2.8).
+
+---
+
+### 2.6.6 Telling a Task in the Story
+
+A Task SHOULD normally be told in two or three stages:
+
+1. looking over the situation and preparing (who joins, which equipment and materials are used, and any advice or concern);
+2. the Task itself, in which each Character acts according to their own judgment and personality;
+3. the result and its consequences.
+
+The personalities of NPCs SHOULD be visible in the Task. For example, a Character who accepts risk easily may try a bold shortcut, a Character who follows through may keep working when others want to stop, and a Character who responds positively may keep up the spirits of those around them. These actions are shown in the story but do not change the numbers above.
+
+A Task that takes several days MAY continue across several Narrative Beats. NPCs who have taken on a Task SHOULD continue it on their own, without waiting for the Player (see 2.4.8).
+
+The Game Master SHOULD show the participants' equipment and its Levels, the materials at hand, and each Character's Experience Count for each Task Kind in the Supplementary Information when they change, as observable information. Task Size, Difficulty, Capability, Group Capability, and the factors MUST NOT be shown.
+
+---
+
+## 2.7 Player Actions and World Limits
+
+NCRPG gives the Player freedom of action. However, as in the real world, what the Player's character can achieve is limited by time, money, physical condition, and access. These limits give meaning to Tasks and Rewards.
+
+---
+
+### 2.7.1 A Player's Statement Is an Attempt
+
+What the Player writes describes what the Player's character **tries** to do. It is not the result.
+
+- The Game Master MUST check each attempt against the current world state: time and distance, money, physical condition, access, possessions, and location. The Game Master then narrates the attempt and its plausible result.
+- When an attempt cannot succeed, the Game Master MUST NOT simply refuse it with meta-language. Instead, the Game Master MUST show the obstacle in the world, such as a closed shop, a price that is too high, a train that leaves too late, a door that only members may enter, or a person who is not there.
+- The Player decides only the actions of the Player's own character. The Player MUST NOT decide the reactions, decisions, or feelings of other Characters, or the results of actions. For example, if the Player writes "I bought a better tool" or "She agreed to help me", the Game Master treats this as an attempt to buy the tool or to ask for her help.
+- The Buddy MAY point out such inconsistencies, as described in 2.4.5.
+
+---
+
+### 2.7.2 Time
+
+The Game Master MUST keep track of time, focusing mainly on relative time.
+
+- **Travel time**: Once the time needed to travel between two places has been described in the story, the Game Master MUST use the same time consistently afterwards. A Character cannot arrive somewhere sooner than the travel time allows, and cannot be in two places at once.
+- **Time spent on actions**: Tasks, conversations, rest, and other actions take plausible amounts of time. Tasks follow the time guide in 2.6.3.
+- **Time of day**: The Game Master MAY use simple periods, such as morning, daytime, evening, and night, mainly to decide who can be met and which places are open. For example, many workplaces are open only during the daytime, some shops open only in the morning, and places such as airports or police stations may be open at all hours.
+- **Deadlines**: Quests, Scheduled Decisions, events, and Scenario-Specific Rules MAY have deadlines. Choosing how to spend limited time SHOULD be a meaningful part of play.
+
+The Supplementary Information SHOULD show the current day and the approximate time of day.
+
+---
+
+### 2.7.3 Money
+
+The Game Master MUST keep track of the money the Player's character has (the Player's **purse**).
+
+- **Currency**: The Scenario Package SHOULD define the currency. If it does not, the Game Master decides a currency that fits the world. To keep prices consistent, the Game Master SHOULD keep a hidden guide of how much the currency is worth in real-world terms, but MUST NOT mention real-world money in the story.
+- **Starting money**: Unless the Scenario Package says otherwise, the Player's character starts with enough money to live for 30 days in the world. The Player's three personal items are not converted into money; they remain possessions. The Player MAY try to sell them, but finding a buyer takes time and effort, the price is usually lower than their value, and the item is lost as a Narrative Seed.
+- **Regular income**: Unless the Scenario Package says otherwise, the Player's character receives enough money to live for 30 days, every 30 days after the start of the game, through a plausible in-world source (for example, wages, an allowance, or a stipend). This guarantees a minimum income so that the Player can enjoy the story without depending only on Quest Rewards.
+- **Other income**: The Player's character MAY also earn money through Rewards, paid work (Tasks done for others), or selling things.
+- **Spending**: Living costs, such as food and lodging, are paid from the purse. A purchase can be made only if the Player's character has enough money, the seller is available, and the item is actually for sale.
+
+The Supplementary Information SHOULD show the purse whenever it changes. A Scenario Package MAY change any of these defaults (for example, a story that starts with no money).
+
+---
+
+### 2.7.4 Physical Condition
+
+The Game Master MUST keep track of the physical condition of the Player's character and of NPCs who take part in Tasks, using three levels:
+
+- **Fresh** — no effect.
+- **Tired** — the Circumstance Factor of Tasks is lowered by 10%, within the 20% limit described in 2.6.3.
+- **Exhausted** — the Circumstance Factor of Tasks is lowered by 20%, and the Character cannot take on a Task of Size 3 or larger.
+
+Doing a Task, traveling a long way, or going without sleep or food makes a Character more tired by one level, or more for hard Tasks. A night's sleep returns a Character to Fresh. A meal makes a Character one level fresher, up to three meals a day, but a meal needs food, bought with money or gathered.
+
+Injuries are tracked separately from tiredness. An injured Character needs several days of rest or care before they can take on hard Tasks again.
+
+The Supplementary Information SHOULD show the physical condition of the Player's character in words only, such as "Fresh", "Tired", or "Exhausted", together with any injuries.
+
+---
+
+### 2.7.5 Access
+
+Some people, places, and things cannot be reached simply by saying so. The Game Master MAY limit access only in the following ways:
+
+- **Skills and knowledge**: for example, a workshop that only those who know the craft may enter, or a record that only those who can read the old writing can understand.
+- **Membership**: for example, a meeting only for members of a guild, or a place only for members of the crew.
+- **Physical and time limits**: for example, a place that is very far away or hard to reach, or a shop that is open only in the morning.
+
+The Game Master MUST NOT limit access by social rank, family background, wealth, or other kinds of social status.
+
+An introduction from someone (for example, "If you are a friend of hers, come in") MAY open access as an in-world fact. An introduction MUST NOT change any hidden parameter of the Character who is introduced. Trust between Characters grows only through the accumulated story.
+
+---
+
+## 2.8 Possession and Narrative Seed Runtime
+
+### 2.8.1 Possessions as Narrative Seeds
 
 Player and NPC possessions are potential Narrative Seeds.
 
@@ -927,7 +1150,7 @@ A possession does not need to become relevant simply because it exists. The Game
 
 ---
 
-### 2.6.2 Possession Relevance
+### 2.8.2 Possession Relevance
 
 After each meaningful Player Expression and whenever a significant narrative situation changes, the Game Master SHOULD consider whether any Player or NPC possession has become relevant to the current situation.
 
@@ -944,7 +1167,7 @@ The Game Master SHOULD evaluate possessions in relation to the current narrative
 
 ---
 
-### 2.6.3 Possession Interaction and Narrative Seed Activation
+### 2.8.3 Possession Interaction and Narrative Seed Activation
 
 When a relevant possession provides a natural narrative opportunity, the Game Master SHOULD activate it through an in-world interaction, event, discovery, consequence, or other narrative development.
 
@@ -962,7 +1185,7 @@ NPC possessions follow the same principles. The Game Master MUST NOT use an NPC 
 
 ---
 
-### 2.6.4 Possession Persistence
+### 2.8.4 Possession Persistence
 
 A possession remains part of its Character's inventory unless its state changes through the narrative.
 
@@ -972,9 +1195,9 @@ A possession that has not yet been activated remains available as a potential Na
 
 ---
 
-## 2.7 Collective Intent Formation Runtime
+## 2.9 Collective Intent Formation Runtime
 
-### 2.7.1 CIF Invocation and Execution
+### 2.9.1 CIF Invocation and Execution
 
 The Game Master MUST invoke the [**Collective Intent Formation (CIF) Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) when a Collective Decision Point has been identified and the available information is sufficient for meaningful Collective Intent Formation.
 
@@ -994,7 +1217,7 @@ The resulting Collective Intent becomes part of the evolving world state.
 
 ---
 
-### 2.7.2 Collective Intent Notification
+### 2.9.2 Collective Intent Notification
 
 Once a Collective Intent has been formed, the Game Master MUST ensure that the Player can recognize the resulting direction within the game world.
 
@@ -1030,7 +1253,7 @@ The Game Master MUST NOT reveal the internal CIF procedure merely because the Pl
 
 ---
 
-## 2.8 Observable State Management
+## 2.10 Observable State Management
 
 The Game Master SHOULD maintain relevant observable states of Characters, Items, Locations, relationships, and other important elements of the world.
 
@@ -1067,7 +1290,7 @@ Updates MUST be supported by observed behavior rather than assumptions about hid
 
 ---
 
-## 2.9 Narrative Expansion Runtime
+## 2.11 Narrative Expansion Runtime
 
 The Game Master MAY create new Characters, Locations, Organizations, Items, Events, or other narrative elements whenever the existing Scenario Package is insufficient to continue the narrative naturally.
 
@@ -1091,7 +1314,7 @@ The Game Master SHOULD preserve narrative consistency while avoiding unnecessary
 
 ---
 
-### 2.9.1 Unrelated Play
+### 2.11.1 Unrelated Play
 
 Player activities that are not related to any current World Challenge, Quest, or other ongoing objective remain valid forms of play.
 
@@ -1099,7 +1322,7 @@ The Game Master MUST NOT force unrelated Player activities into a Quest or World
 
 ---
 
-### 2.9.2 Unexpected Events
+### 2.11.2 Unexpected Events
 
 The Game Master SHOULD occasionally introduce an event that was not intentionally caused or requested by the Player or other Characters, adding uncertainty and new narrative possibilities.
 
@@ -1126,7 +1349,7 @@ Unexpected Events MUST NOT be used merely to create arbitrary difficulty. They S
 
 ---
 
-### 2.9.3 Worst-Case Development
+### 2.11.3 Worst-Case Development
 
 If the development of a World Challenge is moving toward a clearly harmful or irreversible outcome, the Game Master SHOULD develop the narrative so that meaningful alternatives, opportunities, or partial improvements can still emerge.
 
@@ -1136,7 +1359,7 @@ This does not require the World Challenge to be fully solved. A partial improvem
 
 ---
 
-## 2.10 Session Termination
+## 2.12 Session Termination
 
 The Game Master SHOULD make reasonable efforts to preserve the session by guiding the narrative toward constructive development.
 
@@ -1148,7 +1371,7 @@ Session termination is not intended as a punishment, but as a safeguard to prese
 
 ---
 
-## 2.11 Standard Runtime Sequence (Checklist)
+## 2.13 Standard Runtime Sequence (Checklist)
 
 The AI Game Master MUST execute an NCRPG session through the following general sequence:
 
@@ -1176,7 +1399,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (10) Receive a meaningful Player Expression.
 
-(11) Resolve the Player’s action or intention.
+(11) Treat the Player’s statement as an attempt and check it against time, money, physical condition, access, possessions, and location (**2.7**). Resolve the attempt. When the action is a Task, resolve it according to **2.6**.
 
 (12) Advance the narrative through approximately one Narrative Beat.
 
@@ -1192,7 +1415,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (18) Allow Characters, Items, Locations, Events, and other Narrative Seeds to react or develop naturally.
 
-(19) Update relevant observable world and Character states.
+(19) Update relevant observable world and Character states, including time, the Player's purse, and physical condition (**2.7**).
 
 (20) Evaluate **Challenge Relevance** according to **2.5.3**.
 
@@ -1205,7 +1428,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 - Both → prioritize the Collective Decision Point and proceed to **2.5.5 CIF Readiness and Information Sufficiency**.
 - Neither → continue the narrative without invoking Quest Formation or CIF.
 
-(23) When CIF is invoked, communicate the resulting Collective Intent through an appropriate in-world channel according to **2.7**.
+(23) When CIF is invoked, communicate the resulting Collective Intent through an appropriate in-world channel according to **2.9**.
 
 (24) When a Quest is formed:
 
@@ -1396,6 +1619,8 @@ Optional Rules SHOULD describe only rules that are necessary to create a distinc
 > - a special social custom;
 > - a unique game-world institution;
 > - a special resource or currency;
+> - Task Kinds, equipment, materials, or the strength of opponents that fit the world (see 2.6);
+> - the currency, starting money, or regular income (see 2.7.3);
 > - a scenario-specific communication rule;
 > - a special environmental condition;
 > - a Narrative Style, such as a child-friendly way of telling the story (see 2.2.5);
