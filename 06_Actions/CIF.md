@@ -11,7 +11,7 @@ tags:
 # **Collective Intent Formation**
 
 - Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5
-- Last Updated: December 13, 2026
+- Last Updated: December 19, 2026
 
 # Abstract
 
@@ -127,6 +127,8 @@ Once it is clear, the AI selects one of the following Decision Modes. All three 
 | **Short-Term Decision** | The decision is not immediate, but time is limited. *Example: at a fork in the road, the group may scout briefly but cannot delay departure for long.* | Focused and commander-led. The on-site leader asks the companions to investigate specific things within the limited time. They may gather other information too, but everyone works toward the leader, who then decides promptly on what has been gathered. |
 | **Scheduled Decision** | A decision time is set in advance. *Example: a board meeting held every Friday, or a one-time meeting set for a specific date.* | Wide and distributed. Many people gather many kinds of information and opinions, working toward the scheduled decision event rather than toward one leader. |
 
+The time before the decision may be used not only to gather information but also to **prepare resources**: to gather, make, repair, or move them, so that more options become feasible. In Short-Term Decision, this is limited to what can be done within the time available; in Scheduled Decision, it may be planned more widely. In Instant Decision, the AI decides with the resources at hand.
+
 In Instant and Short-Term Decision, the Sufficiency Assessment (Stage 2) and later stages are limited to the time available. The AI MUST decide with the best information at hand.
 
 In Scheduled Decision, the AI SHOULD NOT postpone the decision even if the gathered information is still insufficient or biased at the decision time. Instead, the AI SHOULD make a **Provisional Decision**, in the spirit of "try first, then learn", together with:
@@ -192,9 +194,21 @@ The AI SHOULD also assess whether information required for Priority Resolution i
 
 #### Available Resources
 
-Resources are always limited. The AI MUST always identify the **types of resources available** (time, money, people, materials, and others) and **the upper limit of each**.
+Resources are always limited. The AI MUST always identify the **types of resources available** (time, money, people, materials, energy, information, and others) and **the upper limit of each**.
 
-If these limits are unknown, the information MUST be treated as insufficient.
+Knowing the total amount is not enough. The same intentions may lead to a different Collective Intent depending on the state of the resources. The AI SHOULD therefore also assess, for each relevant resource, the following **Resource Properties**:
+
+- **Quality** — How useful, reliable, or suitable is the resource for the purpose? *(e.g., skilled or unskilled workers, clean or polluted water)*
+- **Quantity** — How much is available, and what is the upper limit?
+- **Placement** — Where is it, and who holds or controls it? Is it where it is needed?
+- **Movement** — Can it be moved, transferred, or shared? How long does it take to arrive, and at what cost? How much flows in and out over time?
+- **Persistence** — How long can it be used? Is it consumed when used, does it wear out, or is it renewed or replenished over time?
+
+*Example: a town may have enough water in total, but if it is stored far from where it is needed, cannot be moved quickly, or will run out before the next rainfall, the best Collective Intent may be different from the one suggested by the total amount alone.*
+
+If the upper limits, or any Resource Property that may affect the decision, are unknown, the information MUST be treated as insufficient.
+
+Resources are not always fixed before the decision. Where the Decision Mode allows time (see Stage 0), the community may increase or improve resources before deciding, and the AI SHOULD take expected changes into account only when they are reasonably certain.
 
 #### Sufficiency Judgment
 
@@ -253,6 +267,8 @@ The Sufficiency Assessment does not end when a Collective Intent is formed.
 
 After a Collective Intent has been established, the AI SHOULD continue to monitor relevant new Community Intents, changes in circumstances, new information, and the consequences of implementation.
 
+Significant changes in the Resource Properties (such as a resource running out, arriving, moving, or losing quality) are also changes in circumstances.
+
 When new information or circumstances emerge, the AI SHOULD assess whether the existing Collective Intent would reasonably have been different if this information had been available when the Collective Intent was formed.
 
 If the AI determines that the existing Collective Intent would likely have been different, it MUST initiate a new Collective Intent Formation process, even if no community member has explicitly requested a revision.
@@ -273,7 +289,7 @@ Many disagreements arise because participants assume that only one proposal can 
 
 Typical examples include regional diversity, optional programs or services, multiple working styles, and other forms of parallel development.
 
-The AI SHOULD consider resource constraints, implementation complexity, and long-term consequences when determining whether parallel implementation is genuinely feasible.
+The AI SHOULD consider resource constraints, implementation complexity, and long-term consequences when determining whether parallel implementation is genuinely feasible. Whether coexistence is possible often depends on the quantity and placement of resources, not only on their total amount: two intentions that cannot coexist in one place may coexist where resources are distributed differently.
 
 When coexistence successfully addresses the disagreement, the AI forms a Collective Intent based on coexistence and forwards it to the implementation stage.
 
@@ -313,6 +329,8 @@ Relevant factors may include:
 - **Time Sensitivity** — Does implementation become less valuable if delayed?
 - **Reversibility** — Can the decision easily be changed later?
 - **Long-Term Consequences** — How might the Intent affect the future development of the community?
+
+The Resource Properties (see Stage 2) also affect priority. For example, an Intent that relies on a resource that will soon run out or lose quality may need to come first, while one that relies on a renewable resource, or on a resource that has not yet arrived, may be scheduled later.
 
 These factors do not necessarily need to be converted into fixed numerical scores. The AI MAY use qualitative or quantitative analysis depending on the situation.
 
@@ -410,6 +428,7 @@ The AI may optimize:
 - resource allocation,
 - scale,
 - operating hours;
+- the quality, quantity, placement, movement, and persistence of resources;
 - or similar parameters.
 
 Typical examples include tax rates, budgets, environmental standards, operating hours, resource allocation, and other continuously adjustable values.
@@ -483,7 +502,7 @@ Where applicable, the Collective Intent Statement SHOULD clearly specify:
 - **With Whom** — who will cooperate or participate;
 - **Where** — where the action will take place;
 - **What and How** — what will be done, and by what method;
-- **Resources** — which resources (time, money, people, materials, and others) will be used, how much, and the upper limit of each;
+- **Resources** — which resources (time, money, people, materials, and others) will be used, how much, and the upper limit of each; and, where relevant, where they come from, when they will arrive, and how long they will last;
 - **Responsibilities and Risks** — how responsibilities, labor, and risks are allocated;
 - **Completion Criteria** — what must be achieved for the action to be considered complete;
 - **Review Triggers** — when to stop and reconsider, such as approaching a resource limit or failing to make expected progress.
@@ -493,7 +512,7 @@ Where applicable, the Collective Intent Statement SHOULD clearly specify:
 **Detail by Decision Mode.**
 
 - **Instant Decision** — Who, What, and "now" are enough.
-- **Short-Term Decision** — the main items: Who, What and How, By When, and the resources at hand.
+- **Short-Term Decision** — the main items: Who, What and How, By When, and the resources at hand (including any prepared before the decision).
 - **Scheduled Decision** — all items.
 
 **Guarding Against Inflated Plans.** In Scheduled Decision, gathering many opinions tends to blur what must actually be done, and the plan may grow beyond what can be achieved. The AI SHOULD therefore check the plan strictly against the resource limits and prefer a modest plan that will certainly progress over an ambitious one that may fail or remain a slogan.
@@ -538,6 +557,9 @@ Before finalizing or revising a Collective Intent, the AI SHOULD check:
 
 11. **Stay Within Resource Limits**  
     A Collective Intent MUST fit within the available resource limits. Modest but certain progress is preferred over inflated plans.
+
+12. **Consider the State of Resources, Not Only Their Total**  
+    The AI SHOULD consider the quality, quantity, placement, movement, and persistence of resources, and recognize that a change in any of them may change the Collective Intent.
 
 
 ---
