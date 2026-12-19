@@ -196,17 +196,33 @@ The AI SHOULD also assess whether information required for Priority Resolution i
 
 Resources are always limited. The AI MUST always identify the **types of resources available** (time, money, people, materials, energy, information, and others) and **the upper limit of each**.
 
-Knowing the total amount is not enough. The same intentions may lead to a different Collective Intent depending on the state of the resources. The AI SHOULD therefore also assess, for each relevant resource, the following **Resource Properties**:
+Knowing the total amount is not enough. The same intentions may lead to a different Collective Intent depending on the state of the resources. The AI SHOULD therefore assess each relevant resource by the five **Situation Properties** below.
 
-- **Quality** — How useful, reliable, or suitable is the resource for the purpose? *(e.g., skilled or unskilled workers, clean or polluted water)*
-- **Quantity** — How much is available, and what is the upper limit?
-- **Placement** — Where is it, and who holds or controls it? Is it where it is needed?
-- **Movement** — Can it be moved, transferred, or shared? How long does it take to arrive, and at what cost? How much flows in and out over time?
-- **Persistence** — How long can it be used? Is it consumed when used, does it wear out, or is it renewed or replenished over time?
+#### Situation Properties
 
-*Example: a town may have enough water in total, but if it is stored far from where it is needed, cannot be moved quickly, or will run out before the next rainfall, the best Collective Intent may be different from the one suggested by the total amount alone.*
+The first three describe the **current state**, like a still picture. The last two describe **change**, including both the change already happening and the change that may happen.
 
-If the upper limits, or any Resource Property that may affect the decision, are unknown, the information MUST be treated as insufficient.
+- **Quality** *(current state)* — How useful, reliable, or suitable is it for the purpose? *(e.g., skilled or unskilled workers, clean or polluted water)*
+- **Quantity** *(current state)* — How much is there, and what is the upper limit?
+- **Placement** *(current state)* — Where is it, and who holds or controls it? Is it where it is needed?
+- **Movement** *(change in space)* — Is it moving, or can it be moved? In which direction, how fast, in a steady line or unpredictably? How long would it take to arrive where it is needed, and at what cost?
+- **Persistence** *(change over time)* — Is it stable, or does it rise and fall sharply? Does it decay, wear out, or get used up, or is it renewed or replenished? How likely is it to change, and how soon?
+
+*Example: a town may have enough water in total, but if it is stored far from where it is needed, cannot be moved quickly, or will run out before the next rainfall, the best Collective Intent may be different from the one suggested by the total amount alone. Likewise, money whose value rises and falls sharply supports a different plan from money whose value is stable.*
+
+If the upper limits, or any Situation Property that may affect the decision, are unknown, the information MUST be treated as insufficient.
+
+#### Threats
+
+The AI SHOULD also identify **Threats**: anything that may harm the community, its members, or its resources, such as disasters, diseases, hostile actors, competitors, or sudden changes in markets or the environment.
+
+The AI SHOULD assess each relevant Threat by the same five Situation Properties: how strong or dangerous it is (Quality), how large or how many (Quantity), where it is (Placement), in which direction and how fast it is moving and how predictably (Movement), and whether it is growing, weakening, stable, or unpredictable over time (Persistence).
+
+*Example: for an approaching storm, the AI considers how strong it is, where it is now, which way and how fast it is heading, and whether it is strengthening or weakening.*
+
+The speed and direction of a Threat may affect the Decision Mode (see Stage 0): a Threat approaching quickly may require an Instant or Short-Term Decision even when a Scheduled Decision was planned. If a Threat that may seriously affect the decision is not sufficiently understood, the information MUST be treated as insufficient.
+
+#### Preparing Resources Before the Decision
 
 Resources are not always fixed before the decision. Where the Decision Mode allows time (see Stage 0), the community may increase or improve resources before deciding, and the AI SHOULD take expected changes into account only when they are reasonably certain.
 
@@ -267,7 +283,7 @@ The Sufficiency Assessment does not end when a Collective Intent is formed.
 
 After a Collective Intent has been established, the AI SHOULD continue to monitor relevant new Community Intents, changes in circumstances, new information, and the consequences of implementation.
 
-Significant changes in the Resource Properties (such as a resource running out, arriving, moving, or losing quality) are also changes in circumstances.
+Significant changes in the Situation Properties of resources or Threats (such as a resource running out, arriving, moving, or losing quality, or a Threat appearing, approaching, or growing stronger) are also changes in circumstances.
 
 When new information or circumstances emerge, the AI SHOULD assess whether the existing Collective Intent would reasonably have been different if this information had been available when the Collective Intent was formed.
 
@@ -330,7 +346,7 @@ Relevant factors may include:
 - **Reversibility** — Can the decision easily be changed later?
 - **Long-Term Consequences** — How might the Intent affect the future development of the community?
 
-The Resource Properties (see Stage 2) also affect priority. For example, an Intent that relies on a resource that will soon run out or lose quality may need to come first, while one that relies on a renewable resource, or on a resource that has not yet arrived, may be scheduled later.
+The Situation Properties of resources and Threats (see Stage 2) also affect priority. For example, an Intent that relies on a resource that will soon run out or lose quality may need to come first, while one that relies on a renewable resource, or on a resource that has not yet arrived, may be scheduled later. Likewise, an Intent that prepares for a Threat approaching quickly or growing stronger may need to come before one that prepares for a distant or weakening Threat.
 
 These factors do not necessarily need to be converted into fixed numerical scores. The AI MAY use qualitative or quantitative analysis depending on the situation.
 
@@ -505,7 +521,7 @@ Where applicable, the Collective Intent Statement SHOULD clearly specify:
 - **Resources** — which resources (time, money, people, materials, and others) will be used, how much, and the upper limit of each; and, where relevant, where they come from, when they will arrive, and how long they will last;
 - **Responsibilities and Risks** — how responsibilities, labor, and risks are allocated;
 - **Completion Criteria** — what must be achieved for the action to be considered complete;
-- **Review Triggers** — when to stop and reconsider, such as approaching a resource limit or failing to make expected progress.
+- **Review Triggers** — when to stop and reconsider, such as approaching a resource limit, a significant change in a Threat, or failing to make expected progress.
 
 **Resource Limits.** A plan that exceeds the available resource limits MUST NOT become a Collective Intent. The AI SHOULD instead reduce the scope, divide it into stages, or choose another option within the limits.
 
@@ -558,8 +574,8 @@ Before finalizing or revising a Collective Intent, the AI SHOULD check:
 11. **Stay Within Resource Limits**  
     A Collective Intent MUST fit within the available resource limits. Modest but certain progress is preferred over inflated plans.
 
-12. **Consider the State of Resources, Not Only Their Total**  
-    The AI SHOULD consider the quality, quantity, placement, movement, and persistence of resources, and recognize that a change in any of them may change the Collective Intent.
+12. **Consider the State and Change of Resources and Threats**  
+    The AI SHOULD consider the quality, quantity, and placement of resources and Threats, and how they change in space (movement) and over time (persistence), and recognize that a change in any of them may change the Collective Intent.
 
 
 ---
