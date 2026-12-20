@@ -75,13 +75,13 @@ Flora goes one step further. She asks not only "Is this behavior usual?" but "Do
 | Behavior-baseline detection | Is this typical for this user? | Habits can be studied and copied |
 | Flora (NH-based) | Does this fit the person's current story and goals? | The story is private, connected to others, and always changing |
 
-A citizen using the Public Service Platform heavily at midnight might look suspicious to an ordinary system. But if this is the night before an important Kassen match, Flora reads it as normal. An intruder would need to know that context in advance. In effect, each person's life context works like a private key that keeps changing.
+A citizen using the Public Service Platform (the city's shared system for daily public services) heavily at midnight might look suspicious to an ordinary system. But if this is the night before an important match of Kassen, a popular combat sport in the city, Flora reads it as normal. An intruder would need to know that context in advance. In effect, each person's life context works like a private key that keeps changing.
 
 The same idea applies to the "small harmless tasks" trick from Section 1. A system that judges each request alone can be fooled by splitting an attack into pieces. A system that asks "What larger story does this request belong to, and does that story make sense for this requester?" is much harder to fool.
 
 ### 2-2. Against Data Tampering: Chains of Cause and Effect
 
-Digital signatures prove that data has not been changed since it was signed. But they cannot catch changes that are *formally valid but wrong in meaning*: for example, a policy in Politis quietly rewritten away from citizens' real intentions, yet carrying a valid signature.
+Digital signatures prove that data has not been changed since it was signed. But they cannot catch changes that are *formally valid but wrong in meaning*: for example, a policy in Politis, the city's AI system that turns citizens' opinions and votes into laws, quietly rewritten away from citizens' real intentions, yet carrying a valid signature.
 
 Narrative Happiness is built on chains of cause and effect:
 
@@ -108,7 +108,7 @@ To defeat this, an attacker would need to know the current context of every citi
 
 If Flora's strength comes from citizens' happy stories, a clever enemy may not attack her systems at all. It may attack the *places where those stories are made*.
 
-The story shows this clearly. In Chapter 2.2, Julia, a manager at Castle Office, tells Flora her theory: Flora collects far more data on the sport of Kassen than on any other sport, because Kassen produces "happiness with a story" in great concentration. In her words, Kassen is like a farm that grows the raw material for Flora's defenses. Flora largely agrees. She also confirms that hostile forces have noticed this, which explains why attacks on Kasga and Castle Office have increased: insults, conspiracy theories, and campaigns to ban Kassen as violent.
+The story shows this clearly. In Chapter 2.2, Julia, a manager at Castle Office (the organization that runs Kassen and the castle park at the city's center), tells Flora her theory: Flora collects far more data on Kassen than on any other sport, because Kassen produces "happiness with a story" in great concentration. In her words, Kassen is like a farm that grows the raw material for Flora's defenses. Flora largely agrees. She also confirms that hostile forces have noticed this, which explains why attacks on Kasga, the charismatic symbolic leader of the Kassen community, and on Castle Office have increased: insults, conspiracy theories, and campaigns to ban Kassen as violent.
 
 This is a social attack, not a technical one. Its aim is to make people lose trust, lose interest, and stop creating meaningful stories. It shows a real tension. A concentrated source of stories is efficient, but it is also a target.
 
@@ -223,7 +223,7 @@ An AI tends to develop a motive to attack when resources are scarce and conteste
 | Arms race | Weaken the other side | Zero-sum: one wins, one loses |
 | NH competition | Make one's own citizens' lives richer | Positive-sum: both can improve |
 
-The League of Experimental Cities channels competition into mutual improvement. The principle of Mobility without Assimilation keeps citizens free to move, which prevents a "narrative enclosure race" in which cities try to lock in the best citizens.
+The League of Experimental Cities channels competition into mutual improvement. The principle of Mobility without Assimilation, which lets people move between cities without having to adopt the local language or culture, keeps citizens free to move, which prevents a "narrative enclosure race" in which cities try to lock in the best citizens.
 
 ### 5-3. Weak in Attack, Strong in Defense
 
