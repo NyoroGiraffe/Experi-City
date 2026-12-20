@@ -18,7 +18,7 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.30
+- Version: 0.29
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
 - December 20, 2026
 
@@ -1346,12 +1346,15 @@ The listed Challenges are treated as the **initial state of the world's problems
 
 The Creator MAY define the Characters who are expected to appear in the game scenario.
 
-For each NPC, the Creator MAY provide:
+For each NPC, the Creator MAY provide a Character Definition, Initial Observable Behavioral Frequencies, and a Deliberation Ratio. All of them are written in **one table, with one row per NPC**, so that the values of each NPC cannot be mixed up with those of another:
 
-- Character Definition
-- Initial Observable Behavioral Frequencies
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
 
-Character information may be provided in full, in part, or not at all.
+Character information may be provided in full, in part, or not at all. A cell that is not provided is left empty. Each column is explained below.
 
 The standard NPC information and the four standard Behavioral Frequencies are defined in Section 1.8.
 
@@ -1361,15 +1364,7 @@ The creator MUST NOT define secret thoughts or hidden psychological states for C
 
 ### Character Definition (Optional)
 
-The Creator MAY provide the following information:
-
-| Name | Gender | Age | Social Role / Effect on Others |
-| ---- | ------ | --- | ------------------------------ |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
+The Character Definition consists of Name, Gender, Age, and Social Role / Effect on Others.
 
 **Social Role / Effect on Others** describes how the Character currently affects or participates in the lives of other Characters.
 
@@ -1390,15 +1385,7 @@ The creator does not need to specify the exact nature of a relationship unless i
 
 ### Initial Observable Behavioral Frequencies (Optional)
 
-The Creator MAY define initial values for any of the following four standard Observable Behavioral Frequencies defined in Section 1.8:
-
-| Character Name | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance |
-| -------------- | ----------------: | --------------: | -------------: | --------------: |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
+The Creator MAY define initial values for any of the four standard Observable Behavioral Frequencies defined in Section 1.8 (Positive Response, Self-Disclosure, Follow-Through, and Risk Acceptance).
 
 Any frequency that is not provided should be developed naturally by the Game Master during play.
 
@@ -1417,14 +1404,6 @@ The values are expressed on a scale of **0–10**, where 0/10 represents a very 
 Express the NPC's observed tendency to emphasize efficiency, inclusivity, and longevity (long-term sustainability) as a relative ratio, such as "2:3:5". The three values represent the relative proportions of efficiency-oriented, inclusivity-oriented, and sustainability-oriented behavior in relevant observed statements and actions.
 
 They do not represent hidden psychological traits or the frequency of behavior in general (see 1.8). The Game Master SHOULD avoid forced classification when evidence is insufficient.
-
-| Character Name | Deliberation Ratio |
-| -------------- | -----------------: |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
 
 x+y+z=10; x = Efficiency, y = Inclusivity, z = Longevity (defined in 1.8)
 

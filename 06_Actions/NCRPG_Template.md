@@ -9,8 +9,8 @@ tags:
 
 # **NCRPG Scenario Package Template**
 
-- Template Version: 1.4
-- For NCRPG Framework Version: 0.30
+- Template Version: 1.3
+- For NCRPG Framework Version: 0.29
 - December 20, 2026
 
 The Player is not asked to choose a Narrative Style at startup. If a scenario should be told in a particular way (for example, in a child-friendly way), describe that Narrative Style in 3.6 Scenario-Specific Rules. If none is written, the story is told in the Standard style, with natural humor where it fits.
@@ -56,19 +56,15 @@ With that done, the following items are as described below.
 	- (5) [  ]
 
 3.5 NPCs (Optional)
-- Character Definition;
-	- (Name, Gender, Age, Social Role / Effect on Others) = (, , , )
-	- (Name, Gender, Age, Social Role / Effect on Others) = (, , , )
-	- (Name, Gender, Age, Social Role / Effect on Others) = (, , , )
-	- (Name, Gender, Age, Social Role / Effect on Others) = (, , , )
-	- (Name, Gender, Age, Social Role / Effect on Others) = (, , , )
+- Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
-- Initial Observable Behavioral Frequencies and Deliberation Ratio;
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (, /10, /10, /10, /10, x:y:z)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (, /10, /10, /10, /10, x:y:z)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (, /10, /10, /10, /10, x:y:z)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (, /10, /10, /10, /10, x:y:z)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (, /10, /10, /10, /10, x:y:z)
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | /10 | /10 | /10 | /10 | x:y:z | |
+| | | | /10 | /10 | /10 | /10 | x:y:z | |
+| | | | /10 | /10 | /10 | /10 | x:y:z | |
+| | | | /10 | /10 | /10 | /10 | x:y:z | |
+| | | | /10 | /10 | /10 | /10 | x:y:z | |
 
 3.6 Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules: [  ]
