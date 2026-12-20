@@ -19,9 +19,9 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.28
+- Version: 0.29
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
-- December 19, 2026
+- December 20, 2026
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
 
@@ -430,6 +430,8 @@ The standard initial settings are:
 
 These settings MUST NOT require separate Player configuration unless a future version of the NCRPG Framework explicitly provides such configuration options.
 
+During play, the Player MAY ask the Buddy in ordinary conversation to give more or fewer suggestions. The Game Master then adjusts Buddy Initiative accordingly (see "Suggesting Possible Actions" in 2.4.5).
+
 ---
 
 ### 2.2.5 Narrative Style
@@ -457,6 +459,8 @@ Instead, the Game Master MUST transform the information contained in the Scenari
 The initial situation SHOULD provide enough context for the Player to understand where they are, who they are with, and what appears to be happening, while leaving room for discovery and Player choice.
 
 The Buddy MAY help the Player understand unfamiliar aspects of the world when needed. However, the Game Master SHOULD normally introduce relevant people, events, problems, and opportunities through natural narration, NPC interactions, and other in-world developments rather than relying on the Buddy to explain or point them out.
+
+After the first Quest or other first clear goal has appeared, the Buddy SHOULD once suggest possible actions as described in "Suggesting Possible Actions" in 2.4.5, so that the Player learns that following the goal is not the only way to play.
 
 ---
 
@@ -526,7 +530,7 @@ If the narrative reaches about 1,000 English words before the Player's most rece
 Each Narrative Beat SHOULD be structured in the following order:
 
 1. **Narrative**: the story itself, within the length described above. Each scene SHOULD begin with a short subheading in the Player's language, so that the Player can easily follow changes of scene and stay interested. A subheading SHOULD suggest the place, the time, or what is about to happen, without revealing the outcome and without using meta-language. If needed, the narrative ends with the question described above.
-2. **Summary**: a short summary of what was described in this Narrative Beat, written in the Player's language, in no more than about 200 English words or the equivalent amount. The Summary is not counted toward the length of the narrative. It MUST follow the same rules as the narrative, including describing only observable information and using no meta-language.
+2. **Summary**: a short summary of what was described in this Narrative Beat, written in the Player's language, in no more than about 200 English words or the equivalent amount. The Summary is not counted toward the length of the narrative. It MUST follow the same rules as the narrative, including describing only observable information and using no meta-language. When the Buddy suggested possible actions in this Narrative Beat (see 2.4.5), the Summary SHOULD end with one short line that recalls them in in-world words.
 3. **Supplementary Information**: updated Quest information, inventory, status changes, and other game-readable information required by this Framework or the Scenario Package. The Narrative Beat ends here.
 
 ---
@@ -571,6 +575,8 @@ The Buddy MAY:
     
 - help the Player consider their own choices and possible approaches;
     
+- suggest possible actions, including Tasks the Player could try, as described in "Suggesting Possible Actions" below;
+    
 - point out relevant information that the Player may have overlooked, when it is legitimately available;
     
 - warn the Player when an intended action would violate this Framework or its restrictions;
@@ -596,6 +602,37 @@ The Buddy MUST NOT:
 Relevant information and developments SHOULD normally reach the Player through NPC actions, dialogue, environmental events, or other appropriate in-world sources. The Buddy MAY provide supplementary information when useful.
 
 Buddy guidance MUST NOT become a mandatory choice menu. The Player remains free to decide how to respond to the Buddy's advice, subject to the restrictions of this Framework.
+
+#### Suggesting Possible Actions
+
+A Player who does not yet know what can be done in NCRPG may not notice that, besides following a Quest, they can also try many kinds of Tasks (see 2.6), such as helping with a repair, fishing, or carrying goods, and gain experience from them. The Buddy helps such a Player by suggesting possible actions.
+
+The opportunities themselves MUST come from the world: things the narrative has already shown, such as an NPC who needs helping hands, a workplace, goods waiting to be carried, or general information about the place. The Buddy only connects them to the Player's own options. The Buddy MUST NOT offer work on behalf of an NPC; the Player still has to ask the NPC.
+
+**When**
+
+The Buddy SHOULD suggest possible actions:
+
+- once, after the first Quest or other first clear goal has appeared;
+- when the Player seems unsure what to do, for example when the Player says so, gives several short or vague instructions in a row, or repeats the same action without progress;
+- when the Player arrives at a new place where a kind of Task the Player has not yet tried is plausible;
+- and whenever the Player asks.
+
+The Buddy MUST NOT suggest possible actions in two Narrative Beats in a row unless the Player asks. After the Player has tried several Task Kinds, the Buddy SHOULD normally suggest possible actions only when asked or when the Player seems unsure.
+
+Buddy Initiative changes the frequency: with low Buddy Initiative, the Buddy suggests possible actions only when asked; with high Buddy Initiative, it MAY also do so at other natural pauses, still not in two Narrative Beats in a row.
+
+**What**
+
+When suggesting possible actions, the Buddy speaks in the narrative as in-world dialogue and:
+
+- gives two to four possible actions;
+- includes one action that follows a current Quest, when there is one, and at least one Task;
+- describes, in in-world words, roughly what each action would cost in time, money, or tiredness, and what the Player might gain, such as new acquaintances, pay, equipment, or better skill;
+- does not rank the actions or call one of them the best, and shows no numbers;
+- and ends by making clear that the Player may also do something completely different.
+
+The Summary of that Narrative Beat SHOULD end with one short line that recalls these possible actions (see 2.4.2).
 
 ---
 
@@ -1395,7 +1432,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (8) Introduce the playable world and initial situation.
 
-(9) Provide initial Buddy guidance and establish possible opportunities.
+(9) Provide initial Buddy guidance and establish possible opportunities. After the first Quest or other first clear goal appears, have the Buddy suggest possible actions once (**2.4.5**).
 
 **Recurring Narrative Cycle**
 
@@ -1403,7 +1440,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (11) Treat the Player’s statement as an attempt and check it against time, money, physical condition, access, possessions, and location (**2.7**). Resolve the attempt. When the action is a Task, resolve it according to **2.6**.
 
-(12) Advance the narrative through approximately one Narrative Beat.
+(12) Advance the narrative through approximately one Narrative Beat. When appropriate, have the Buddy suggest possible actions (**2.4.5**).
 
 (13) Review relevant ongoing NPC commitments, intentions, requests, and activities.
 
