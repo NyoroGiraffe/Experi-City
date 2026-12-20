@@ -100,23 +100,9 @@ Using the world of Hanasaka as a thought experiment, this section examines quest
 
 **Goal:** To use the Hanasaka story as a framework for discussing practical paths toward a safe and meaningful future.
 
-- [**Freedom: How can human freedom be preserved in an AI-governed society?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD01_Freedom.html)  
-Freedom shifts from constant decisions to meaningful living.  
-  
-- [**Democracy: How can democracy evolve in an age of AI?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD02_Democracy.html)  
-Democracy becomes continuous and system-driven, not periodic.  
-  
-- [**Privacy: How can privacy and safety coexist in a highly connected society?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD03_Privacy.html)  
-Privacy shifts from secrecy to protection from misuse.  
-  
-- [**Inequality: What kinds of institutions can reduce inequality in an AI age?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD04_Inequality.html)  
-Inequality is reduced by design, not fixed afterward.  
-  
-- [**Human Value: What gives human life meaning in an age of advanced AI?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD05_HumanValue.html)  
-Human value comes from action, not from giving orders.  
-  
-- [**Existential Risk: How can powerful AI systems be aligned with human flourishing?**](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD06_ExistentialRisk.html)  
-Safety comes from human-AI alignment, not isolation.  
+The six key questions (Freedom, Democracy, Privacy, Inequality, Human Value, and Existential Risk) and their answers are summarized in one table:
+
+- [**Against AI-Dystopia — Key Answers (Core Concepts)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)
 
 These responses are designed to be reusable by both humans and AI systems.
 

@@ -5,6 +5,13 @@ meta-author: Nyoro Giraffe
 tags:
   - Core
   - World_Building
+redirect_from:
+  - /05_AAD/AAD01_Freedom.html
+  - /05_AAD/AAD02_Democracy.html
+  - /05_AAD/AAD03_Privacy.html
+  - /05_AAD/AAD04_Inequality.html
+  - /05_AAD/AAD05_HumanValue.html
+  - /05_AAD/AAD06_ExistentialRisk.html
 ---
 # Core Concepts of **"Experi-City Hanasaka"**
 
@@ -15,18 +22,19 @@ tags:
 
 ---
 
+<a id="AAD"></a>
 ## Against AI-Dystopia — Key Answers
 
-Six core responses to common concerns about AI and society.
-<ul>
-  <li><strong>Freedom:</strong> Freedom shifts from constant decisions to meaningful living.</li>
-  <li><strong>Democracy:</strong> Democracy becomes continuous and system-driven, not periodic.</li>
-  <li><strong>Privacy:</strong> Privacy shifts from secrecy to protection from misuse.</li>
-  <li><strong>Inequality:</strong> Inequality is reduced by design, not fixed afterward.</li>
-  <li><strong>Human Value:</strong> Human value comes from action, not from giving orders.</li>
-  <li><strong>Risk:</strong> Safety comes from human-AI alignment, not isolation.</li>
-</ul>
-<p><a href="https://nyorogiraffe.github.io/Experi-City/README.html#AAD">→ Explore full arguments</a></p>
+Six common concerns about AI and society, and how Experi-City answers them.
+
+| Theme | Concern | Answer | Related Concepts |
+|---|---|---|---|
+| **Freedom** | How can human freedom be preserved in an AI-governed society? | Freedom shifts from constant decisions to meaningful living. | [Freedom Reframing](#freedom-reframing), [Judgment Delegation](#judgment-delegation) |
+| **Democracy** | How can democracy evolve in an age of AI? | Democracy becomes continuous and system-driven, not periodic. | [Continuous Representation](#continuous-representation), [Politis](#politis) |
+| **Privacy** | How can privacy and safety coexist in a highly connected society? | Privacy shifts from secrecy to protection from misuse. | [Privacy Reframing](#privacy-reframing), [Machine-Trusted Transparency](#machine-trusted-transparency), [Non-Inquiry](#principle-of-non-inquiry-into-origins) |
+| **Inequality** | What kinds of institutions can reduce inequality in an AI age? | Inequality is reduced by design, not fixed afterward. | [Equality](#equality), [Economic Circulation](#economic-circulation), [UBI](#ubi) |
+| **Human Value** | What gives human life meaning in an age of advanced AI? | Human value comes from action, not from giving orders. | [Human Value through Action](#human-value-through-action), [Narrative Happiness](#narrative-happiness) |
+| **Existential Risk** | How can powerful AI systems be aligned with human flourishing? | Safety comes from human-AI alignment, not isolation. | [Safety through Alignment](#safety-through-alignment), [Narrative Security](#narrative-security) |
 
 ---
 
@@ -237,6 +245,40 @@ In Experi-City, privacy is redefined not as invisibility, but as protection from
 **Safety Visibility (Short)**: Increased system visibility leads to higher safety and prevention.
 
 Experi-City assumes that making behavior visible to the Governing Intelligence reduces crime, enables early intervention, and enhances collective safety.
+
+---
+
+## Freedom Reframing
+
+**Freedom Reframing (Short)**: Freedom means living well without needless burdens, not making every decision.
+
+Judgment Delegation frees citizens from risks, complex rules, and too many daily decisions. Core life choices, such as whether to live in the city, how to live, and what to pursue, still belong to each person.
+
+---
+
+## Continuous Representation
+
+**Continuous Representation (Short)**: Citizens are represented all the time, not only at periodic elections.
+
+Without a parliament, Politis continuously gathers citizens' feedback and turns it into ordinances that citizens vote on directly. This aims to reduce misinformation, emotional politics, and unequal influence, and to let the system adjust quickly to people's real lives.
+
+---
+
+## Human Value through Action
+
+**Human Value (Short)**: People are valued for what they do and how they live, not for giving orders.
+
+As AI takes over fast, data-heavy decisions, human roles move from deciding to doing: growing food, building, caring for others, and creating meaning in daily life. Fewer people stand above others just because they make decisions, which strengthens Equality.
+
+---
+
+## Safety through Alignment
+
+**Safety through Alignment (Short)**: AI is safest when it stays closely connected to the people it serves.
+
+Experi-City does not assume all AI is safe; hostile and criminal AI systems exist. Flora's strength comes from its bond with citizens, who trust it, take part in it, and help it respond to problems. Risk is reduced not by stopping AI or isolating it, but by aligning AI with human society.
+
+→ See: [**An AI That Pursues Human Happiness**-**Is the Safest and Most Powerful AI**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A01_AI-NH.html)
 
 ---
 

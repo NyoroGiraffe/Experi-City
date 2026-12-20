@@ -45,7 +45,7 @@ This article is part of the Analysis Series on _Experi-City Hanasaka_ by Nyoro G
 - [Experi-City Hanasaka Official Website](https://nyorogiraffe.github.io/Experi-City/)
 - [GitHub Repository](https://github.com/NyoroGiraffe/Experi-City)
 - Subject: [Flora — The Governing AI](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
-- Related: [Citizens' Values](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), [Against AI-Dystopia 03: Privacy](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD03_Privacy.html)
+- Related: [Citizens' Values](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), [Privacy Reframing](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#privacy-reframing)
 
 ---
 
