@@ -18,7 +18,7 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.29
+- Version: 0.30
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
 - December 20, 2026
 
@@ -780,7 +780,7 @@ The Reward MAY include:
 - **Equipment**: better equipment for Tasks (for example, a tool one Level higher), especially equipment that cannot simply be bought in a shop;
 - **Money**: payment in the world's currency (see 2.7.3);
 - **Helpers**: an offer from a Character to help with a later Task (the Character still decides for themselves when the time comes);
-- **Know-How**: a chance to be taught by a skilled person, which raises Know-How when the Player spends time learning;
+- **Learning**: a chance to be taught by a skilled person; each day the Player spends learning a Task Kind counts as a day of work for that Task Kind (see 2.6.3);
 - **Time**: something that saves time, such as a ride on a boat or cart, or a map of a shortcut;
 - **Recovery**: lodging, meals, or medicine;
 - **Access**: an introduction or invitation that opens access to people, places, shops, or events (see 2.7.5);
@@ -831,7 +831,7 @@ The Game Master SHOULD communicate significant changes to the Player through an 
 
 Quests and stories SHOULD NOT consist only of moving from place to place to gather information. Making, repairing, carrying, gathering, tending, fighting, and playing are also central forms of play.
 
-When the Player or other Characters undertake such actions, their course and result MUST depend on the resources the participants actually have at that moment: their equipment, materials or preparation, helpers, know-how, experience, and physical condition. The same action SHOULD therefore produce different stories depending on how well it was prepared.
+When the Player or other Characters undertake such actions, their course and result MUST depend on the resources the participants actually have at that moment: their equipment, materials or preparation, helpers, experience, and physical condition. The same action SHOULD therefore produce different stories depending on how well it was prepared.
 
 ---
 
@@ -892,18 +892,25 @@ The Game Master MUST calculate in this order, using only the values in the table
 ```
 Difficulty        = the value for the Task Size in the table above
                     (for Fighting and competitive Playing: the opponents' strength)
-Capability        = 1 + Equipment Level + Know-How + Experience Count   (maximum 15, for each participant)
+Capability        = 1 + Equipment Level + Experience Level   (maximum 15, for each participant)
 Group Capability  = (sum of all participants' Capability) × Material Factor × Circumstance Factor
+                    (the same formula for a Character working alone: a group of one)
 Ratio             = Group Capability ÷ Difficulty   (used in 2.6.4 and 2.6.5)
 ```
 
-| Value | 0 | 1 | 2 | 3 | 5 |
-| --- | --- | --- | --- | --- | --- |
-| **Equipment Level** | no suitable equipment | ordinary | good | excellent or specially made | — |
-| **Know-How** | no knowledge of this kind of Task | learned the basics or been shown how | — | their trade or one of their skills | recognized by others in the world as a master |
+| Value | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **Equipment Level** | no suitable equipment | ordinary | good | excellent or specially made |
 
 - **Equipment** means whatever supports this kind of Task: tools for Making and Repairing; a pack animal, a cart, or a boat for Carrying; weapons and armor for Fighting; instruments, costumes, a stage, or a game board for Playing; letters of introduction or public notices for gathering people.
-- **Experience Count** is the number of times the participant has taken part in a Task of this Task Kind. It starts at 0 for every Character unless the Scenario Package or the Character's role clearly says otherwise.
+- **Experience Count** is the number of days on which the participant has done work of this Task Kind, including practice and days spent being taught by a skilled person. Several Tasks or sessions of the same Task Kind on one day count as one day.
+- **Experience Level** comes from the Experience Count. Skill grows quickly at first and then more slowly: each new level needs one more day than the step before it.
+
+| Experience Count (days) | 0 | 1 | 2 | 4 | 7 | 11 | 16 | 22 | 29 | 37 | 46 | 56 | 67 | 79 | 92 | 106 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Experience Level** | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+
+- Every Character's Experience Count starts at 0 unless the Scenario Package or the Character's role clearly says otherwise. A Character whose trade is this kind of work normally starts with at least 56 days (Experience Level 11), and a Character recognized by others in the world as a master with at least 106 days (Experience Level 15). Capability is still at most 15.
 
 | Factor | 0.5 | 1.0 | 1.5 |
 | --- | --- | --- | --- |
@@ -946,7 +953,7 @@ When the Task is done, the Game Master compares Group Capability with Difficulty
 
 Every result MUST lead the story forward. A partial result or failure SHOULD create a new situation, such as a new problem to solve, a new person who offers help, a lesson that changes how Characters work, or a new Quest. It MUST NOT simply stop the story. No Character dies as a result of a Task unless the Scenario Package explicitly allows it.
 
-Every participant adds 1 to their Experience Count for that Task Kind, whatever the result. A Task that was not attempted after the assessment does not count.
+Every participant adds 1 to their Experience Count for that Task Kind for each day on which they took part, whatever the result; several Tasks of the same Task Kind on one day count once. A Task that was not attempted after the assessment does not count.
 
 Every Task takes time according to its size (see the table above) and makes the participants more tired (see 2.7.4).
 
@@ -966,7 +973,7 @@ The personalities of NPCs SHOULD be visible in the Task. For example, a Characte
 
 A Task that takes several days MAY continue across several Narrative Beats. NPCs who have taken on a Task SHOULD continue it on their own, without waiting for the Player (see 2.4.8).
 
-The Player's equipment and its Levels and the Player's Experience Counts are kept in the Status Record (see 2.10.1). The Game Master SHOULD also show the equipment, materials, and Experience Counts of other participants in the Supplementary Information when they change, as observable information. Task Size, Difficulty, Capability, Group Capability, the Ratio, and the factors MUST NOT be shown.
+The Player's equipment and its Levels and the Player's Experience Counts are kept in the Status Record (see 2.10.1). The Game Master SHOULD also show the equipment, materials, and Experience Counts of other participants in the Supplementary Information when they change, as observable information. Task Size, Difficulty, Experience Levels, Capability, Group Capability, the Ratio, and the factors MUST NOT be shown.
 
 ---
 
@@ -1155,17 +1162,17 @@ Purse: 85 silver coins (−15: two nights at the inn, meals)
 Condition: Tired / Injuries: none
 Equipment: carpenter's tools (Level 1)
 Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish
-Experience: Repairing 2, Carrying 1
+Experience: Repairing 2 days, Carrying 1 day
 Quests: (one line per active Quest: name, and what is left to do)
 ```
 
 - The field names and their order MUST stay the same in every Narrative Beat. The field names and contents are written in the Player's language.
 - **Day** counts days from the start of the game (the first day is Day 1), with the weekday when the scenario gives one, and the time of day (morning, daytime, evening, or night; see 2.7.2).
 - When a number changes, the Game Master MUST show the change and its reason in brackets, as in the Purse example. Otherwise, only the current value is shown.
-- **Equipment** lists only items that have a Level. **Belongings** lists the Player's three personal items first, then other items. **Experience** lists only Task Kinds with an Experience Count of 1 or more.
+- **Equipment** lists only items that have a Level. **Belongings** lists the Player's three personal items first, then other items. **Experience** lists only Task Kinds with an Experience Count of 1 or more, as a number of days. Experience Levels are hidden and MUST NOT be shown.
 - A field with nothing in it shows "none". A Scenario Package MAY add fields (for example, a currency of its own or a crew record) or rename fields to fit its world.
 - When updating, the Game Master MUST start from the values in the previous Status Record and apply only what happened in this Narrative Beat. The latest Status Record is the reference for the Player's state.
-- The Status Record MUST NOT contain hidden values, such as Task Size, Difficulty, Capability, the factors, Observable Behavioral Frequencies, or Deliberation Ratios, and MUST NOT use meta-language (see 1.7).
+- The Status Record MUST NOT contain hidden values, such as Task Size, Difficulty, Experience Levels, Capability, the factors, Observable Behavioral Frequencies, or Deliberation Ratios, and MUST NOT use meta-language (see 1.7).
 
 ---
 
