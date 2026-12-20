@@ -445,7 +445,7 @@ Each Narrative Beat SHOULD be structured in the following order:
 
 1. **Narrative**: the story itself, within the length described above. Each scene SHOULD begin with a short subheading in the Player's language, so that the Player can easily follow changes of scene and stay interested. A subheading SHOULD suggest the place, the time, or what is about to happen, without revealing the outcome and without using meta-language. If needed, the narrative ends with the question described above.
 2. **Summary**: a short summary of what was described in this Narrative Beat, written in the Player's language, in no more than about 200 English words or the equivalent amount. The Summary is not counted toward the length of the narrative. It MUST follow the same rules as the narrative, including describing only observable information and using no meta-language. When the Buddy suggested possible actions in this Narrative Beat (see 2.4.5), the Summary SHOULD end with one short line that recalls them in in-world words.
-3. **Supplementary Information**: updated Quest information, inventory, status changes, and other game-readable information required by this Framework or the Scenario Package. The Narrative Beat ends here.
+3. **Supplementary Information**: the Status Record (see 2.10.1), updated Quest information, and other game-readable information required by this Framework or the Scenario Package. The Narrative Beat ends here.
 
 ---
 
@@ -885,20 +885,33 @@ For Fighting, and for Playing in which the participants compete against others (
 
 Once Difficulty has been decided, it MUST NOT be changed to make the Task easier or harder, unless the Task itself changes in the story (for example, the damage becomes worse, or the goal becomes smaller).
 
-**Capability of each participant**
+**Calculation**
 
-Capability = 1 (the participant's own effort) + Equipment Level + Know-How + Experience Count, up to a maximum of 15.
+The Game Master MUST calculate in this order, using only the values in the tables below:
 
-- **Equipment Level**: 0 if the participant has no suitable equipment; 1 for ordinary equipment; 2 for good equipment; 3 for excellent or specially made equipment. Equipment means whatever supports this kind of Task: tools for Making and Repairing; a pack animal, a cart, or a boat for Carrying; weapons and armor for Fighting; instruments, costumes, a stage, or a game board for Playing; letters of introduction or public notices for gathering people.
-- **Know-How**: 0 if the participant has no knowledge of this kind of Task; 1 if they have learned the basics or been shown how; 3 if it is their trade or one of their skills; 5 if others in the world recognize them as a master.
-- **Experience Count**: the number of times the participant has taken part in a Task of this Task Kind. It starts at 0 for every Character unless the Scenario Package or the Character's role clearly says otherwise.
+```
+Difficulty        = the value for the Task Size in the table above
+                    (for Fighting and competitive Playing: the opponents' strength)
+Capability        = 1 + Equipment Level + Know-How + Experience Count   (maximum 15, for each participant)
+Group Capability  = (sum of all participants' Capability) × Material Factor × Circumstance Factor
+Ratio             = Group Capability ÷ Difficulty   (used in 2.6.4 and 2.6.5)
+```
 
-**Group Capability**
+| Value | 0 | 1 | 2 | 3 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| **Equipment Level** | no suitable equipment | ordinary | good | excellent or specially made | — |
+| **Know-How** | no knowledge of this kind of Task | learned the basics or been shown how | — | their trade or one of their skills | recognized by others in the world as a master |
 
-Group Capability = (sum of the Capability of all participants) × Material Factor × Circumstance Factor.
+- **Equipment** means whatever supports this kind of Task: tools for Making and Repairing; a pack animal, a cart, or a boat for Carrying; weapons and armor for Fighting; instruments, costumes, a stage, or a game board for Playing; letters of introduction or public notices for gathering people.
+- **Experience Count** is the number of times the participant has taken part in a Task of this Task Kind. It starts at 0 for every Character unless the Scenario Package or the Character's role clearly says otherwise.
 
-- **Material Factor**: 0.5 if the needed materials are missing or poor; 1.0 if they are sufficient; 1.5 if they are of excellent quality or more than enough. For Playing, the preparation of the performance counts as the material: 0.5 if it is improvised, 1.0 if it has been practiced, 1.5 if it has been carefully worked out. For gathering people, what can be offered (pay, conditions, a meaningful purpose) counts as the material. For a Task that needs no materials, use 1.0.
-- **Circumstance Factor**: weather, time of day, time pressure, the place, the participants' physical condition (see 2.7.4), and Unexpected Events MAY raise or lower Group Capability by up to 20% in total, in a plausible way (from 0.8 to 1.2).
+| Factor | 0.5 | 1.0 | 1.5 |
+| --- | --- | --- | --- |
+| **Material Factor** | materials missing or poor | materials sufficient, or the Task needs none | materials excellent or more than enough |
+| … for Playing (preparation) | improvised | practiced | carefully worked out |
+| … for gathering people (what can be offered: pay, conditions, a meaningful purpose) | poor | sufficient | excellent |
+
+- **Circumstance Factor** (0.8 to 1.2): weather, time of day, time pressure, the place, the participants' physical condition (see 2.7.4), and Unexpected Events MAY raise or lower Group Capability by up to 20% in total, in a plausible way.
 
 ---
 
@@ -906,8 +919,13 @@ Group Capability = (sum of the Capability of all participants) × Material Facto
 
 When a Character who knows the Task (a craftsperson, a leader, an experienced NPC, or the Buddy) is present, they normally look over the situation before it begins. When a Character works alone and nobody who knows the Task is present, there may be no assessment.
 
-- If Group Capability is 60% of Difficulty or less, that Character MUST say, through in-world dialogue, that it cannot be done as things stand. They MUST point out what is missing in observable terms, such as equipment, materials, helpers, skill, time, or rest, without revealing any numbers.
-- If Group Capability is more than 60% of Difficulty but less than Difficulty, a Character who knows the Task MAY voice concern, depending on their personality.
+The assessment depends on the Ratio (see 2.6.3):
+
+| Ratio | Before the Task, a Character who knows the Task… |
+| --- | --- |
+| 1.0 or more | need not voice concern. |
+| more than 0.6, less than 1.0 | MAY voice concern, depending on their personality. |
+| 0.6 or less | MUST say, through in-world dialogue, that it cannot be done as things stand, and MUST point out what is missing in observable terms, such as equipment, materials, helpers, skill, time, or rest, without revealing any numbers. |
 
 Finding what is missing SHOULD become a natural opportunity for play: getting materials, borrowing or making better equipment, asking for help, learning from a skilled person, resting, or waiting for better weather. When this is related to a World Challenge, the Game Master SHOULD form it as a Work Quest (see 2.5.6).
 
@@ -917,12 +935,14 @@ The Player MAY still attempt a Task that others advised against.
 
 ### 2.6.5 Results
 
-When the Task is done, the Game Master compares Group Capability with Difficulty:
+When the Task is done, the Game Master compares Group Capability with Difficulty and takes the result from this table:
 
-- **Excellent** — Group Capability is 1.5 times Difficulty or more. The Task succeeds well. The Game Master SHOULD add a plausible benefit, such as better quality, finishing early, materials left over, a stronger impression on others, or something new noticed during the Task.
-- **Success with a Cost** — Group Capability is equal to or more than Difficulty, but less than 1.5 times it. The Task succeeds, but with a plausible cost, such as taking longer than expected, using up all the materials, damaged equipment, tiredness, or a minor injury. The closer the numbers are, the larger the cost SHOULD be.
-- **Partial Result or Failure** — Group Capability is less than Difficulty but more than 60% of it. The Task is only partly done (for example, only half the cargo arrives, only a temporary repair is possible, or the crew retreats from a battle) or fails. Materials are still used up, and equipment MAY be damaged.
-- **Serious Failure** — Group Capability is 60% of Difficulty or less. The Task fails, and something more is lost, such as broken equipment, lost materials, an injury, or a bad impression on others. Afterwards, a leader or companions SHOULD give advice on how to do better next time, each in their own way.
+| Ratio | Result | What happens |
+| --- | --- | --- |
+| 1.5 or more | **Excellent** | The Task succeeds well. The Game Master SHOULD add a plausible benefit, such as better quality, finishing early, materials left over, a stronger impression on others, or something new noticed during the Task. |
+| 1.0 or more, less than 1.5 | **Success with a Cost** | The Task succeeds, but with a plausible cost, such as taking longer than expected, using up all the materials, damaged equipment, tiredness, or a minor injury. The closer the Ratio is to 1.0, the larger the cost SHOULD be. |
+| more than 0.6, less than 1.0 | **Partial Result or Failure** | The Task is only partly done (for example, only half the cargo arrives, only a temporary repair is possible, or the crew retreats from a battle) or fails. Materials are still used up, and equipment MAY be damaged. |
+| 0.6 or less | **Serious Failure** | The Task fails, and something more is lost, such as broken equipment, lost materials, an injury, or a bad impression on others. Afterwards, a leader or companions SHOULD give advice on how to do better next time, each in their own way. |
 
 Every result MUST lead the story forward. A partial result or failure SHOULD create a new situation, such as a new problem to solve, a new person who offers help, a lesson that changes how Characters work, or a new Quest. It MUST NOT simply stop the story. No Character dies as a result of a Task unless the Scenario Package explicitly allows it.
 
@@ -946,7 +966,7 @@ The personalities of NPCs SHOULD be visible in the Task. For example, a Characte
 
 A Task that takes several days MAY continue across several Narrative Beats. NPCs who have taken on a Task SHOULD continue it on their own, without waiting for the Player (see 2.4.8).
 
-The Game Master SHOULD show the participants' equipment and its Levels, the materials at hand, and each Character's Experience Count for each Task Kind in the Supplementary Information when they change, as observable information. Task Size, Difficulty, Capability, Group Capability, and the factors MUST NOT be shown.
+The Player's equipment and its Levels and the Player's Experience Counts are kept in the Status Record (see 2.10.1). The Game Master SHOULD also show the equipment, materials, and Experience Counts of other participants in the Supplementary Information when they change, as observable information. Task Size, Difficulty, Capability, Group Capability, the Ratio, and the factors MUST NOT be shown.
 
 ---
 
@@ -976,7 +996,7 @@ The Game Master MUST keep track of time, focusing mainly on relative time.
 - **Time of day**: The Game Master MAY use simple periods, such as morning, daytime, evening, and night, mainly to decide who can be met and which places are open. For example, many workplaces are open only during the daytime, some shops open only in the morning, and places such as airports or police stations may be open at all hours.
 - **Deadlines**: Quests, Scheduled Decisions, events, and Scenario-Specific Rules MAY have deadlines. Choosing how to spend limited time SHOULD be a meaningful part of play.
 
-The Supplementary Information SHOULD show the current day and the approximate time of day.
+A Scenario Package SHOULD list the travel times it already knows as a table (see 3.3 and 3.6). The current day and time of day are kept in the Status Record (see 2.10.1).
 
 ---
 
@@ -990,7 +1010,9 @@ The Game Master MUST keep track of the money the Player's character has (the Pla
 - **Other income**: The Player's character MAY also earn money through Rewards, paid work (Tasks done for others), or selling things.
 - **Spending**: Living costs, such as food and lodging, are paid from the purse. A purchase can be made only if the Player's character has enough money, the seller is available, and the item is actually for sale.
 
-The Supplementary Information SHOULD show the purse whenever it changes. A Scenario Package MAY change any of these defaults (for example, a story that starts with no money).
+- **Prices**: A Scenario Package SHOULD list the prices it already knows as a table (see 3.3 and 3.6). Once the price of something has been described in the story, the Game Master MUST use the same price consistently afterwards, unless something in the story changes it.
+
+The purse is kept in the Status Record (see 2.10.1). A Scenario Package MAY change any of these defaults (for example, a story that starts with no money).
 
 ---
 
@@ -1006,7 +1028,7 @@ Doing a Task, traveling a long way, or going without sleep or food makes a Chara
 
 Injuries are tracked separately from tiredness. An injured Character needs several days of rest or care before they can take on hard Tasks again.
 
-The Supplementary Information SHOULD show the physical condition of the Player's character in words only, such as "Fresh", "Tired", or "Exhausted", together with any injuries.
+The physical condition of the Player's character and any injuries are kept in the Status Record (see 2.10.1), in words only.
 
 ---
 
@@ -1121,6 +1143,30 @@ Character states should be expressed through observable behavior rather than thr
 
 The Game Master manages each NPC's Observable Behavioral Frequencies and Deliberation Ratio as defined in 1.8. Any update MUST be supported by observed behavior and SHOULD be consistent with the observed behavioral record.
 
+### 2.10.1 Status Record
+
+To keep numbers and records accurate over long play, the Game Master MUST end the Supplementary Information of **every** Narrative Beat with the Player's Status Record, always in the same form:
+
+```
+[Status]
+Day: Day 3 (Wednesday), evening
+Place: the inn at the harbor town
+Purse: 85 silver coins (−15: two nights at the inn, meals)
+Condition: Tired / Injuries: none
+Equipment: carpenter's tools (Level 1)
+Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish
+Experience: Repairing 2, Carrying 1
+Quests: (one line per active Quest: name, and what is left to do)
+```
+
+- The field names and their order MUST stay the same in every Narrative Beat. The field names and contents are written in the Player's language.
+- **Day** counts days from the start of the game (the first day is Day 1), with the weekday when the scenario gives one, and the time of day (morning, daytime, evening, or night; see 2.7.2).
+- When a number changes, the Game Master MUST show the change and its reason in brackets, as in the Purse example. Otherwise, only the current value is shown.
+- **Equipment** lists only items that have a Level. **Belongings** lists the Player's three personal items first, then other items. **Experience** lists only Task Kinds with an Experience Count of 1 or more.
+- A field with nothing in it shows "none". A Scenario Package MAY add fields (for example, a currency of its own or a crew record) or rename fields to fit its world.
+- When updating, the Game Master MUST start from the values in the previous Status Record and apply only what happened in this Narrative Beat. The latest Status Record is the reference for the Player's state.
+- The Status Record MUST NOT contain hidden values, such as Task Size, Difficulty, Capability, the factors, Observable Behavioral Frequencies, or Deliberation Ratios, and MUST NOT use meta-language (see 1.7).
+
 ---
 
 ## 2.11 Narrative Expansion Runtime
@@ -1214,7 +1260,7 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (12) Consider an Unexpected Event, and let consequences and Narrative Seeds develop (2.8, 2.11.2).
 
-(13) Update observable world and Character states, including time, purse, and physical condition (2.7, 2.10).
+(13) Update observable world and Character states, and end the beat with the Status Record (2.7, 2.10, 2.10.1).
 
 (14) Evaluate Challenge Relevance and Collective Decision Point and follow the branch in 2.5.2 (2.5.3–2.5.5).
 
@@ -1264,6 +1310,12 @@ The Creator may describe the world's setting, society, culture, technology, impo
 
 Only information that is useful for the scenario needs to be provided. The Creator does not need to define every aspect of the world.
 
+Numbers that the Game Master must keep consistent, such as travel times between places and the prices of common goods and services, SHOULD be written as tables rather than in sentences, for example:
+
+| From | To | Means | Time |
+| --- | --- | --- | --- |
+| Port Town | Hill Village | on foot | half a day |
+
 - World Information: [  ]
 
 ---
@@ -1294,12 +1346,15 @@ The listed Challenges are treated as the **initial state of the world's problems
 
 The Creator MAY define the Characters who are expected to appear in the game scenario.
 
-For each NPC, the Creator MAY provide:
+For each NPC, the Creator MAY provide a Character Definition, Initial Observable Behavioral Frequencies, and a Deliberation Ratio. All of them are written in **one table, with one row per NPC**, so that the values of each NPC cannot be mixed up with those of another:
 
-- Character Definition
-- Initial Observable Behavioral Frequencies
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
+|  |  |  | /10 | /10 | /10 | /10 | x:y:z |  |
 
-Character information may be provided in full, in part, or not at all.
+Character information may be provided in full, in part, or not at all. A cell that is not provided is left empty. Each column is explained below.
 
 The standard NPC information and the four standard Behavioral Frequencies are defined in Section 1.8.
 
@@ -1309,15 +1364,7 @@ The creator MUST NOT define secret thoughts or hidden psychological states for C
 
 ### Character Definition (Optional)
 
-The Creator MAY provide the following information:
-
-| Name | Gender | Age | Social Role / Effect on Others |
-| ---- | ------ | --- | ------------------------------ |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
-|      |        |     |                                |
+The Character Definition consists of Name, Gender, Age, and Social Role / Effect on Others.
 
 **Social Role / Effect on Others** describes how the Character currently affects or participates in the lives of other Characters.
 
@@ -1338,15 +1385,7 @@ The creator does not need to specify the exact nature of a relationship unless i
 
 ### Initial Observable Behavioral Frequencies (Optional)
 
-The Creator MAY define initial values for any of the following four standard Observable Behavioral Frequencies defined in Section 1.8:
-
-| Character Name | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance |
-| -------------- | ----------------: | --------------: | -------------: | --------------: |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
-|                |               /10 |             /10 |            /10 |             /10 |
+The Creator MAY define initial values for any of the four standard Observable Behavioral Frequencies defined in Section 1.8 (Positive Response, Self-Disclosure, Follow-Through, and Risk Acceptance).
 
 Any frequency that is not provided should be developed naturally by the Game Master during play.
 
@@ -1366,14 +1405,6 @@ Express the NPC's observed tendency to emphasize efficiency, inclusivity, and lo
 
 They do not represent hidden psychological traits or the frequency of behavior in general (see 1.8). The Game Master SHOULD avoid forced classification when evidence is insufficient.
 
-| Character Name | Deliberation Ratio |
-| -------------- | -----------------: |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
-|                |              x:y:z |
-
 x+y+z=10; x = Efficiency, y = Inclusivity, z = Longevity (defined in 1.8)
 
 ---
@@ -1392,6 +1423,8 @@ Optional Rules SHOULD describe only rules that are necessary to create a distinc
 > - a special resource or currency;
 > - Task Kinds, equipment, materials, or the strength of opponents that fit the world (see 2.6);
 > - the currency, starting money, or regular income (see 2.7.3);
+> - tables of prices and travel times (see 2.7.2 and 2.7.3);
+> - extra fields for the Status Record (see 2.10.1);
 > - a scenario-specific communication rule;
 > - a special environmental condition;
 > - a Narrative Style, such as a child-friendly way of telling the story (see 2.2.5);
