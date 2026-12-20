@@ -47,7 +47,7 @@ This article is part of the Analysis Series on _Experi-City Hanasaka_ by Nyoro G
 - [Experi-City Hanasaka Official Website](https://nyorogiraffe.github.io/Experi-City/)
 - [GitHub Repository](https://github.com/NyoroGiraffe/Experi-City)
 - Subject: [Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
-- Related: [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html), [Technologies](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), [Against AI-Dystopia 03: Privacy](https://nyorogiraffe.github.io/Experi-City/05_AAD/AAD03_Privacy.html)
+- Related: [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html), [Technologies](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), [Privacy Reframing](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#privacy-reframing)
 
 ---
 

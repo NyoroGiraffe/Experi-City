@@ -4,5 +4,6 @@ description: A knowledge base and narrative project exploring the symbiosis betw
 lang: ja-JP
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 url: "https://nyorogiraffe.github.io"
 baseurl: "/Experi-City"

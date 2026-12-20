@@ -124,6 +124,16 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Awakeners:** A violent anti-AI religious cult targeting Kasga and city facilities.
     - **Vaminas:** A violent underground criminal syndicate supplying illegal weapons and contraband to hostile factions.
 
+#### **11. Against AI-Dystopia Stance**
+
+The work answers six common fears about AI-led societies (details: [Core Concepts — Key Answers](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)):
+- **Freedom:** Delegating routine judgment removes needless burdens, while core life choices stay with each person.
+- **Democracy:** No parliament; Politis represents citizens continuously through feedback and direct votes on the platform.
+- **Privacy:** Data is visible to desire-free AI systems but shielded from human misuse.
+- **Inequality:** UBI, perishable money, public land, and renounced prior identities prevent large gaps by design.
+- **Human Value:** Humans are valued for doing and living (growing, building, caring), not for giving orders.
+- **Existential Risk:** Not all AI is safe; Flora is strong because it stays closely aligned with its citizens.
+
 ---
 
 - [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
