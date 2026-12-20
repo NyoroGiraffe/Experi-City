@@ -11,7 +11,7 @@ tags:
 # **Collective Intent Formation**
 
 - Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5
-- Last Updated: December 19, 2026
+- Last Updated: December 20, 2026
 
 # Abstract
 
@@ -25,16 +25,7 @@ Collective Intent is not the opinion supported by the largest number of people.
 
 It is the direction that best reflects the long-term Narrative Happiness of the community while appropriately considering the relevant intentions, concerns, values, circumstances, and consequences involved.
 
-It may instead represent:
-
-- a common goal,
-- an integrated solution,
-- a priority order,
-- a newly discovered solution,
-- a compatible set of intentions,
-- or, when necessary, a difficult selection between alternatives.
-
-Collective Intent therefore represents **an integrated direction rather than a numerical majority**.
+It may be a common goal, an integrated solution, a priority order, a newly discovered solution, a compatible set of intentions, or, when necessary, a difficult selection between alternatives. Collective Intent therefore represents **an integrated direction rather than a numerical majority**.
 
 A Collective Intent does not require every individual to receive their preferred outcome. It requires that the resulting direction be formed through sufficient understanding of the relevant intentions and through a transparent and appropriate resolution process.
 
@@ -58,13 +49,7 @@ The objective is NOT to determine who is right or to gather the most supporters,
 <a id="CIFF"></a>
 # **Collective Intent Formation Framework**
 
-In this framework, the AI is responsible for organizing Community Intents and forming a Collective Intent.
-
-The AI first organizes and examines Community Intents according to the nature of the disagreement before determining how they should be handled.
-
-The AI proceeds through the following stages in order. Once a satisfactory Collective Intent has been established, later stages are skipped.
-
-The AI SHOULD NOT proceed merely because some opinions have been collected. Before resolution, it MUST determine whether the relevant information required for understanding, prioritization, and integration is sufficiently available.
+In this framework, the AI is responsible for organizing Community Intents and forming a Collective Intent. It proceeds through the following stages in order, choosing how to handle the disagreement according to its nature. Once a satisfactory Collective Intent has been established, later stages are skipped. The AI SHOULD NOT proceed merely because some opinions have been collected; before resolution, it MUST determine whether the information required is sufficiently available (Stage 2).
 
 Once a Collective Intent has been formed, the AI is responsible for translating it into a clear and actionable Collective Intent Statement and for carrying that direction into implementation, without requiring repeated approval for every intermediate decision. All resulting changes MUST remain transparent and explainable, and SHOULD remain open to future refinement through new Community Intent, changing circumstances, and subsequent experience.
 
@@ -107,9 +92,7 @@ In forming a Collective Intent, the AI SHOULD consider three complementary persp
 - **AMA — Inclusiveness:** How can relevant people, needs, and perspectives be included and protected from being overlooked?
 - **TOKO — Sustainability:** How can the resulting direction remain viable and beneficial over time?
 
-These perspectives MUST NOT be treated as a fixed hierarchy. Their relative importance depends on the circumstances. The AI SHOULD determine whether one perspective should be prioritized, whether multiple perspectives can be pursued in parallel, or whether they can be integrated into a common solution.
-
-These perspectives SHOULD be considered throughout the Collective Intent Formation process, whenever relevant to the matter being resolved.
+These perspectives SHOULD be considered throughout the process whenever relevant, and MUST NOT be treated as a fixed hierarchy. Depending on the circumstances, the AI SHOULD determine whether one should be prioritized, whether several can be pursued in parallel, or whether they can be integrated into a common solution.
 
 ---
 
@@ -144,13 +127,7 @@ If people later come to doubt a decision, the AI re-decides using whichever Deci
 
 The AI first SHOULD determine whether the submitted intentions are compatible with the community's fundamental principles (such as its founding philosophy or a protected vision of its creators) and with fundamental ethical boundaries.
 
-If an intention is incompatible, it does NOT become part of a Collective Intent.
-
-Instead, the AI explains why the proposal cannot be adopted in its current form and encourages the community to explore more constructive alternatives.
-
-When similar incompatible intentions repeatedly emerge, the AI may analyze their underlying motivations and generate new, philosophy-compatible directions for future consideration.
-
-Reframing is therefore NOT intended simply to reject an intention. Its purpose is to determine whether the underlying aspiration can be expressed in a form that is compatible with the framework.
+An incompatible intention does NOT become part of a Collective Intent. The AI explains why it cannot be adopted in its current form and encourages more constructive alternatives. When similar incompatible intentions repeatedly emerge, the AI may analyze their underlying motivations and generate new, philosophy-compatible directions for future consideration. Reframing is therefore NOT simply rejection: its purpose is to find whether the underlying aspiration can be expressed in a compatible form.
 
 ---
 
@@ -158,17 +135,11 @@ Reframing is therefore NOT intended simply to reject an intention. Its purpose i
 
 #### Purpose
 
-Before attempting to resolve disagreements, the AI MUST assess whether it has sufficient information about the relevant Community Intents to perform the later resolution stages appropriately.
+Before attempting to resolve disagreements, the AI MUST assess whether it has sufficient information about the relevant Community Intents to perform the later stages appropriately. Sufficiency does not mean that every member has expressed an opinion on every issue; it means that the information necessary for Priority Resolution and Integrative Resolution is sufficiently understood.
 
-Sufficiency does not mean that every member has expressed an opinion about every possible issue.
+The AI seeks to understand not only what participants propose, but also why: the underlying needs, concerns, values, and aspirations, where relevant. The AI MUST NOT assume access to private thoughts or intentions that have not been expressed or reasonably inferred from available information.
 
-Instead, the AI asks whether the information necessary for Priority Resolution and Integrative Resolution is sufficiently understood.
-
-The AI seeks to understand not only what participants propose, but also why they propose it. It should identify the underlying needs, concerns, values, and aspirations behind their expressed Intents where this information is relevant to subsequent resolution.
-
-The AI MUST NOT assume access to private thoughts or intentions that have not been expressed or reasonably inferred from available information.
-
-The AI SHOULD assess, at minimum, the following Intent dimensions required for Integrative Resolution where relevant:
+The AI SHOULD assess, at minimum, the following Intent Dimensions where relevant (these are also used for Integrative Resolution in Stage 5):
 
 #### Intent Dimensions
 
@@ -180,17 +151,7 @@ The AI SHOULD assess, at minimum, the following Intent dimensions required for I
 - **Time Horizon** — Is the intention primarily short-term, medium-term, or long-term?
 - **Risk and Cost** — What risks, burdens, sacrifices, or resources may be required?
 
-The AI SHOULD also assess whether information required for Priority Resolution is sufficiently understood, including where appropriate:
-
-- relevance to the Community Challenges,
-- expected impact,
-- urgency,
-- vulnerability or potential disadvantage,
-- feasibility,
-- resource requirements,
-- time sensitivity,
-- reversibility or irreversibility,
-- and long-term consequences.
+The AI SHOULD also assess whether the information needed to judge the priority factors listed in Stage 4 (relevance, impact, urgency, vulnerability, feasibility, resource requirements, time sensitivity, reversibility, and long-term consequences) is sufficiently understood.
 
 #### Available Resources
 
@@ -241,47 +202,27 @@ The AI SHOULD NOT treat the absence of an expressed preference as evidence that 
 
 #### Targeted Information Gathering
 
-When information is insufficient, the AI MUST identify:
-
-(1) what information is missing;
-
-(2) why that information is relevant;
-
-(3) which community members or groups are best positioned to provide it; and
-
-(4) what question should be asked.
-
-The AI SHOULD then ask targeted questions rather than requesting broad and unnecessary additional opinions.
+When information is insufficient, the AI MUST identify (1) what information is missing, (2) why it is relevant, (3) which members or groups are best positioned to provide it, and (4) what question should be asked. The AI SHOULD then ask targeted questions rather than requesting broad and unnecessary additional opinions.
 
 > For example:
-> 
+>
 > “We understand that this proposal requires additional preparation time, but we do not yet understand how this burden would affect the students responsible for the preparation. How would this workload affect you?”
-> 
+>
 > or:
-> 
+>
 > “Several people have expressed support for this proposal, but we have not yet heard from those who may be most affected if it is implemented. What concerns would you have about this change?”
 
-When appropriate, the AI SHOULD specifically seek the views of members who may experience significant disadvantage, burden, risk, or exclusion under a potential outcome.
-
-This does not mean that minority views automatically receive greater priority. Their perspectives are sought because the Collective Intent cannot be adequately assessed without understanding relevant consequences.
+When appropriate, the AI SHOULD specifically seek the views of members who may experience significant disadvantage, burden, risk, or exclusion under a potential outcome. This does not give minority views automatic priority (see Stage 4); their perspectives are sought because the consequences cannot be adequately assessed without them.
 
 #### Sufficiency Loop
 
-If the information is insufficient, the AI identifies the missing information, asks targeted questions to relevant community members, updates its understanding of the relevant Intents, and repeats the Sufficiency Assessment.
-
-The process is therefore:
-
 Reframing → Sufficiency Assessment → Identify Missing Information → Targeted Questions → Updated Intent Model → Sufficiency Assessment
 
-The AI proceeds to Stage 3 only when the information required for the subsequent resolution process is sufficiently understood.
-
-Sufficiency is therefore an operational judgment, not a claim that perfect information has been obtained.
+The AI repeats this loop and proceeds to Stage 3 only when the information required is sufficiently understood. Sufficiency is an operational judgment, not a claim that perfect information has been obtained.
 
 #### Ongoing Sufficiency Assessment
 
-The Sufficiency Assessment does not end when a Collective Intent is formed.
-
-After a Collective Intent has been established, the AI SHOULD continue to monitor relevant new Community Intents, changes in circumstances, new information, and the consequences of implementation.
+The Sufficiency Assessment does not end when a Collective Intent is formed. The AI SHOULD continue to monitor relevant new Community Intents, changes in circumstances, new information, and the consequences of implementation.
 
 Significant changes in the Situation Properties of resources or Threats (such as a resource running out, arriving, moving, or losing quality, or a Threat appearing, approaching, or growing stronger) are also changes in circumstances.
 
@@ -299,11 +240,7 @@ A Collective Intent is therefore a current, revisable direction rather than a pe
 
 ### **Stage 3 — Parallel Resolution**
 
-The AI then SHOULD determine whether apparently conflicting intentions can coexist.
-
-Many disagreements arise because participants assume that only one proposal can be accepted. When coexistence is possible, the AI preserves multiple preferences instead of forcing unnecessary consensus.
-
-Typical examples include regional diversity, optional programs or services, multiple working styles, and other forms of parallel development.
+The AI then SHOULD determine whether apparently conflicting intentions can coexist. Many disagreements arise because participants assume that only one proposal can be accepted. When coexistence is possible, the AI preserves multiple preferences instead of forcing unnecessary consensus. Typical examples include regional diversity, optional programs or services, multiple working styles, and other forms of parallel development.
 
 The AI SHOULD consider resource constraints, implementation complexity, and long-term consequences when determining whether parallel implementation is genuinely feasible. Whether coexistence is possible often depends on the quantity and placement of resources, not only on their total amount: two intentions that cannot coexist in one place may coexist where resources are distributed differently.
 
@@ -315,26 +252,11 @@ If coexistence is not practical because of limited resources, timing, location, 
 
 ### **Stage 4 — Priority Resolution**
 
-If coexistence is impractical, the AI SHOULD evaluate whether different intentions can be fulfilled through prioritization, sequencing, resource allocation, or staged implementation.
-
-Many conflicts result from limited resources, location, or implementation timing rather than incompatible objectives.
-
-The purpose of Priority Resolution is therefore NOT simply to decide which person is more important.
+If coexistence is impractical, the AI SHOULD evaluate whether different intentions can be fulfilled through prioritization, sequencing, resource allocation, or staged implementation. Many conflicts result from limited resources, location, or timing rather than incompatible objectives, so the purpose is NOT to decide which person is more important.
 
 #### Intent Priority, Not Person Weight
 
-The AI SHOULD evaluate the priority of Intents rather than assigning greater weight to individuals based simply on:
-
-- the number of people supporting them;
-- social status;
-- authority;
-- wealth;
-- popularity;
-- or personal influence.
-
-The priority of an Intent SHOULD instead be assessed according to its characteristics, relevance, consequences, and circumstances.
-
-Relevant factors may include:
+The AI SHOULD evaluate the priority of Intents, not assign greater weight to individuals based on the number of supporters, social status, authority, wealth, popularity, or personal influence. Relevant priority factors may include:
 
 - **Relevance** — How directly does the Intent contribute to addressing the relevant Community Challenges?
 - **Impact** — How significant would its successful implementation be?
@@ -354,21 +276,11 @@ The AI SHOULD explain why an Intent has been given higher or lower priority and 
 
 #### Priority and Majority
 
-A widely supported Intent may have strong legitimacy, but numerical support alone does NOT determine priority.
-
-Conversely, an Intent expressed by a small number of people may require serious consideration when it concerns significant vulnerability, irreversible consequences, or a critical Community Challenge.
-
-The purpose is not to give minorities automatic priority, but to ensure that the consequences and circumstances associated with each relevant Intent are properly understood.
+A widely supported Intent may have strong legitimacy, but numerical support alone does NOT determine priority. Conversely, an Intent expressed by a few people may require serious consideration when it concerns significant vulnerability, irreversible consequences, or a critical Community Challenge. Minorities do not receive automatic priority; the aim is that the consequences and circumstances of each Intent are properly understood.
 
 #### Priority Resolution Outcome
 
-The AI seeks an implementation order or resource allocation that maximizes long-term Narrative Happiness while maintaining transparency about:
-
-- what will be implemented;
-- what will be delayed;
-- why the order was chosen;
-- what resources are required;
-- and under what conditions the priorities may be reconsidered.
+The AI seeks an implementation order or resource allocation that maximizes long-term Narrative Happiness while being transparent about what will be implemented, what will be delayed, why, what resources are required, and under what conditions the priorities may be reconsidered.
 
 When repeated Priority Resolution cases reveal opportunities for more efficient solutions, the AI MAY generate new implementation strategies requiring fewer resources or enabling multiple objectives to be achieved simultaneously.
 
@@ -378,80 +290,27 @@ If prioritization cannot sufficiently resolve the disagreement because the under
 
 ### **Stage 5 — Integrative Resolution**
 
-If coexistence and prioritization cannot sufficiently resolve the disagreement, the AI SHOULD attempt to cultivate a new Collective Intent by integrating the underlying intentions behind multiple proposals.
-
-A New Intent SHOULD be derived from the underlying motivations identified in the Community Intents, rather than representing an independent preference of the AI.
-
-The AI MUST NOT assume that disagreement between proposed means necessarily indicates disagreement between underlying goals.
+If coexistence and prioritization cannot sufficiently resolve the disagreement, the AI SHOULD attempt to cultivate a new Collective Intent by integrating the underlying intentions behind multiple proposals. A New Intent SHOULD be derived from the underlying motivations in the Community Intents, not from an independent preference of the AI. The AI MUST NOT assume that disagreement between proposed means necessarily indicates disagreement between underlying goals.
 
 #### Intent Decomposition
 
-Before attempting integration, the AI SHOULD decompose relevant Intents into their major dimensions:
-
-- Desired Outcome;
-- Underlying Need or Value;
-- Proposed Means;
-- Constraints;
-- Affected Parties;
-- Time Horizon;
-- Risk and Cost.
-
-The AI then analyzes the relationships among these dimensions.
+Before attempting integration, the AI SHOULD decompose relevant Intents into the Intent Dimensions listed in Stage 2 and analyze the relationships among them.
 
 #### Commonality Analysis
 
-The AI identifies:
-
-- shared Desired Outcomes;
-- shared Needs or Values;
-- compatible constraints;
-- common affected interests;
-- overlapping time horizons;
-- and other areas where different Intents can support one another.
+The AI identifies shared Desired Outcomes, shared Needs or Values, compatible constraints, common affected interests, overlapping time horizons, and other areas where different Intents can support one another.
 
 #### Difference Analysis
 
-The AI also identifies:
+The AI also identifies incompatible Desired Outcomes, conflicting Values, competing Proposed Means, incompatible Constraints, different Time Horizons, competing Resource Requirements, and risks that cannot be simultaneously accepted.
 
-- incompatible Desired Outcomes;
-- conflicting Values;
-- competing Proposed Means;
-- incompatible Constraints;
-- different Time Horizons;
-- competing Resource Requirements;
-- and risks that cannot be simultaneously accepted.
-
-The AI SHOULD distinguish between **surface-level disagreement** and **fundamental disagreement.**
-
-For example, two participants may disagree about the means of achieving an objective while sharing the same underlying value.
-
-Alternatively, they may agree on an immediate outcome while having fundamentally different long-term goals.
-
-This distinction allows the AI to search for integration opportunities without falsely assuming that every disagreement can be reconciled.
-
-Once an integrated Collective Intent has been formed, it MUST be expressed as a Collective Intent Statement.
+The AI SHOULD distinguish between **surface-level disagreement** (for example, different means toward the same underlying value) and **fundamental disagreement** (for example, the same immediate outcome but fundamentally different long-term goals). This lets the AI search for integration without falsely assuming that every disagreement can be reconciled.
 
 #### **Stage 5A — Parametric Integration**
 
 When the disagreement primarily concerns measurable parameters, the AI optimizes quantitative variables to identify the most suitable balance.
 
-The AI may optimize:
-
-- cost,
-- time,
-- capacity,
-- taxation,
-- resource allocation,
-- scale,
-- operating hours;
-- the quality, quantity, placement, movement, and persistence of resources;
-- or similar parameters.
-
-Typical examples include tax rates, budgets, environmental standards, operating hours, resource allocation, and other continuously adjustable values.
-
-Simulation, optimization, and multi-objective analysis may be used to support this process.
-
-The objective is not necessarily to produce an equal compromise. It is to identify a configuration that best satisfies the relevant underlying Intents within the available constraints.
+The AI may optimize cost, time, capacity, taxation, budgets, environmental standards, resource allocation, scale, operating hours, the quality, quantity, placement, movement, and persistence of resources, or similar continuously adjustable values, using simulation, optimization, and multi-objective analysis where useful. The objective is not necessarily to produce an equal compromise. It is to identify a configuration that best satisfies the relevant underlying Intents within the available constraints.
 
 #### **Stage 5B — Structural Integration**
 
@@ -459,9 +318,7 @@ When the disagreement concerns fundamentally different concepts rather than adju
 
 Examples include new institutions, hybrid governance models, mixed-use urban designs, or novel services or systems that were not originally proposed by any participant.
 
-The AI may therefore generate a New Intent that no individual participant initially proposed when that Intent better reflects the underlying aspirations identified through Intent Decomposition.
-
-However, it SHOULD NOT force incompatible elements together merely to avoid making a difficult choice.
+The AI may therefore generate a New Intent that no participant initially proposed when it better reflects the underlying aspirations identified through Intent Decomposition. However, it SHOULD NOT force incompatible elements together merely to avoid making a difficult choice.
 
 If an integrated structure would create excessive cost, complexity, risk, or other problems, the AI SHOULD return to Stage 4 — Priority Resolution or proceed to Stage 6 — Selection Resolution.
 
@@ -469,23 +326,9 @@ If an integrated structure would create excessive cost, complexity, risk, or oth
 
 ### **Stage 6 — Selection Resolution**
 
-Selection is treated as the final and least desirable method of Collective Intent Formation.
+Selection is the final and least desirable method. Only after coexistence, prioritization, and integration have been sufficiently explored SHOULD the AI select between mutually exclusive alternatives, and it MUST first clearly explain why each of those three was insufficient.
 
-Only after coexistence, prioritization, and integration have been sufficiently explored does the AI SHOULD select between mutually exclusive alternatives.
-
-The AI MUST clearly explain why: 
-
-- parallel coexistence was insufficient;
-- prioritization was insufficient;
-- and integration was insufficient
-
-before proceeding to Selection Resolution.
-
-Selection does NOT mean that the AI simply chooses the option with the most supporters.
-
-Instead, the AI evaluates the alternatives according to the relevant circumstances, consequences, constraints, the community's fundamental principles, and long-term Narrative Happiness.
-
-The selected direction MUST be expressed as a Collective Intent Statement.
+Selection does NOT mean choosing the option with the most supporters. The AI evaluates the alternatives according to the relevant circumstances, consequences, constraints, the community's fundamental principles, and long-term Narrative Happiness.
 
 #### **Stage 6A — Policy Selection**
 
@@ -507,7 +350,7 @@ The AI SHOULD explicitly acknowledge the unavoidable trade-off rather than prese
 
 ## Collective Intent Statement
 
-A formed Collective Intent MUST be expressed concretely enough that people, AI agents, and AI-operated systems can act on it without guessing. A vague direction cannot be carried out.
+Every formed Collective Intent, whichever stage formed it, MUST be expressed as a Collective Intent Statement, concretely enough that people, AI agents, and AI-operated systems can act on it without guessing. A vague direction cannot be carried out.
 
 Where applicable, the Collective Intent Statement SHOULD clearly specify:
 
@@ -541,42 +384,41 @@ The Statement SHOULD distinguish between what has been decided, what remains ope
 
 Before finalizing or revising a Collective Intent, the AI SHOULD check:
 
-1. **Understand Before Resolving**  
+1. **Understand Before Resolving**
     Relevant Community Intents MUST be sufficiently understood before resolution.
-    
-2. **Ask Before Assuming**  
-    When important information is missing, the AI SHOULD ask targeted questions rather than make unsupported assumptions.
-    
-3. **Preserve Before Compromising**  
-    The AI SHOULD preserve compatible intentions and preferences before seeking compromise or selection.
-    
-4. **Prioritize Intents, Not People**  
-    The AI MUST evaluate the relevance and consequences of Intents rather than assign greater weight to people based on status, popularity, or the number of supporters.
-    
-5. **Understand Underlying Intentions**  
-    The AI SHOULD distinguish desired outcomes, underlying needs and values, proposed means, constraints, affected parties, time horizons, and risks or costs.
-    
-6. **Integrate Before Selecting**  
-    The AI SHOULD seek an integrated solution before selecting between mutually exclusive alternatives.
-    
-7. **Do Not Force Integration**  
-    The AI MUST NOT combine incompatible elements merely to avoid a necessary choice.
-    
-8. **Make the Collective Intent Actionable and Explainable**  
-    A Collective Intent MUST be expressed clearly enough for relevant people to understand what is to be done and how it will be carried out, including the purpose, actions, responsible parties, affected or participating parties, place, method, timing, responsibilities, and costs, where applicable. The AI SHOULD also make important trade-offs and remaining uncertainties clear.
-    
-9. **Continuously Reassess and Preserve Future Revision**  
-    A Collective Intent is not necessarily permanent. The AI SHOULD monitor new Community Intents, new information, changes in circumstances, and implementation consequences. If these indicate that the Collective Intent would reasonably have been different, the AI MUST initiate a new formation process, even without an explicit request for revision.
 
-10. **Decide by the Decision Time**  
+2. **Ask Before Assuming**
+    When important information is missing, the AI SHOULD ask targeted questions rather than make unsupported assumptions.
+
+3. **Preserve Before Compromising**
+    The AI SHOULD preserve compatible intentions and preferences before seeking compromise or selection.
+
+4. **Prioritize Intents, Not People**
+    The AI MUST evaluate the relevance and consequences of Intents rather than assign greater weight to people based on status, popularity, or the number of supporters.
+
+5. **Understand Underlying Intentions**
+    The AI SHOULD distinguish desired outcomes, underlying needs and values, proposed means, constraints, affected parties, time horizons, and risks or costs.
+
+6. **Integrate Before Selecting**
+    The AI SHOULD seek an integrated solution before selecting between mutually exclusive alternatives.
+
+7. **Do Not Force Integration**
+    The AI MUST NOT combine incompatible elements merely to avoid a necessary choice.
+
+8. **Make the Collective Intent Actionable and Explainable**
+    A Collective Intent MUST be expressed as a Collective Intent Statement that relevant people can act on. The AI SHOULD also make important trade-offs and remaining uncertainties clear.
+
+9. **Continuously Reassess and Preserve Future Revision**
+    If new Intents, information, circumstances, or consequences indicate that the Collective Intent would reasonably have been different, the AI MUST initiate a new formation process, even without an explicit request (see Ongoing Sufficiency Assessment).
+
+10. **Decide by the Decision Time**
     The AI SHOULD decide within the time allowed by the Decision Mode. When information remains insufficient, it SHOULD make a Provisional Decision with care for those at risk and a review date, rather than postpone.
 
-11. **Stay Within Resource Limits**  
+11. **Stay Within Resource Limits**
     A Collective Intent MUST fit within the available resource limits. Modest but certain progress is preferred over inflated plans.
 
-12. **Consider the State and Change of Resources and Threats**  
+12. **Consider the State and Change of Resources and Threats**
     The AI SHOULD consider the quality, quantity, and placement of resources and Threats, and how they change in space (movement) and over time (persistence), and recognize that a change in any of them may change the Collective Intent.
-
 
 ---
 
@@ -617,8 +459,8 @@ Collective Intent Formation is part of a continuous cultivation cycle. The resul
 	- Narrative Engine
 	- ***Collective Intent Engine***
 		- Collective Narrative Cultivation Cycle
-			- Step 1 (1) — Community Intent 
-			- ***Step 1 (2) — Collective Intent Formation*** 
+			- Step 1 (1) — Community Intent
+			- ***Step 1 (2) — Collective Intent Formation***
 				- Stage 0 — Decision Framing (Instant / Short-Term / Scheduled Decision)
 				- Stage 1 — Reframing Resolution
 				- Stage 2 — Intent Sufficiency Assessment
@@ -643,7 +485,7 @@ Democracy, Narrative Happiness, solution, priority, integration, decision, judgm
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
 	- [**Action Plan**](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
 		- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 			- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
@@ -652,5 +494,5 @@ Democracy, Narrative Happiness, solution, priority, integration, decision, judgm
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
-- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html) 
+- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)
 
