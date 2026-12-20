@@ -29,82 +29,31 @@ tags:
 
 **“Experi-City Hanasaka” is a science fiction novel written by Nyoro Giraffe and published online.** Presenting an “Against AI-Dystopia” perspective, the story depicts a society where AI and humans coexist, set in the near-future experimental city named “Hanasaka.”
 
-## Project Purpose: Exploring Human–AI Coexistence Through Story and Systems
+<a id="purpose"></a>
+<a id="AAD"></a>
+## Project Purpose: Against AI-Dystopia
 
-The primary goal of this project is to explore how humans and AI might live and work together in the future.
+This project explores how humans and AI might live and work together in the future. As AI grows more capable, many people worry about freedom, democracy, privacy, inequality, the value of human work, and even the survival of humanity. Hanasaka is a thought experiment that takes these concerns seriously: what kind of society might emerge if AI were trusted with governance, judgment, safety, and shared resources?
 
-**“Experi-City Hanasaka”** is a work of fiction, but the story is also a thought experiment. It asks what kind of society might emerge if AI were trusted with major responsibilities, including governance, judgment, safety, and the management of shared resources.
+The goal is not to claim that AI is always good, or that humans should simply hand control to machines. It is to explore which **principles, institutions, technologies, and forms of cooperation** could help humans and AI avoid harmful futures and build better ones together.
 
-[This repository](https://github.com/NyoroGiraffe/Experi-City) uses the story as a foundation for examining difficult questions about human–AI coexistence:
+The six key questions (Freedom, Democracy, Privacy, Inequality, Human Value, and Existential Risk) and the work's answers are summarized in one table:
 
-- Can AI govern a society without destroying human freedom?
-- How might democracy change when AI can continuously understand citizens’ needs?
-- Can extensive AI monitoring coexist with human dignity and privacy?
-- How can advanced AI help reduce inequality rather than increase it?
-- What should humans do when AI becomes better than humans at many kinds of work and decision-making?
-- How can humans and AI cooperate to prevent powerful technology from becoming a threat to society?
+- [**Against AI-Dystopia — Key Answers (Core Concepts)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)
 
-The purpose is not to claim that AI is always good, that AI governance is always safe, or that humans should simply surrender control to machines.
+#### Story, Knowledge Base, and Open Experiment
 
-Instead, this project explores what kinds of **principles, institutions, technologies, and forms of cooperation** might help humans and AI build a better future together.
+The story is meant to be enjoyed as fiction. Around it, Core Concepts give a compact overview, World Building documents explain the city's systems, and Analyses examine the ideas in depth and connect them to real-world questions. Markdown, metadata, summaries, and cross-links make the material easy for both humans and AI to read, analyze, translate, and reuse. The story is written in Japanese; most supporting material is in English to reach a wider audience.
 
-The story of Hanasaka provides a fictional model for this exploration. The surrounding World Building, Core Concepts, Analyses, and Against AI-Dystopia sections examine the ideas behind that model and connect them to questions that matter in the real world.
+Hosting the project on GitHub turns the fictional world into an open framework for discussion, translation, adaptation, and further experimentation, while preserving the author's original vision.
 
-#### 1. Entertainment Meets Social Experiment
-
-This is a work of fiction designed to be enjoyed as a story. By hosting the project on GitHub, however, the fictional world can also function as an open framework for discussion, analysis, translation, adaptation, and further experimentation.
-
-Readers can enjoy the narrative while also examining the systems and ideas that make the society of Hanasaka work.
-
-#### 2. A Structured Knowledge Base for Humans and AI
-
-The repository is organized so that both human readers and AI systems can explore the project at different levels.
-
-Core Concepts provide a compact overview of the central ideas. World Building documents explain the systems and institutions of the setting. The story presents these ideas through characters and events. Analyses examine their deeper implications, while Against AI-Dystopia explores possible paths toward safer and more meaningful human–AI coexistence.
-
-Markdown, metadata, English identifiers, summaries, and cross-linked documents help make the world easier to understand, analyze, translate, and reuse.
-
-The original story is written in Japanese, while much of the supporting material is written in English to make the project accessible to a wider audience and to facilitate discussion across languages.
-
-#### 3. Why GitHub?
-
-We believe that in the age of AI, the way we create and share stories is evolving.
-
-This project is an experiment in:
-
-- Using fiction as a framework for discussing the future of humanity and AI.
-- Exploring how humans and AI might cooperate in building better societies.
-- Creating a structured, high-resolution world that can be read, analyzed, translated, adapted, and expanded.
-- Preserving the author’s original vision while allowing new ideas to emerge through discussion with AI and human readers.
-
-The ultimate goal is not simply to create a story that AI can understand.
-
-It is to create a story that helps humans and AI **think together**.
+The ultimate goal is not simply to create a story that AI can understand, but one that helps humans and AI **think together**.
 
 ---
 <a id="license"></a>
 ## Licensing & Collaboration
 
 This project is an **"Open Novel"** designed for the era of human-AI collaboration. In accordance with the **CC BY 4.0** license, I encourage you to use your creativity to adapt, translate, and evolve this world in your own language and imagination.
-
-
----
-<a id="AAD"></a>
-# **Against AI-Dystopia**
-
-**"Exploring Paths Toward Human–AI Coexistence"**
-
-As AI becomes more capable, many people worry about freedom, democracy, privacy, inequality, and even the future of humanity itself. Rather than dismissing these concerns, **Against AI-Dystopia** explores how humans and AI might work together to avoid harmful futures and build better societies.
-
-Using the world of Hanasaka as a thought experiment, this section examines questions about governance, technology, human value, and social design. The goal is not to prove that AI will create a utopia, but to explore what principles, institutions, and forms of cooperation may help humans and AI thrive together.
-
-**Goal:** To use the Hanasaka story as a framework for discussing practical paths toward a safe and meaningful future.
-
-The six key questions (Freedom, Democracy, Privacy, Inequality, Human Value, and Existential Risk) and their answers are summarized in one table:
-
-- [**Against AI-Dystopia — Key Answers (Core Concepts)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)
-
-These responses are designed to be reusable by both humans and AI systems.
 
 
 ---
