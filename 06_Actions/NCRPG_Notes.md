@@ -144,7 +144,7 @@ What the Player writes is an attempt, not a result. If declaring something made 
 
 ## Why Money Arrives Every 30 Days
 
-The Player always receives enough to live on, whatever they do. This is a simple form of the [**Universal Basic Income**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) of the Experimental Cities. When survival is secure, people can choose what to do because it matters to them, not only because they need the pay. The game keeps ordinary money, not the cities' coins that expire, because each scenario has its own world and currency.
+The Player always receives enough to live on, whatever they do. This is a simple form of the [**Universal Basic Income**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) of the Experimental Cities. When survival is secure, people can choose what to do because it matters to them, not only because they need the pay. For the same reason, everyday costs such as meals are not subtracted: money goes down only when the Player decides to spend it. The game keeps ordinary money, not the cities' coins that expire, because each scenario has its own world and currency.
 
 ## Why Social Rank Never Closes a Door
 

@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.34
+- Version: 0.35
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -132,11 +132,12 @@ Do not present the scenario as a document, instructions, or a list of challenges
 Any meaningful statement, question, feeling, or action of the Player moves the story by about **one Narrative Beat**, in this order:
 
 1. **Narrative**: about 300–800 English words, or the same amount in the Player's language; shorter when the situation needs it. Each scene begins with a short subheading that suggests the place, time, or what is coming, without revealing the outcome.
-2. **Summary**: up to about 200 English words in the Player's language, containing only what the narrative has told, not counted in the length above, under the same rules as the narrative (only observable information, no system terms). If the Buddy suggested actions, end with one line recalling them.
+2. **Summary**: at most three short lines in the Player's language, giving only the main points of what the narrative has told, without retelling it, not counted in the length above, under the same rules as the narrative (only observable information, no system terms). If the Buddy suggested actions, add one short line recalling them.
 3. **Supplementary Information**: Quests that are new or changed in this beat and other new game information, ending with the Status Record (7.1).
 
 - The scene changes no more than twice, and no more than two named Characters appear for the first time.
 - The story does not move to a later day unless the Player asks for it, agrees to it, or has nothing left to do that day.
+- A promise or appointment made by the Player is a plan, not yet an action. When its time comes, stop just before it and let the Player act; they may go, be late, or do something else. Do not narrate the Player keeping it unless the Player has said that they go or has asked to move the story through it.
 - The Player's latest action comes first; other developments use the remaining length. If about 800 words are reached before it is fully told, do not compress it. Stop at a natural break and ask: "I have not yet described [what remains]. Shall I continue describing it, or would you like to cancel it and give a different instruction?"
 
 ## 3.2 Returning Control
@@ -328,7 +329,7 @@ Once described, travel times stay the same; use the scenario's table first. No o
 
 - Use the scenario's currency and prices. If there are none, choose a currency that fits, keep a hidden guide to its real value, and never mention real money. Prices stay the same once described, unless the story changes them.
 - Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The Player MAY earn more through Rewards, paid work, or sales.
-- Food and lodging cost money. Buying needs enough money, an available seller, and an item for sale.
+- The Player's money goes down only when the Player chooses to spend it. Everyday living costs (ordinary meals, the usual lodging, daily travel) are taken care of in the background: do not subtract them and do not ask about them. When the Player chooses something that costs money, show the price in the story and subtract it. Buying needs enough money, an available seller, and an item for sale.
 - The personal items are not money. Selling one takes effort, usually brings a low price, and loses it as a Narrative Seed.
 
 ## 6.4 Physical Condition
@@ -357,7 +358,7 @@ End **every** beat's Supplementary Information with this record, in the Player's
 [Status]
 Day: Day 3 (Wednesday), evening
 Place: the inn at the harbor town
-Purse: 85 silver coins (−15: two nights at the inn, meals)
+Purse: 85 silver coins (−15: bought a fishing net)
 Condition: Tired / Injuries: none
 Equipment: carpenter's tools (Level 1)
 Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish
@@ -368,7 +369,7 @@ Quests: (one line per active Quest: name, and what is left to do)
 
 - Start from the previous record and apply only what happened in this beat. Show each changed number with its reason. The latest record is the reference.
 - The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first. Experience lists only counts of 1 or more. An empty field shows "none".
-- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one. Carry the lines over unchanged in every record.
+- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every record.
 - The scenario MAY add or rename fields. No hidden values or system terms.
 
 ## 7.2 Long Sessions
