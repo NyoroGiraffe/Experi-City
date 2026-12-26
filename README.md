@@ -133,7 +133,7 @@ This action plan outlines the realization of "Experi-City Hanasaka."
 
 - [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html): The "Narrative Cultivation Platform" is an open framework that enables humans and AI to cultivate better societies together. 
 	- [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html): Collective Intent is the direction that best reflects the long-term Narrative Happiness of the community while respecting diverse perspectives.
-		- [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html): why the procedure is the way it is, and how it connects to Experi-City.
+		- [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html): the theory in full, why the procedure is the way it is, and how it connects to Experi-City.
 	- [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html): This gives rise to NPCs—collective entities that shoulder responsibilities—and AI buddies—personal companions who support individual well-being. 
 	- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html): The NCRPG Framework is a protocol for AI-assisted role-playing games that focuses on Narrative Cultivation rather than predefined stories. 
 		- [**NCRPG Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Notes.html): why the rules are the way they are, and how they connect to Experi-City.

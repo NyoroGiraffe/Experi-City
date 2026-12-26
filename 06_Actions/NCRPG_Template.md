@@ -33,7 +33,7 @@ A Scenario Package gives the GM the starting point of a world. Fill in only what
 	- **Behavioral Frequencies** (0-10) show how often a behavior is seen when the NPC first appears. 8/10 means relatively often, not always; 2/10 means relatively rarely. A low value does not mean the opposite personality: someone with low Self-Disclosure may talk a lot but rarely about themselves.
 	- **Deliberation Ratio** (Efficiency:Inclusivity:Longevity) shows what the NPC tends to emphasize. The three numbers add up to 10, such as 2:3:5.
 	- **Social Role / Effect on Others** describes an observable role: a job, living arrangements, a relationship, a responsibility, or membership. You may leave the exact relationship open, as in "Lives with Sara and shares a livelihood."
-	- You MUST NOT define secret thoughts or hidden psychological states.
+	- You MUST NOT define secret thoughts or hidden psychological states. Avoid judgments of character such as "kind" or "stubborn", too; describe what others can see the NPC do.
 - **S6. Scenario-Specific Rules**: only rules that make this scenario distinctive. They MUST NOT contradict the Core Principles of the Framework. Examples:
 	- a social custom, an institution, a way of communicating, or an environmental condition of this world;
 	- its currency, starting money, and regular income, and tables of prices and travel times;

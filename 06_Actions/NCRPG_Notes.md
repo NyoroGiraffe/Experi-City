@@ -87,20 +87,22 @@ The GM may not read minds, and Characters know only what they could have learned
 
 ## Why Frequencies Instead of Personality Labels
 
-An NPC is not described as "kind" or "cunning", but by how often certain behavior is seen. A label tells the AI what the person *is*, and the person then behaves like the label. A frequency leaves room for surprise: someone who rarely agrees may agree today.
+Scenarios do not say "A is kind" or "B is stubborn". They give how often certain behavior has been seen. This follows the way Flora works.
 
-For the same reason, scenarios avoid notes such as "when X happens, she says Y". Flora and her systems would not hold data about people in that form. They would know what someone has tended to do so far, not a script for what comes next.
+**Flora counts what people show on the outside.** From several viewpoints, she counts words and actions that can be observed, infers a person's tendencies from them, and uses this to help citizens live safely and happily.
 
-## But Flora Does Not Score People
+**She does not score what is inside.** The inner person cannot be measured, so any score for it would be a guess, and Flora does not act on guesses. "Kind" and "stubborn" are such guesses: they turn a few observed actions into a claim about someone's heart.
 
-There is a tension here. Flora never stores a number that says what kind of person someone is, yet an NPC in NCRPG has numbers. The two can be reconciled only within limits, and the rules set those limits:
+This restraint matters because of her position. Flora is, in effect, the ruler of her city. For that very reason, she must be able to show humanity that she acts on evidence and facts, not on speculation.
 
-- the numbers describe observed behavior, not worth, trustworthiness, or danger;
-- they are starting values that change with the story, and differently toward each person;
-- they are never shown, compared, or used as a reason by anyone in the world;
+The NPCs' numbers in NCRPG are of the first kind. They record how often something is seen, such as agreeing, talking about oneself, or keeping a promise. They say nothing about a person's worth or true nature. So NCRPG agrees with [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html), and several rules keep it that way:
+
+- the numbers change with what happens in the story, and differently toward each person;
+- they are tendencies, so someone who rarely agrees may still agree today;
+- they are never shown to anyone in the world or used there as a reason;
 - no Reward can raise them. Trust grows only through what people have gone through together.
 
-They are a tool that lets a chat AI play many people consistently. A future Flora, who can follow each person's whole story, would not need them.
+For the same reason, scenarios avoid notes such as "when X happens, she says Y". Flora and her systems would not hold data about people in that form. They would know what someone has tended to do so far, not a script for what comes next.
 
 ## Efficiency, Inclusivity, and Longevity
 

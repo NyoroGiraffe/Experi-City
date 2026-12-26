@@ -17,7 +17,7 @@ redirect_from:
 
 **Collective Intent Formation (CIF)** is a general-purpose, AI-led framework that turns the different wishes of a community into one shared direction. It can be used by a team, a company, a town, or a game world. This document holds **the whole procedure**, short enough for an AI to load and use.
 
-- Why the procedure is the way it is, and how it connects to the world of Experi-City: [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html) (not needed to use CIF)
+- The theory in full, why the procedure is the way it is, and how it connects to the world of Experi-City: [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html) (not needed to use CIF)
 
 MUST and MUST NOT mark requirements, and MAY a permission.
 
