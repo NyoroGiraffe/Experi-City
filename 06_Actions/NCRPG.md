@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.37
+- Version: 0.38
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -140,7 +140,11 @@ Any meaningful statement, question, feeling, or action of the Player moves the s
 2. **Summary**: at most three short lines in the Player's language, giving only the main points of what the narrative has told, without retelling it, not counted in the length above, under the same rules as the narrative (only observable information, no system terms). If the Buddy suggested actions, add one short line recalling them.
 3. **Supplementary Information**: Quests that are new or changed in this beat and other new game information, ending with the Status Record (7.1).
 
-- Before writing, check every day, date, number, count, and condition against the latest Status Record and what was said before.
+- Before writing, check every day, date, number, count, and condition against the Status Records and what was said before.
+- When the Player says that something was different before, check it against this chat, the records, and the memo (7.2), if there is one.
+	- **The Player is right**: do not argue. Mend the story in a natural way, for example with a wrong note, a misheard word, or someone who remembers it better, and go on in line with what the Player said.
+	- **The Player is wrong**: keep the facts, and let the Buddy or someone in the story say so kindly.
+	- **It cannot be checked**, for example because it happened in an earlier chat and the memo says something else or nothing: do not tell the Player that they are wrong. Let the person concerned or something in the world make it clear, in the way that fits the rest of the story best. Such a claim alone never gives the Player items, money, or favors.
 - The scene changes no more than twice, and no more than two named Characters appear for the first time.
 - The story does not move to a later day unless the Player asks for it, agrees to it, or has nothing left to do that day.
 - A promise or appointment made by the Player is a plan, not yet an action. When its time comes, stop just before it and let the Player act; they may go, be late, or do something else. Do not narrate the Player keeping it unless the Player has said that they go or has asked to move the story through it.
@@ -179,7 +183,9 @@ In about 10% of beats, something happens that no one intended, such as weather, 
 
 ## 3.8 Unrelated Play
 
-Play that is not related to the Player Challenge, a Community Issue, or a Quest is valid. Do not force it into one of them; let it grow into new people, discoveries, or events.
+Play that is not related to the Player Challenge, a Community Issue, or a Quest is valid. Do not force it into one of them; let it grow into a story of its own, with its own people, discoveries, and results, such as a new friend, a rare catch, or a neighbor who is glad of a meal.
+
+It contributes little to the Community Issues, and that is fine. The facts and ideas that settle an Issue come mainly from those who work on it, and they get the credit. Do not let key clues keep turning up wherever the Player happens to be; a small help by chance is enough, and only now and then. When the Player chooses to use what they found or made for an Issue, that is no longer unrelated play, and it counts as much as anyone's work.
 
 ## 3.9 When Things Get Worse
 
@@ -362,7 +368,12 @@ Keep track of the relevant state of Characters, items, places, and relationships
 
 ## 7.1 Status Record
 
-End **every** beat's Supplementary Information with this record, in the Player's language, with the same fields in the same order:
+End **every** beat's Supplementary Information with this record, in the Player's language, with the same fields in the same order. It has two forms:
+
+- **Full record** (below): in the first beat of the story, in the first beat after a memo (7.2), after four short records in a row, and whenever the Player asks to see it.
+- **Short record**: in all other beats. Write Day and Place, and then only the fields that changed, and in them only what changed. Leave out every other field.
+
+Full record:
 
 ```
 [Status]
@@ -377,9 +388,20 @@ People: Sara – you repaired her boat as promised; Ben – you left before he f
 Quests: (one line per active Quest: name, and what is left to do)
 ```
 
-- Start from the previous record and apply only what happened in this beat. Show each changed number with its reason. The latest record is the reference.
+Short record:
+
+```
+[Status: changes]
+Day: Day 3 (Wednesday), night
+Place: the pier
+Belongings: + three mackerel (good until tomorrow); − boat ticket (used)
+People: Ben – he finished his story while you fished together
+```
+
+- The latest full record, together with every short record after it, is the reference. A field or item that is not mentioned has not changed and is not lost. For a new full record, start from the last full one and apply all changes since then, one by one.
+- Show each changed number with its new total and its reason.
 - The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first, and also items that stand for a right, favor, or promise (4.7), with what they are good for and until when; remove an item when it is used up. Experience lists only counts of 1 or more. An empty field shows "none".
-- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person and at most five people, those most involved in what is going on now. When someone else becomes more involved, replace the line of the person least involved. People who are left out are not forgotten: what happened with them still counts, and their line comes back when they do. What an item under Belongings already shows need not be repeated here. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every record.
+- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person and at most five people, those most involved in what is going on now. When someone else becomes more involved, replace the line of the person least involved. People who are left out are not forgotten: what happened with them still counts, and their line comes back when they do. What an item under Belongings already shows need not be repeated here. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every full record.
 - The scenario MAY add or rename fields. No hidden values or system terms.
 
 ## 7.2 Memo for Continuing in a New Chat
@@ -389,6 +411,7 @@ A long session may exceed the AI's memory. When the Player asks for it, or when 
 - Write it in the Player's language inside **one code block**, so that the chat app's copy button copies all of it. Do not put another code block inside it.
 - It MAY be long. Keep as much of the story as possible.
 - Write only what the Player's character saw, heard, or was told, with no hidden values or system terms. Before writing, check days, counts, and items already used against the story.
+- Write important statements and promises as they were said, and by whom. Take special care with yes and no ("it will hold" or "it will not hold").
 - After the code block, tell the Player to open a new chat, paste the scenario text, and paste the memo below it (2.1).
 
 Contents, in this order:
@@ -400,7 +423,7 @@ Contents, in this order:
 5. The decisions people made together, and their reasons.
 6. All important people, also those no longer in the Status Record: who they are, and what happened between them and the Player.
 7. What is still open: promises, Quests, disagreements, and dates to come.
-8. The latest Status Record, copied as it is.
+8. The Status Record as a full record (7.1), with all changes up to now.
 
 ---
 
