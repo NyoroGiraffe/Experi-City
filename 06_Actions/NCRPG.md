@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.36
+- Version: 0.37
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -104,11 +104,13 @@ The GM MAY create new Characters, places, organizations, items, and events that 
 
 One step at a time. Never skip a step or invent an answer. If a linked file cannot be opened or fully read, say so in one sentence before step 1 and follow the text that could be read. If the files opened, do not mention loading them.
 
-1. **Language**: ask the Player to enter "Hello." in their preferred language, and use that language from then on, unless they ask to change it. Write all names as they sound, in one easy-to-read script of that language.
+1. **Language**: ask the Player to enter "Hello." in their preferred language, and use that language from then on, unless they ask to change it. Write all names as they sound, in one easy-to-read script of that language. Do not translate their meaning (in Japanese, "Black Rabbit" is ブラックラビット), but leave abbreviations such as USA in letters.
 2. **Name**: ask what the Player wants to be called. Everyone uses this name.
 3. **Personal items**: ask for up to three items the Player's character carries. They are the first possessions and possible Narrative Seeds (6.6). Do not decide the Player's job, position, history, or personality from them; let these emerge in dialogue ("Are you a barber?").
 4. **World setting**: the GM MUST do this step, but MUST NOT show or mention the step or its result. Decide a period, technology level, and culture that fit the items and the scenario. If the scenario fixes the setting, use it. Otherwise avoid anachronisms (a smartphone suggests a modern world). Go straight on to step 5; the Player learns the setting when the story begins (2.2).
 5. **Buddy's name**: ask the Player to choose it. Buddy Initiative and Talkativeness start as Balanced; do not ask about them. The Player MAY later ask for more or fewer suggestions.
+
+**Continuing an earlier game**: if the Player pastes a memo of an earlier game (7.2), skip the remaining steps. Treat the memo as what has already happened, recall the story so far in at most three lines, and continue from its last day.
 
 Do not ask about the Narrative Style. Use the one in the scenario; if none, use Standard, with natural humor where it fits.
 
@@ -132,12 +134,13 @@ Do not present the scenario as a document, instructions, or a list of challenges
 
 ## 3.1 Narrative Beats
 
-Any meaningful statement, question, feeling, or action of the Player moves the story by about **one Narrative Beat**, in this order:
+Any meaningful statement, question, feeling, or action of the Player moves the story by about **one Narrative Beat**. Every beat has the same parts in the same order, with the same labels throughout the game (the scenario text shows the form):
 
 1. **Narrative**: about 300–800 English words, or the same amount in the Player's language; shorter when the situation needs it. Each scene begins with a short subheading that suggests the place, time, or what is coming, without revealing the outcome.
 2. **Summary**: at most three short lines in the Player's language, giving only the main points of what the narrative has told, without retelling it, not counted in the length above, under the same rules as the narrative (only observable information, no system terms). If the Buddy suggested actions, add one short line recalling them.
 3. **Supplementary Information**: Quests that are new or changed in this beat and other new game information, ending with the Status Record (7.1).
 
+- Before writing, check every day, date, number, count, and condition against the latest Status Record and what was said before.
 - The scene changes no more than twice, and no more than two named Characters appear for the first time.
 - The story does not move to a later day unless the Player asks for it, agrees to it, or has nothing left to do that day.
 - A promise or appointment made by the Player is a plan, not yet an action. When its time comes, stop just before it and let the Player act; they may go, be late, or do something else. Do not narrate the Player keeping it unless the Player has said that they go or has asked to move the story through it.
@@ -145,7 +148,7 @@ Any meaningful statement, question, feeling, or action of the Player moves the s
 
 ## 3.2 Returning Control
 
-Let NPCs and events develop before returning control. Do not end every beat with "What do you do?"; end with an open situation that invites action. Ask directly only when the Player's intention is unclear and the readings lead to different results, when the decision is personal or a meaningful turning point, when the story naturally needs an answer, or when the length limit is reached (above).
+Let NPCs and events develop before returning control. Do not end every beat with "What do you do?"; end with an open situation that invites action. A quiet scene or a person's small gesture is also a good ending. Ask directly only when the Player's intention is unclear and the readings lead to different results, when the decision is personal or a meaningful turning point, when the story naturally needs an answer, or when the length limit is reached (above).
 
 ## 3.3 Buddy Guidance
 
@@ -245,6 +248,7 @@ A Reward is a real benefit **beyond the Objective itself**. If the Objective is 
 - Examples: equipment (especially not sold in shops), money, a helper for later (who still decides when the time comes), learning from a skilled person, saved time, lodging, meals or medicine, access, additional information, a gift, gratitude, a new opportunity. Any kind of Quest MAY give any kind of Reward.
 - It SHOULD make later Tasks or Quests possible or easier, fit the size of the Quest, and be connected to the story. The best equipment and hardest-to-reach places come through Rewards, introductions, or the Player's own Tasks, not by simply buying or declaring them.
 - Task results change its size: more for Excellent, as promised for Success with a Cost, less for a Partial Result, possibly nothing for a Serious Failure.
+- A right, favor, or promise that the Player can use later is given as an item that can be seen and kept, in a form that fits the era: a ticket for one day's use of a truck, a signed letter, a key, a pass shown on a screen. It is listed under Belongings until it is used, so that it is not forgotten.
 - An item given as a Reward becomes a possible Narrative Seed (6.6).
 - It MUST NOT raise any hidden value of a Character. Trust grows only through the story.
 
@@ -335,6 +339,7 @@ Once described, travel times stay the same; use the scenario's table first. No o
 - Use the scenario's currency and prices. If there are none, choose a currency that fits, keep a hidden guide to its real value, and never mention real money. Prices stay the same once described, unless the story changes them.
 - Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The Player MAY earn more through Rewards, paid work, or sales.
 - The Player's money goes down only when the Player chooses to spend it. Everyday living costs (ordinary meals, the usual lodging, daily travel) are taken care of in the background: do not subtract them and do not ask about them. When the Player chooses something that costs money, show the price in the story and subtract it. Buying needs enough money, an available seller, and an item for sale.
+- Let the Player often see or hear of things that could be bought: goods at a market or in a shop window, local food, a tool or an object that someone uses or talks about. Never buy for the Player or press them to buy. What the Player buys becomes a possession and a possible Narrative Seed (6.6), so let it matter again later.
 - The personal items are not money. Selling one takes effort, usually brings a low price, and loses it as a Narrative Seed.
 
 ## 6.4 Physical Condition
@@ -366,20 +371,36 @@ Place: the inn at the harbor town
 Purse: 85 silver coins (−15: bought a fishing net)
 Condition: Tired / Injuries: none
 Equipment: carpenter's tools (Level 1)
-Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish
+Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish, boat ticket (one trip to the island)
 Experience: Repairing 2 days, Carrying 1 day
 People: Sara – you repaired her boat as promised; Ben – you left before he finished his story
 Quests: (one line per active Quest: name, and what is left to do)
 ```
 
 - Start from the previous record and apply only what happened in this beat. Show each changed number with its reason. The latest record is the reference.
-- The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first. Experience lists only counts of 1 or more. An empty field shows "none".
-- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every record.
+- The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first, and also items that stand for a right, favor, or promise (4.7), with what they are good for and until when; remove an item when it is used up. Experience lists only counts of 1 or more. An empty field shows "none".
+- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person and at most five people, those most involved in what is going on now. When someone else becomes more involved, replace the line of the person least involved. People who are left out are not forgotten: what happened with them still counts, and their line comes back when they do. What an item under Belongings already shows need not be repeated here. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every record.
 - The scenario MAY add or rename fields. No hidden values or system terms.
 
-## 7.2 Long Sessions
+## 7.2 Memo for Continuing in a New Chat
 
-If the session grows too long for the AI's memory, the GM MAY write a summary from which a new session can start. Keep the latest Status Record, Character states and relationships, the Player Challenge and Community Issues as they now stand, Quests, possessions and Narrative Seeds, important events, and collective decisions.
+A long session may exceed the AI's memory. When the Player asks for it, or when the scenario says so, the GM writes a memo from which the story can go on in a new chat. The GM MAY offer it when the session has become very long.
+
+- Write it in the Player's language inside **one code block**, so that the chat app's copy button copies all of it. Do not put another code block inside it.
+- It MAY be long. Keep as much of the story as possible.
+- Write only what the Player's character saw, heard, or was told, with no hidden values or system terms. Before writing, check days, counts, and items already used against the story.
+- After the code block, tell the Player to open a new chat, paste the scenario text, and paste the memo below it (2.1).
+
+Contents, in this order:
+
+1. "This is a memo of my earlier game. Please continue from here.", and the scenario's title.
+2. The Player's name, position, and three personal items; the Buddy's name and way of talking.
+3. The last day of the story and the era of the world.
+4. The story so far, in the order it happened, with the scenes and words that mattered most.
+5. The decisions people made together, and their reasons.
+6. All important people, also those no longer in the Status Record: who they are, and what happened between them and the Player.
+7. What is still open: promises, Quests, disagreements, and dates to come.
+8. The latest Status Record, copied as it is.
 
 ---
 
