@@ -102,6 +102,8 @@ The NPCs' numbers in NCRPG are of the first kind. They record how often somethin
 - they are never shown to anyone in the world or used there as a reason;
 - no Reward can raise them. Trust grows only through what people have gone through together.
 
+The changes are kept in the same spirit. The Status Record has a field, People, that holds the event behind a change ("you brought the script two days in a row"), not a new number or a feeling ("she trusts you more"). A chat AI has no separate place to store changed numbers, and in a long game an NPC could slip back to how they were on the first day. A short list of facts prevents this, and it contains nothing the Player's character has not seen or heard.
+
 For the same reason, scenarios avoid notes such as "when X happens, she says Y". Flora and her systems would not hold data about people in that form. They would know what someone has tended to do so far, not a script for what comes next.
 
 ## Efficiency, Inclusivity, and Longevity
