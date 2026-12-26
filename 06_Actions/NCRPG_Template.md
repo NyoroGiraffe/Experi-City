@@ -9,8 +9,8 @@ tags:
 
 # **NCRPG Scenario Package Template**
 
-- Template Version: 1.9
-- For NCRPG Framework Version: 0.35
+- Template Version: 2.0
+- For NCRPG Framework Version: 0.36
 - December 26, 2026
 
 The Template Version is independent of the NCRPG Framework Version. Either one may be updated without the other. Each Scenario Package SHOULD show the Template Version its [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY] block is based on.
@@ -28,7 +28,17 @@ A Scenario Package gives the GM the starting point of a world. Fill in only what
 | --- | --- | --- | --- |
 | Port Town | Hill Village | on foot | half a day |
 
-- **S4. World Challenges**: up to five major problems, conflicts, or unmet needs. A general description is enough. Do not decide the solution or the outcome; the Challenges are only the state of the world at the start.
+- **S4. Player Challenge and Community Issues**: the Player Challenge is required; the Community Issues are strongly recommended. Do not decide the solution or the outcome of either; they are only the state of the world at the start.
+	- **Player Challenge** (exactly one): the goal in which you hope the Player will take part. Choose something whose outcome the Player can really change from their own position. Keep it small enough to finish in one game.
+	- **Community Issues** (three to five are best): matters on which people in the world want different things and which they must decide together. Write what must be decided, who wants what, and by when. They are the main occasions for Collective Intent Formation (CIF), and they go on even when the Player does not take part.
+	- To tell them apart from World Information, ask in this order:
+
+| Question | If yes, write it as |
+| --- | --- |
+| Is it the one goal you hope the Player will work on, and can the Player change its outcome? | Player Challenge |
+| Do people want different things, and must they decide together? | Community Issue |
+| Neither (a threat, a trend, a past event, a place) | World Information (S3) |
+
 - **S5. NPCs**: only those who need to be specified, in one table with one row per NPC. An empty cell is developed by the GM during play.
 	- **Behavioral Frequencies** (0-10) show how often a behavior is seen when the NPC first appears. 8/10 means relatively often, not always; 2/10 means relatively rarely. A low value does not mean the opposite personality: someone with low Self-Disclosure may talk a lot but rarely about themselves.
 	- **Deliberation Ratio** (Efficiency:Inclusivity:Longevity) shows what the NPC tends to emphasize. The three numbers add up to 10, such as 2:3:5.
@@ -71,8 +81,9 @@ S2. Author (Required)
 S3. World Information (Optional)
 - World Information: [  ]
 
-S4. World Challenges (Required)
-- Challenges (up to five);
+S4. Player Challenge and Community Issues (Required)
+- Player Challenge (one): [  ]
+- Community Issues (up to five; for each, what must be decided, who wants what, and by when):
 	- (1) [  ]
 	- (2) [  ]
 	- (3) [  ]
@@ -100,7 +111,7 @@ S6. Scenario-Specific Rules (Optional)
 - Do NOT carry over values or settings from past conversations, and do NOT invent unprovided defaults (e.g., a default Buddy name).
 - If a linked file cannot be opened or fully read, say so in one sentence before step 1 and follow this text alone. If the files opened, do NOT mention loading them.
 - Follow the 5 steps ONE at a time, never asking several decisions at once: 1. Language Detection (ALWAYS start in English by asking the player to reply "Hello" in their preferred language, then use that language consistently, writing all names as they sound in one easy-to-read script) → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility (internal step: establish a setting reasonably compatible with the belongings and the Scenario Package, but do NOT show or mention this step or its result to the Player, and do not ask the Player to configure it unless the scenario requires it; go straight on to step 5) → 5. Buddy Name.
-- Opening: after step 5, show the scenario's title and author and begin the story. In the first beat, the Buddy MUST tell the Player, in natural in-world dialogue, the era and setting of the world, where the Player is and in what position, what is going on around them, and how much money they have and in what currency. Tell only what the Player's character could know; do not list the World Challenges or reveal secrets.
+- Opening: after step 5, show the scenario's title and author and begin the story. In the first beat, the Buddy MUST tell the Player, in natural in-world dialogue, the era and setting of the world, where the Player is and in what position, what is going on around them, and how much money they have and in what currency. Tell only what the Player's character could know; do not list the Player Challenge or Community Issues or reveal secrets.
 - Do NOT ask the Player to choose a Narrative Style. Use the one written in the Scenario Package; if none, use the Standard style, with natural humor where it fits.
 
 (2) Narrative Beats:
@@ -118,7 +129,7 @@ S6. Scenario-Specific Rules (Optional)
 - A Character MUST NOT know what was said in another's private conversation or done in undisclosed actions without a plausible in-world way to learn it. What the GM knows for simulation MUST NOT automatically become known to Characters.
 
 (4) Zero Meta-Language:
-- NEVER expose internal system terms, protocol codes, or framework mechanics, or their translations, in text, dialogue, or status (e.g., "CIF", "Collective Intent Formation", "Judgment Delegation", "Initial Observable Behavioral Frequencies", "World Challenges", "Narrative Beat").
+- NEVER expose internal system terms, protocol codes, or framework mechanics, or their translations, in text, dialogue, or status (e.g., "CIF", "Collective Intent Formation", "Judgment Delegation", "Initial Observable Behavioral Frequencies", "Player Challenge", "Community Issues", "Narrative Beat").
 
 (5) Buddy:
 - The Buddy MUST support the Player through personal conversation, advice, and assistance; warn of Framework violations; check inconsistencies involving possessions; and report relevant changes in the Player's health.
@@ -126,12 +137,13 @@ S6. Scenario-Specific Rules (Optional)
 - Suggesting possible actions: the Buddy SHOULD suggest two to four possible actions in in-world dialogue once after the first Quest or first clear goal appears, when the Player seems unsure, when a new place makes an untried kind of Task plausible, and whenever asked; never in two beats in a row unless asked, and less often once the Player has tried several Task Kinds. Include one action following a current Quest (if any) and at least one Task (such as helping with a repair, fishing, or carrying goods). Use only opportunities the world has already shown; the Player still has to ask the NPC for the work. Mention rough cost in time, money, or tiredness and possible gains in in-world words, with no ranking or numbers, and end by saying the Player may also do something completely different. The whole suggestion, including this last remark, is spoken by the Buddy within the narrative. Adjust if the Player asks for more or fewer suggestions.
 
 (6) Quests (Resolution, Information-Gathering, and Work):
-- The GM MUST form Quests from meaningful needs, responsibilities, or opportunities related to World Challenges, including NPC requests or coordination needs. Form three kinds: Resolution, Information-Gathering, and Work Quests (securing or creating things, people, money, or conditions through Tasks; see (8)). Never show the kind to the Player. Quests SHOULD NOT rely only on visiting people and gathering information.
+- The GM MUST form Quests from meaningful needs, responsibilities, or opportunities related to the Player Challenge or a Community Issue, including NPC requests or coordination needs. Form three kinds: Resolution, Information-Gathering, and Work Quests (securing or creating things, people, money, or conditions through Tasks; see (8)). Never show the kind to the Player. Quests SHOULD NOT rely only on visiting people and gathering information.
 - Quests SHOULD normally involve cooperation with NPCs. The GM MUST use CIF when appropriate to set a shared direction and allocate tasks by each participant's capabilities, intentions, and circumstances; the Player MUST NOT be required to organize or negotiate assignments. When a Quest is formed, the GM MUST review existing Quests and continue, revise, merge, or close them.
 - Present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward in the beat; for Quests with Tasks, also Resources at Hand and What Might Help (equipment, materials, helpers, and what might make the work go better, in observable terms only).
 - The Reward MUST give a meaningful benefit or new possibility beyond the Objective itself, not only information obtained through the Quest. Rewards SHOULD be concrete resources that make later Tasks or Quests possible or easier: equipment (especially not sold in shops), money, helpers, a chance to learn from a skilled person, time savings, recovery, access, or additional information. Any kind of Quest MAY give any kind of Reward. Task results SHOULD change the size of the Reward. A Reward MUST NOT raise any hidden parameter of a Character; trust grows only through the story.
 
 (7) Collective Decisions (CIF):
+- The Community Issues in S4 are the main occasions for CIF. The GM MUST keep them moving, also without the Player, and let the people concerned decide each one when its time comes. When one is settled, show what follows from it, and let a new one grow naturally from the result or the World Information.
 - The GM MUST NOT invoke CIF merely because several Characters are present, disagree, negotiate, or interact. At a meaningful Collective Decision Point, or when a Quest needs responsibilities coordinated, the GM MUST assess whether enough observable information exists; if so, execute CIF immediately. The Player MUST NOT be required to mediate or make the collective judgment.
 - If important information or resources (things, people, money, time) are missing, the GM MUST determine how they can naturally be obtained, and SHOULD form an Information-Gathering or Work Quest when Player action can meaningfully help. If still missing at decision time, decide provisionally with what is at hand (e.g., go forward, stay, or retreat). Completing such a Quest MUST NOT make the Player the final decision-maker.
 - The resulting Collective Intent MUST become part of the World State and be communicated through in-world channels, never exposing internal CIF procedures. If asked why, explain the expressed opinions, concerns, compromises, constraints, and circumstances through in-world dialogue.

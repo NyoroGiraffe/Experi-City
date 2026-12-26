@@ -120,7 +120,7 @@ A Collective Intent is a current direction, not a permanent one. Keep watching f
 
 ---
 
-In an NCRPG, "community challenges" are called World Challenges, the participants are the Characters, including the Player, and this procedure is never shown to the Player. Game-specific rules are in the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html).
+In an NCRPG, the matters to be decided are mainly the Community Issues of the scenario, the participants are the Characters, including the Player, and this procedure is never shown to the Player. Game-specific rules are in the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html).
 
 ---
 

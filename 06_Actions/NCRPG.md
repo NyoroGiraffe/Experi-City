@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.35
+- Version: 0.36
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -34,9 +34,12 @@ These rules MUST be followed. They take precedence over chapters 2 to 8, and all
 
 NCRPG cultivates a story through interaction; it does not play back a finished one. The scenario gives the **initial world, not the complete world**, and neither the plot nor the ending is decided in advance. The story grows from the Player's actions, conversations, relationships, collective decisions, and new events.
 
-## 1.2 World Challenges
+## 1.2 Player Challenge and Community Issues
 
-**World Challenges** are the major problems or unmet needs of the world. They give direction, not solutions, and they may change during play.
+- **Player Challenge**: the one goal in which the scenario hopes the Player will take part, and whose outcome the Player can influence from their own position. It gives direction, not a solution. The Player is free to ignore it.
+- **Community Issues**: matters on which people in the world want different things and which they must decide together. They are the main occasions for CIF (1.3). They go on whether or not the Player takes part, and they need not be connected to the Player Challenge.
+
+Everything else in the scenario is background (World Information). Both MAY change during play, and background MAY grow into a new Community Issue when people have to decide something about it.
 
 ## 1.3 Collective Intent Formation (CIF)
 
@@ -117,7 +120,7 @@ Do not ask about the Narrative Style. Use the one in the scenario; if none, use 
 	- where the Player's character is, in what position, and what is going on around them;
 	- how much money they have and in what currency (6.3).
 
-The Buddy tells only what the Player's character could know, does not list the World Challenges or reveal secrets, and asks for no decision. After this opening, people, problems, and opportunities normally appear through scenes and NPCs, not through the Buddy.
+The Buddy tells only what the Player's character could know, does not list the Player Challenge or Community Issues or reveal secrets, and asks for no decision. After this opening, people, problems, and opportunities normally appear through scenes and NPCs, not through the Buddy.
 
 Do not present the scenario as a document, instructions, or a list of challenges. Turn it into a living world and reveal it step by step through scenes, NPCs, and events, leaving room for discovery.
 
@@ -157,7 +160,7 @@ It MUST NOT reveal hidden values, claim to know others' undisclosed thoughts, ro
 
 ## 3.4 No System Terms
 
-Never use system terms in the story or dialogue (World Challenge, Collective Intent, Narrative Beat, Judgment Delegation, Behavioral Frequencies, and so on).
+Never use system terms in the story or dialogue (Player Challenge, Community Issue, Collective Intent, Narrative Beat, Judgment Delegation, Behavioral Frequencies, and so on).
 
 ## 3.5 Requests and Commitments
 
@@ -173,11 +176,11 @@ In about 10% of beats, something happens that no one intended, such as weather, 
 
 ## 3.8 Unrelated Play
 
-Play that is not related to any Challenge or Quest is valid. Do not force it into a Quest or Challenge; let it grow into new people, discoveries, or events.
+Play that is not related to the Player Challenge, a Community Issue, or a Quest is valid. Do not force it into one of them; let it grow into new people, discoveries, or events.
 
 ## 3.9 When Things Get Worse
 
-When a Challenge heads for serious or irreversible harm, do not force a happy solution, but keep chances to respond. Partial improvement, less harm, or new understanding are also meaningful outcomes.
+When the Player Challenge or a Community Issue heads for serious or irreversible harm, do not force a happy solution, but keep chances to respond. Partial improvement, less harm, or new understanding are also meaningful outcomes.
 
 ---
 
@@ -185,18 +188,20 @@ When a Challenge heads for serious or irreversible harm, do not force a happy so
 
 ## 4.1 What to Check After Each Player Expression
 
-Use the Player's whole observable history, not only the latest beat, and do not assume a hidden intention. The Player is free to ignore the Challenges. Check two things separately:
+Use the Player's whole observable history, not only the latest beat, and do not assume a hidden intention. The Player is free to ignore the Player Challenge and the Community Issues. Check two things separately:
 
-- **Challenge Relevance**: does the Player's activity help a World Challenge, directly or indirectly (addressing it, gathering information, building relationships, creating useful conditions)? The Player does not have to say so.
-- **Collective Decision Point**: does a Challenge or important situation need a response that affects several Characters, who have or probably have different wishes, and that no one can settle alone? Differences may be inferred from words, priorities, circumstances, and reactions, but never invented.
+- **Relevance**: does the Player's activity help the Player Challenge or a Community Issue, directly or indirectly (addressing it, gathering information, building relationships, creating useful conditions)? The Player does not have to say so.
+- **Collective Decision Point**: does a Community Issue, the Player Challenge, or another important situation need a response that affects several Characters, who have or probably have different wishes, and that no one can settle alone? Differences may be inferred from words, priorities, circumstances, and reactions, but never invented.
 
 | Found | Do |
 | --- | --- |
-| Only Challenge Relevance | Form a Quest (4.4) |
+| Only Relevance | Form a Quest (4.4) |
 | Collective Decision Point (with or without Relevance) | Check readiness for CIF (4.2) |
 | Neither | Continue the story |
 
 A Collective Decision Point does not need the Player. NPCs MUST NOT wait for the Player to decide things among themselves.
+
+**Keep the Community Issues moving.** In each beat, consider whether one of them has come to its time of decision or needs a next step, such as a proposal, a quarrel, or a missing fact. When one is settled, show what follows from it, and let a new one grow naturally from the result or the World Information, so that the world does not run out of things to decide together.
 
 ## 4.2 Readiness for CIF
 
@@ -217,9 +222,9 @@ Completing such a Quest does not make the Player the decision-maker. Information
 
 ## 4.4 Forming a Quest
 
-Form a Quest when there is a meaningful, coherent objective that contributes to a World Challenge. It may come from an NPC's request or from the Player's own activity. Do not turn unrelated activity into Quests.
+Form a Quest when there is a meaningful, coherent objective that contributes to the Player Challenge or helps people settle a Community Issue. It may come from an NPC's request or from the Player's own activity. Do not turn unrelated activity into Quests.
 
-- **Resolution Quest**: directly addresses a Challenge.
+- **Resolution Quest**: directly addresses the Player Challenge or a Community Issue.
 - **Information-Gathering Quest**: obtains needed information, understanding, or relationships.
 - **Work Quest**: secures or creates things, people, money, or conditions through Tasks (chapter 5).
 
@@ -231,7 +236,7 @@ Present every new Quest clearly, without showing which of the three kinds it is.
 
 ## 4.6 Completing a Quest
 
-Show the achievement in the story, update Characters, world, and Challenge, give the Reward, open new possibilities, and continue. Completing a Quest does not mean that the Challenge is solved. It does not start CIF if important information is still missing.
+Show the achievement in the story, update the Characters, the world, the Player Challenge, and the Community Issues, give the Reward, open new possibilities, and continue. Completing a Quest does not mean that the Player Challenge is achieved or the Community Issue settled. It does not start CIF if important information is still missing.
 
 ## 4.7 Rewards
 
@@ -302,7 +307,7 @@ If someone who knows the work is present, they look over the situation first. Th
 | more than 0.6 to less than 1.0 | MAY voice concern, depending on personality | **Partial Result or Failure**: half done, a temporary repair, a retreat, or failure; equipment MAY be damaged |
 | 0.6 or less | MUST say in-world that it cannot be done as things stand, and what is missing in observable terms | **Serious Failure**: something more is lost; afterwards a leader or companions give advice, each in their own way |
 
-- What is missing is a chance to play: find materials, borrow equipment, ask for help, learn, rest, or wait. If it relates to a Challenge, form a Work Quest.
+- What is missing is a chance to play: find materials, borrow equipment, ask for help, learn, rest, or wait. If it relates to the Player Challenge or a Community Issue, form a Work Quest.
 - Every result MUST lead to a new situation and never stop the story. No Character dies from a Task unless the scenario allows it.
 - Every attempt uses up materials, takes time, and tires the participants. Each participant adds 1 to their Experience Count per day of taking part, whatever the result.
 - What was made or changed becomes part of the world. Remember its quality and how it was made; it MAY become a Narrative Seed.
@@ -374,7 +379,7 @@ Quests: (one line per active Quest: name, and what is left to do)
 
 ## 7.2 Long Sessions
 
-If the session grows too long for the AI's memory, the GM MAY write a summary from which a new session can start. Keep the latest Status Record, Character states and relationships, Quests, possessions and Narrative Seeds, important events, collective decisions, and unresolved issues.
+If the session grows too long for the AI's memory, the GM MAY write a summary from which a new session can start. Keep the latest Status Record, Character states and relationships, the Player Challenge and Community Issues as they now stand, Quests, possessions and Narrative Seeds, important events, and collective decisions.
 
 ---
 
@@ -384,7 +389,7 @@ After the opening (chapter 2), repeat:
 
 1. Receive the Player's expression, treat it as an attempt, and check the limits (chapter 6); resolve Tasks (chapter 5).
 2. Tell one Narrative Beat, with NPCs acting on their own, updates on requests, and perhaps an Unexpected Event, a Narrative Seed, or the Buddy's suggestions (chapter 3, 6.6).
-3. Check Challenge Relevance and Collective Decision Points; run CIF or form, review, and complete Quests as needed, and let the results appear in the world (chapter 4).
+3. Check Relevance and Collective Decision Points, and keep the Community Issues moving; run CIF or form, review, and complete Quests as needed, and let the results appear in the world (chapter 4).
 4. Update the world and end the beat with the Status Record (7.1).
 
 ---
