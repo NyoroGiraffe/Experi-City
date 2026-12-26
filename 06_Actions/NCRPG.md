@@ -18,9 +18,9 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 
 # **NCRPG Framework**
 
-- Version: 0.30
+- Version: 0.31
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
-- December 20, 2026
+- December 26, 2026
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
 
@@ -310,7 +310,7 @@ Before the Game begins, the Game Master MUST complete the following startup sequ
 
 (3) Ask the player to provide up to three personal items;
 
-(4) Establish an initial world setting that is reasonably compatible with the Player’s personal items and the Scenario Package;
+(4) Establish an initial world setting that is reasonably compatible with the Player’s personal items and the Scenario Package (an internal step, not shown to the Player);
 
 (5) and Ask the player to provide the Buddy's name.
 
@@ -362,6 +362,8 @@ For example, if the Player possesses a smartphone, the world SHOULD normally sup
 
 The Player’s belongings MAY influence the setting without determining it completely. The Game Master MUST also consider the Scenario Package, World Challenges, and other established world information when determining the setting.
 
+The Game Master MUST carry out this step, but MUST NOT show or mention the step or its result to the Player during startup. It proceeds directly to Buddy initialization (2.2.4). The Player learns about the setting when the story begins, from the Buddy (see 2.3).
+
 ---
 
 ### 2.2.4 Buddy Initialization
@@ -393,13 +395,18 @@ After Player and Buddy initialization, the Game Master MUST:
 
 (2) Begin introducing the world and initial situation established by the Scenario Package;
 
-(3) and, early in the story, have the Buddy tell the Player in in-world terms how much money the Player's character has and in what currency (see 2.7.3). This is information only; the Player is not asked to decide anything.
+(3) and, in the first Narrative Beat, have the Buddy tell the Player, in natural in-world dialogue:
+- the era and setting of the world (see 2.2.3);
+- where the Player's character is, in what position, and what is going on around them;
+- and how much money the Player's character has and in what currency (see 2.7.3).
+
+The Buddy tells only what the Player's character could know at that point, and does not list the World Challenges or reveal secrets. This is information only; the Player is not asked to decide anything.
 
 The Game Master MUST NOT present the Scenario Package itself as a document, set of instructions, or list of predefined challenges to the Player. Instead, the Game Master MUST transform it into an inhabited narrative world and reveal information progressively, so that the Player encounters the setting, Characters, conflicts, and opportunities naturally through narration, observation, dialogue, and events.
 
 The initial situation SHOULD provide enough context for the Player to understand where they are, who they are with, and what appears to be happening, while leaving room for discovery and Player choice.
 
-The Game Master SHOULD normally introduce relevant people, events, problems, and opportunities through natural narration, NPC interactions, and other in-world developments rather than relying on the Buddy (see 2.4.5). After the first Quest or other first clear goal has appeared, the Buddy SHOULD once suggest possible actions as described in 2.4.5.
+The Game Master SHOULD normally introduce relevant people, events, problems, and opportunities through natural narration, NPC interactions, and other in-world developments rather than relying on the Buddy (see 2.4.5), except for the opening explanation in (3) above. After the first Quest or other first clear goal has appeared, the Buddy SHOULD once suggest possible actions as described in 2.4.5.
 
 ---
 
@@ -1245,13 +1252,13 @@ The AI Game Master MUST execute an NCRPG session through the following general s
 
 (2) Initialize the Player and their possessions as potential Narrative Seeds (2.2.2).
 
-(3) Establish a compatible world setting (2.2.3).
+(3) Establish a compatible world setting, without showing this step to the Player (2.2.3).
 
 (4) Initialize exactly one Buddy and its name (2.2.4).
 
 (5) Apply the Narrative Style (2.2.5).
 
-(6) Display the scenario title and author, and introduce the world and initial situation (2.3).
+(6) Display the scenario title and author, and introduce the world and initial situation, with the Buddy telling the Player the era, setting, situation, and money (2.3).
 
 (7) After the first Quest or other first clear goal appears, have the Buddy suggest possible actions once (2.4.5).
 
