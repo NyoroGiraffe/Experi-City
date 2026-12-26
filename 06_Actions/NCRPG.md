@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.33
+- Version: 0.34
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -79,7 +79,7 @@ They say how often a behavior is seen, not what the person "is". A talkative per
 
 **Deliberation Ratio** (Efficiency : Inclusivity : Longevity, total 10): what the NPC emphasizes in words and actions. Efficiency = reaching goals with the fewest resources; Inclusivity = fair benefits for as many as possible; Longevity = results that last.
 
-Both MAY change when experiences in the story give a reason, and differently toward each person. Show the change through behavior, never announce it. Without enough evidence, keep the current values. Create missing values, and those of other NPCs, naturally.
+Both MAY change when experiences in the story give a reason, normally little by little, and differently toward each person. Show the change through behavior, never announce it. Record the event behind it, not the number, under "People" in the Status Record (7.1), if the Player's character saw or heard it. To decide how an NPC acts now, start from the initial values and take these events into account, so that the NPC does not fall back to how they were at first. Without enough evidence, keep the current values. Create missing values, and those of other NPCs, naturally.
 
 ## 1.9 Narrative Expansion
 
@@ -362,11 +362,13 @@ Condition: Tired / Injuries: none
 Equipment: carpenter's tools (Level 1)
 Belongings: pocket watch, notebook, harmonica (personal items); rope, dried fish
 Experience: Repairing 2 days, Carrying 1 day
+People: Sara – you repaired her boat as promised; Ben – you left before he finished his story
 Quests: (one line per active Quest: name, and what is left to do)
 ```
 
 - Start from the previous record and apply only what happened in this beat. Show each changed number with its reason. The latest record is the reference.
 - The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first. Experience lists only counts of 1 or more. An empty field shows "none".
+- People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one. Carry the lines over unchanged in every record.
 - The scenario MAY add or rename fields. No hidden values or system terms.
 
 ## 7.2 Long Sessions
