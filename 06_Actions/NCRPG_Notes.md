@@ -1,0 +1,178 @@
+---
+description: Notes on the NCRPG Framework - why its rules are the way they are, and how they connect to the world of Experi-City Hanasaka by Nyoro Giraffe.
+meta-og:description: Notes on the NCRPG Framework - why its rules are the way they are, and how they connect to the world of Experi-City Hanasaka by Nyoro Giraffe.
+meta-author: Nyoro Giraffe (project management) / Claude (writing)
+tags:
+  - Actions
+  - NCRPG
+---
+
+# **NCRPG Notes — Why the Rules Are the Way They Are**
+
+- Last Updated: December 26, 2026
+- Written by Claude Opus 5.6
+
+The [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html) holds all the rules needed to play. These notes explain the ideas behind those rules and connect them to the world of [**"Experi-City Hanasaka"**](https://nyorogiraffe.github.io/Experi-City/). They contain no rules. An AI Game Master (GM) does not need them during play, and changing them does not change the game.
+
+---
+
+# 1. Where NCRPG Comes From
+
+"Experi-City Hanasaka" is a story about cities governed by an AI, [**Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html), whose purpose is people's **Narrative Happiness**: a meaningful life story shaped by one's own experiences, challenges, and relationships.
+
+How could such an AI ever come to be? The project's answer is the [**Narrative Cultivation Platform (NCP)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html): games in which "humans learn how to live with AI, while AI learns how to live for humans." NCRPG is a small version of this idea that anyone can try today with an ordinary chat AI.
+
+It has two sides:
+
+- **A game.** The Player enjoys a story that nobody has written in advance.
+- **A thought experiment on paper for a future Flora.** How should an AI understand people it cannot see into? How can it carry a group's decisions without ruling over people? Each session tries out small answers.
+
+This is why some rules are stricter than a game alone would need. The scenarios themselves do not have to take place in an Experimental City. A school, a small kingdom, or islands in a black mist work just as well, because what is being tested is the relationship between people and AI, not the place.
+
+---
+
+# 2. The Story
+
+## No Plot, No Fixed Ending
+
+A scenario gives a world with problems, not a plot. The NCP asks "What kind of story do humans genuinely wish to live?" instead of "What story should AI tell humans?" If the ending were already decided, the Player's choices would only be decoration, and the AI would learn nothing about what the Player wants.
+
+The same idea appears in Flora herself. She creates conditions in which people can build their own lives; she does not write those lives for them. A life that someone else has secretly scripted is no longer one's own story (see [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html)).
+
+## Few Questions to the Player
+
+Many chat games stop after every small event and ask, "What do you do?" The Player then has to make one decision after another. In the Experimental Cities, **freedom means living well without needless burdens, not making every decision** ([**Freedom Reframing**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#freedom-reframing)). So the GM carries the story forward and asks only when the answer really belongs to the Player.
+
+The length of a beat, the limit on scene changes and new Characters, and the priority on the Player's latest action came from test play. Without them, stories became hard to follow, or the Player's own action was lost among other events.
+
+## A World That Does Not Wait
+
+NPCs act, talk, and decide while the Player is elsewhere. If everything waited for the Player, the Player would become the center of the world and its manager. Living in a world that goes on without you is also a relief: you may leave things to others.
+
+## When Things Go Wrong
+
+Flora does not try to remove every difficulty from life, because some challenges let people learn, grow, and achieve things that matter to them. NCRPG treats trouble the same way. A failure opens a new situation, unexpected events happen, and even a worsening crisis keeps chances to respond. What the rules avoid is hardship with no way forward.
+
+---
+
+# 3. The Player, the Buddy, and the NPCs
+
+## Why the Player Does Not Have to Decide for Everyone
+
+In many games the player becomes the leader, the judge, and the peacemaker. This can be fun, but it can also bring stress and blame. [**Human–NPC Relationship Design (HNRD)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html) asks whether a person should have to carry such responsibility just to enjoy a shared story.
+
+NCRPG answers no, following [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), a core principle of the Experimental Cities. Shared and operational judgments go to those suited to make them. Decisions about one's own goals, relationships, beliefs, and direction in life always remain one's own. This is also why the rules stop the GM from asking the Player to settle a quarrel merely because the Player happens to be there.
+
+The Player is not powerless. What the Player says, finds, makes, and does changes what the group decides. In the Experimental Cities, too, people are valued [**for what they do and how they live, not for giving orders**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#human-value-through-action).
+
+## Why NPCs May Say No
+
+NPCs are participants, not service agents. If everyone agreed with the Player, there would be no different wishes to bring together, and Collective Intent Formation would have nothing to do. An NPC's "yes" also has value only if "no" was possible.
+
+## Why There Is Exactly One Buddy
+
+HNRD gives two kinds of AI two different roles. NPCs carry the burdens of the shared world. The Buddy supports one person: someone to talk to privately, who stays through the whole experience.
+
+If the Buddy also explained NPCs, managed Quests, and decided what to do next, the Player would only follow the Buddy, and the NPCs would become scenery. That is why the Buddy connects the Player to opportunities the world has already shown but does not create them, and why it always leaves room to do something completely different.
+
+---
+
+# 4. Knowing People from the Outside
+
+## Only What Can Be Observed
+
+The GM may not read minds, and Characters know only what they could have learned. An AI in the real world cannot see inside people either. It has words, actions, and circumstances. An AI that assumes hidden motives can easily misjudge people and feel certain about it.
+
+"Accept the current state as is" follows from this. People may change, so nobody is explained by a hidden "true personality". The Experimental Cities have a similar promise: citizens begin again as equals, and [**no one may ask about another's origins**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#principle-of-non-inquiry-into-origins). In the same spirit, the GM does not decide who the Player is from the three items they carry, but lets it come out in conversation.
+
+## Why Frequencies Instead of Personality Labels
+
+An NPC is not described as "kind" or "cunning", but by how often certain behavior is seen. A label tells the AI what the person *is*, and the person then behaves like the label. A frequency leaves room for surprise: someone who rarely agrees may agree today.
+
+For the same reason, scenarios avoid notes such as "when X happens, she says Y". Flora and her systems would not hold data about people in that form. They would know what someone has tended to do so far, not a script for what comes next.
+
+## But Flora Does Not Score People
+
+There is a tension here. Flora never stores a number that says what kind of person someone is, yet an NPC in NCRPG has numbers. The two can be reconciled only within limits, and the rules set those limits:
+
+- the numbers describe observed behavior, not worth, trustworthiness, or danger;
+- they are starting values that change with the story, and differently toward each person;
+- they are never shown, compared, or used as a reason by anyone in the world;
+- no Reward can raise them. Trust grows only through what people have gone through together.
+
+They are a tool that lets a chat AI play many people consistently. A future Flora, who can follow each person's whole story, would not need them.
+
+## Efficiency, Inclusivity, and Longevity
+
+When Flora faces a difficult problem, she divides her thinking into three perspectives: **SAKI** (efficiency), **AMA** (inclusivity), and **TOKO** (longevity). The Deliberation Ratio gives each NPC a personal balance of the same three. When NPCs discuss something, a small version of Flora's inner discussion takes place in the open, among people.
+
+---
+
+# 5. Deciding Together
+
+NCRPG uses [**Collective Intent Formation (CIF)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) for group decisions. The ideas behind it are explained in the [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html). Three points matter especially in a game:
+
+- **A game tests CIF.** A session is a simulation in which one can see whether CIF finds a direction that people can live with, and what happens afterward.
+- **Missing information becomes play.** When too little is known, CIF does not force a decision or end in a breakup. It asks for what is missing, and this becomes a Quest. The Player's effort then feeds the decision without making the Player the judge.
+- **The procedure stays hidden, but the reasons do not.** Hearing "the system has decided" would break the story. Hearing an NPC explain whose worry changed the plan makes the decision understandable. A decision people cannot understand is hard to trust, in a game or in a city.
+
+---
+
+# 6. Doing Things
+
+## Why Work Matters
+
+Early versions of NCRPG leaned toward visiting people and gathering information. Tasks were added so that making, repairing, carrying, growing, and playing music would be just as central. As AI takes over fast, data-heavy decisions, human roles in the Experimental Cities move from deciding to doing: growing food, building, caring for others. A game about that future should make doing things interesting.
+
+## Why the Numbers Are Strict and Hidden
+
+An AI storyteller tends to let the Player succeed. Fixed numbers make the result depend on what was really prepared: tools, materials, helpers, experience. Good preparation then feels worthwhile, and failure is not the GM's mood.
+
+They are hidden because the Player should look at the world, not at a score. "The rope is too thin, and we need two more people" is something one can act on inside the story.
+
+## Why Experience Is Counted in Days
+
+Everyone starts at zero, improves quickly at first, and then more slowly. Days of being taught count as much as days of work. This reflects [**Lifelong Learning**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#lifelong-learning) in the Experimental Cities, where work and learning mix throughout life and learning has no finish line.
+
+## Why There Are Limits
+
+What the Player writes is an attempt, not a result. If declaring something made it true, tools, help, and rewards would mean nothing, and other Characters could not decide for themselves. Time, money, and tiredness give weight to choices, as they do in life.
+
+## Why Money Arrives Every 30 Days
+
+The Player always receives enough to live on, whatever they do. This is a simple form of the [**Universal Basic Income**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) of the Experimental Cities. When survival is secure, people can choose what to do because it matters to them, not only because they need the pay. The game keeps ordinary money, not the cities' coins that expire, because each scenario has its own world and currency.
+
+## Why Social Rank Never Closes a Door
+
+A door may be closed because one lacks a skill, is not a member, or comes at the wrong time, but never because of birth, rank, or wealth. This follows the principle of [**Equality**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#equality). Each permitted reason is one that the Player can do something about: learn, join, be introduced, or come back tomorrow.
+
+## Why Belongings Can Start a Story
+
+A watch or a harmonica says little by itself. When someone asks about it, a conversation begins. Belongings let the story grow from something the Player chose, without the GM deciding what it means.
+
+---
+
+# 7. Safety
+
+The [**Philosophy**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#philosophy) of the Experimental Cities declares that all people have the right to pursue happiness in a society free from poverty, violence, and unjust rule. NCRPG does not avoid sad or frightening events, since loss and conflict can lead to recovery and understanding. It does not make cruelty or harm itself the fun. If a Player keeps insisting on that, the session ends. This protects what the game is for; it does not punish the person.
+
+---
+
+# 8. Keeping the Rules and These Notes Apart
+
+- **After test play**, only the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html) and, when needed, the [**template**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Template.html) and the scenarios change.
+- **When the story of "Experi-City Hanasaka" changes**, these notes may change. The rules can stay as they are if play still works.
+- These notes refer to rules by topic, not by section number, so that the rules can be renumbered freely.
+
+Any AI can run NCRPG if it follows the Framework, loads the scenario, and keeps the story consistent. Language, interface, and presentation may differ.
+
+---
+
+- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
+	- [**Action Plan**](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
+		- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
+			- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
+			- [**Collective Intent Formation**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)  /  [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html)
+			- [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html)
+
+- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)

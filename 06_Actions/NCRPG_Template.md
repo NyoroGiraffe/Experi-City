@@ -9,15 +9,39 @@ tags:
 
 # **NCRPG Scenario Package Template**
 
-- Template Version: 1.5
-- For NCRPG Framework Version: 0.31
+- Template Version: 1.6
+- For NCRPG Framework Version: 0.32
 - December 26, 2026
 
-The Player is not asked to choose a Narrative Style at startup. If a scenario should be told in a particular way (for example, in a child-friendly way), describe that Narrative Style in 3.6 Scenario-Specific Rules. If none is written, the story is told in the Standard style, with natural humor where it fits.
-
-Numbers that the GM must keep consistent, such as travel times and prices, are easier for the GM to follow when written as tables (for example, `| From | To | Means | Time |`) in 3.3 World Information or 3.6 Scenario-Specific Rules.
-
 The Template Version is independent of the NCRPG Framework Version. Either one may be updated without the other. Each Scenario Package SHOULD show the Template Version its [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY] block is based on.
+
+## How to Write a Scenario
+
+A Scenario Package gives the GM the starting point of a world. Fill in only what you want to define: S1, S2, and S4 are required, and the rest may be left blank. You do not need to define every Character, place, or event, because the GM grows the world during play according to the [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html).
+
+- **S1. Scenario Title**: short enough to identify the scenario clearly.
+- **S2. Author**: your name or another identifier.
+- **S3. World Information**: the setting, society, culture, technology, important places, or history that Characters may meet during play.
+	- Write numbers that must stay the same, such as travel times and prices, as tables rather than in sentences. The GM can follow them more easily.
+
+| From | To | Means | Time |
+| --- | --- | --- | --- |
+| Port Town | Hill Village | on foot | half a day |
+
+- **S4. World Challenges**: up to five major problems, conflicts, or unmet needs. A general description is enough. Do not decide the solution or the outcome; the Challenges are only the state of the world at the start.
+- **S5. NPCs**: only those who need to be specified, in one table with one row per NPC. An empty cell is developed by the GM during play.
+	- **Behavioral Frequencies** (0-10) show how often a behavior is seen when the NPC first appears. 8/10 means relatively often, not always; 2/10 means relatively rarely. A low value does not mean the opposite personality: someone with low Self-Disclosure may talk a lot but rarely about themselves.
+	- **Deliberation Ratio** (Efficiency:Inclusivity:Longevity) shows what the NPC tends to emphasize. The three numbers add up to 10, such as 2:3:5.
+	- **Social Role / Effect on Others** describes an observable role: a job, living arrangements, a relationship, a responsibility, or membership. You may leave the exact relationship open, as in "Lives with Sara and shares a livelihood."
+	- You MUST NOT define secret thoughts or hidden psychological states.
+- **S6. Scenario-Specific Rules**: only rules that make this scenario distinctive. They MUST NOT contradict the Core Principles of the Framework. Examples:
+	- a social custom, an institution, a way of communicating, or an environmental condition of this world;
+	- its currency, starting money, and regular income, and tables of prices and travel times;
+	- Task Kinds, equipment, materials, or the strength of opponents that fit the world, or another way of calculating them;
+	- extra fields for the Status Record;
+	- a Narrative Style, such as a child-friendly way of telling the story. The Player is not asked to choose one. If none is written, the story is told in the Standard style, with natural humor where it fits.
+
+## The Template
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -27,27 +51,27 @@ I would like to play a game like a tabletop RPG with you.
 
 First, please load the following configuration files:
 
-1. **NCRPG Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
+1. **NCRPG Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
     
-2. **Collective Intent Formation (CIF) Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
+2. **Collective Intent Formation (CIF) Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 Please treat both files as active configuration for this game.
 
 With that done, the following items are as described below.
 
 
-3.1 Scenario Title (Required)
+S1. Scenario Title (Required)
 - Title: [  ]
 
-3.2 Author (Required)
+S2. Author (Required)
 - Author: [  ]
 
-3.3 World Information (Optional)
+S3. World Information (Optional)
 - World Information: [  ]
 
-3.4 World Challenges (Required)
+S4. World Challenges (Required)
 - Challenges (up to five);
 	- (1) [  ]
 	- (2) [  ]
@@ -55,7 +79,7 @@ With that done, the following items are as described below.
 	- (4) [  ]
 	- (5) [  ]
 
-3.5 NPCs (Optional)
+S5. NPCs (Optional)
 - Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
 | Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
@@ -66,7 +90,7 @@ With that done, the following items are as described below.
 | | | | /10 | /10 | /10 | /10 | x:y:z | |
 | | | | /10 | /10 | /10 | /10 | x:y:z | |
 
-3.6 Scenario-Specific Rules (Optional)
+S6. Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules: [  ]
 
 
@@ -112,15 +136,15 @@ With that done, the following items are as described below.
 - CIF MAY run among NPCs or other in-world actors without the Player. The GM MUST NOT delay it because the Player is absent or busy.
 
 (8) Task Resolution:
-- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
-- Calculate in this order (Framework 2.6.3):
+- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's task rules (chapter 5). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
+- Calculate in this order (Framework 5.2):
 	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
 	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Experience Level for that Task Kind; maximum 15.
 	- Experience Count = days on which the Character did that kind of work (several times in one day count once; days being taught count). Experience Level rises by 1 at 1 / 2 / 4 / 7 / 11 / 16 / 22 / 29 / 37 / 46 / 56 / 67 / 79 / 92 / 106 days. A Character whose trade is this work starts with at least 56 days; a master with at least 106.
 	- Group Capability (also for one Character working alone) = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
 	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
-- Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
+- Results by Ratio (Framework 5.3). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
 
 | Ratio | Before the Task | Result |
 | --- | --- | --- |
@@ -138,7 +162,7 @@ With that done, the following items are as described below.
 - Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. The Buddy tells the Player the amount and currency in the opening (see (1)).
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
-- Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+- Status Record (Framework 7.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
 
 ```
 [Status]
