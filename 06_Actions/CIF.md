@@ -12,6 +12,7 @@ tags:
 
 - Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5
 - Last Updated: December 20, 2026
+- Short version for an AI to load at the start of a game: [**CIF Essence**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
 
 # Abstract
 

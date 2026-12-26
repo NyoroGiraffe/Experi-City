@@ -21,6 +21,7 @@ The NCRPG Framework is a protocol for AI-assisted role-playing games that focuse
 - Version: 0.31
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5
 - December 26, 2026
+- Short version for an AI to load at the start of a game: [**NCRPG Essence**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
 
 # 1. Core Protocol (Normative) — What NCRPG IS and what MUST be respected
 
