@@ -14,12 +14,12 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of her EIS colleague Yugo — for dinner at a restaurant outside the city. Their conversation touches on Keiko's preparations for the coming threat, her brother Kagero's situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
+Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Akio's EIS colleague Yugo — for dinner at a restaurant outside the city. Their conversation touches on Keiko's preparations for the coming threat, her brother Kagero's situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
 
 <details>
 <summary>Detailed Summary</summary>
 Lui Cefiro — a Moto police officer studying Hanasaka's law enforcement model and Yugo's older half-brother — invites Keiko to dinner outside the city, hoping to cultivate her trust for intelligence purposes and dissuade her from confronting the coming attackers. 
-Over dinner, he expresses concern about her plan to obtain a security guard license and fight. Keiko is entirely unperturbed: she is already studying for the qualification and has simply decided the enemy will lose. The chapter also reveals the backstory of Kagero's career-ending accident and how Lui came to advise him on running Workshop Nemophila. Lui gives Keiko a sapphire ring for her upcoming birthday, which she accepts warmly. Keiko shares that her most treasured gift was a calligraphy card from Chammei, inscribed with a line from the Analects — "My way is all along one thread." 
+The terrorist group has just issued a second statement, vowing to destroy Kasga and the castle within 100 days of August 1st, which means by November 9th. Over dinner, Lui expresses concern about Keiko's plan to obtain a security guard license and fight. Keiko is entirely unperturbed: she is already studying for the qualification and has simply decided the enemy will lose. The chapter also reveals the backstory of Kagero's career-ending accident and how Lui came to advise him on running Workshop Nemophila. Lui gives Keiko a sapphire ring for her upcoming birthday, which she accepts warmly. Keiko shares that her most memorable gift was a calligraphy card from Chammei, inscribed with a line from the Analects — "My way is all along one thread." 
 As the dinner ends, Keiko spots a hidden mech-roach listening device and neutralizes it with a thrown spoon. Mogla and his partner, who had been surveilling Lui and hoping to catch him leaking classified information, watch the whole scene unfold — and come away deeply impressed by Keiko's unshakeable composure and instincts.
 </details>
 

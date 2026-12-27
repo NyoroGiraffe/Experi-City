@@ -18,9 +18,9 @@ Nearly a month after the battle, Akio and Keiko finally meet in person at Fortun
 
 <details>
 <summary>Detailed Summary</summary>
-December 8th, one month after the battle. Akio waits at Nerine Deck in Fortuna Station for Keiko — their long-delayed reunion, postponed first by the Three Days of Terror and then by Keiko's deliberate self-restraint. She had refused to see him until her professional duties were fully complete: Inter-Alliance games, then the Apex Fighter ceremony on December 4th, where she received the Diamond Sword from Kasga as expected.
-When Keiko arrives, the two stand side by side watching trains. She raises the incident from their childhood: the alley fight where Akio was beaten protecting her. She tells him clearly that what he did was not shameful but the bravest thing she has ever seen, and that she has never stopped feeling that way. Akio tells her he still has the letter she gave him when she left town, and that he has read it many times over the years.
-Their thirty minutes end with the unexpected arrival of Obsidian-Nine — a vintage-style locomotive both photographed together as children. Watching it pull into the station, they share the unspoken wish to ride it together someday, and part with tearful smiles and a promise to meet again soon.
+December 8th, one month after the battle. Akio waits at Nerine Deck in Fortuna Station for Keiko — their long-delayed reunion, postponed first by the Three Days of Evil and then by Keiko's deliberate self-restraint. She had refused to see him until her professional duties were fully complete: Inter-Alliance games, then the Apex Fighter ceremony on December 4th, where she received the Diamond Sword from Kasga as expected.
+When Keiko arrives, the two stand side by side watching trains. She raises the incident from their childhood: the fight behind their school where Akio was beaten protecting her. She tells him clearly that what he did was nothing to be ashamed of, and that he was truly cool, and that she has never stopped feeling that way. Akio tells her he still has the letter she gave him when she left town, and that he has read it many times over the years.
+Their thirty minutes end with the arrival of Obsidian-Nine, which Keiko had been hoping to show him. It is a modern replica of Obsidian, the steam locomotive they photographed together as children. Watching it pull into the station, they share the unspoken wish to ride it together someday, and part with tearful smiles and a promise to meet again soon.
 </details>
 
 ### Scene 3.23.1: 

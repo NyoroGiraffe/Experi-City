@@ -289,8 +289,8 @@ The Autumn Games' most anticipated moment arrives: Keiko faces Captain Don in a 
 
 <details>
 <summary>Detailed Summary</summary>
-As rain falls on the open arena, Keiko and Don face off in a Singles Match both have prepared their entire season for. Don fights without restraint, landing crushing blows to Keiko's left side that leave her barely able to stand. When the umpire tries to stop the match on safety grounds, Keiko refuses, drawing her spear one-handed and pressing on.
-With fifteen seconds left and the score against her, Keiko feigns total helplessness — stumbling, flailing — until Don lowers his guard and steps closer. In the final second, she drives a full-speed spear thrust into his unprotected Front Torso, securing a win by three points.
+As rain falls on the open arena, Keiko and Don face off in a Singles Match both have prepared their entire season for. Don fights without restraint, landing crushing blows to Keiko's left side that leave her barely able to stand. When the umpire tries to stop the match on safety grounds, Keiko refuses, raising her sword in one hand and pressing on.
+In the last thirty seconds, with the score against her, Keiko picks up her spear and feigns total helplessness — stumbling, flailing — until Don lowers his guard and steps closer. In the final second, she drives a full-speed spear thrust into his unprotected Front Torso, securing a win by three points.
 After the match, as Keiko is stretchered off and treated for multiple injuries, Don sits beside her and admits she is the strongest Fighter he has faced. He also addresses a long-standing wound: Kagero's career-ending accident was unintentional, and he has never stopped feeling responsible. Keiko accepts his words with composure, and extends her right hand toward him. Don takes it quietly and holds it with a gentle smile.
 </details>
 

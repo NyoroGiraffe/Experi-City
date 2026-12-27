@@ -19,7 +19,7 @@ Kasga returns to Hanasaka and issues a call to assembly for all Fighters — inc
 
 <details>
 <summary>Detailed Summary</summary>
-Returning to Hanasaka on July 4th, Kasga issues a formal summons to all four Hanasaka clubs and, for the first time, all sixteen Alliance clubs — calling every Fighter to assemble at the Arena on July 8th. Over 360 Fighters and 20,000 spectators gather. 
+Returning to Hanasaka on July 4th, Kasga issues a formal summons to all four Hanasaka clubs and, for the first time, all sixteen Alliance clubs — calling every Fighter to assemble at the Arena on July 8th. Over 360 Fighters gather, and 20,000 people are admitted to Castle Park to watch. 
 A flashback reveals that Kasga's older sister Haruna was the first Unifier, a woman of legendary presence who passed the role to Kasga before her death, offering quiet encouragement. 
 The ceremony opens and Kasga then delivers a landmark speech: she openly acknowledges her breakdown, credits "a Fighter" — widely understood to be Keiko — with restoring her resolve, and vows not to abandon her role as Unifier. She reframes Hanasaka's idealism as strength rather than naivety, warns that the enemy's true aim is to provoke retaliatory violence, and urges the community to respond with dignity. She closes by cutting her own hair with a dagger as a public vow, then leads all Fighters in a thunderous battle cry. Director Prisha watches in tears, reflecting that the speech has sharply raised Flora's Combined Combat Power, and silently promises the late Haruna that this time, they will not fail to protect her sister.
 </details>
@@ -345,7 +345,7 @@ In the aftermath of Kasga's rally speech, Castle Office seizes the momentum to a
 <summary>Detailed Summary</summary>
 Kasga's rally speech reshapes Hanasaka's political landscape almost overnight: the Pro-Mayor Faction collapses and critics fall silent. 
 Castle Office capitalizes on the momentum by announcing major changes to Kassen. Season games will now determine which clubs control Defense Areas around Hanasaka Castle, with the champion club earning the right to guard the Main Keep Area under Kasga's direct command. A new outdoor Grand Prix — held inside the castle grounds, with Fighters battling combat robots — will determine the Apex Fighter, who receives a lethal "Diamond Sword" from Kasga and serves as her personal guard. 
-EIS members are unsettled: the outdoor format disrupts their inspection procedures, and its AR-based scoring suggests their traditional role may eventually become obsolete. Meanwhile, Akio notices that "New Moon in the Dark" reappeared after the Keep attack — but now claims to have only 108 days left to live, pointing to November 9th, the Grand Prix date. The terrorist group's second statement also sets the same deadline. Akio suspects the stone may be predicting an attempt on Kasga's life that day, and quietly asks Julia to arrange another meeting with Mogla.
+EIS members are unsettled: the outdoor format disrupts their inspection procedures, and its AR-based scoring suggests their traditional role may eventually become obsolete. Meanwhile, Akio notices that "New Moon in the Dark" reappeared after the Keep attack — but now claims to have only 108 days left to live, pointing to November 9th, the Grand Prix date. Akio suspects the stone may be predicting an attempt on Kasga's life that day, and quietly asks Julia to arrange another meeting with Mogla.
 </details>
 
 ### Scene 2.12.1: 

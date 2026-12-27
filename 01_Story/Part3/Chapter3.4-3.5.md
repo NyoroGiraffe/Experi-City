@@ -21,7 +21,7 @@ As the Autumn Games move into the second round, Keiko's performance has become a
 <summary>Detailed Summary</summary>
 After the first round, Garnet East leads with three wins, followed by Sapphire West with two, Topaz South with one, and Emerald North with zero. Each win now grants a club defensive rights over a zone within Hanasaka Castle's perimeter.
 Keiko's squadmates Falcon and Makena have noticed a pattern: on days when Castle Office staffer Akio is not assigned to the Sapphire side of the Equipment inspection counter, Keiko becomes subdued. 
-In a flashback, Keiko recalls the defining moment that made her a Fighter: as a teenager, she was pinned by four men in a narrow alley and saved only when Akio stepped in and took blows for her. That humiliation and gratitude have powered her career ever since.
+In a flashback, Keiko recalls the defining moment that made her a Fighter: in elementary school, she was held down by four boys in a fight behind the school, and got free only because Akio stepped in and took the blows for her. That humiliation and gratitude have powered her career ever since.
 In the second round's opening match against Topaz South, Keiko deliberately conserves energy during the Team Match to prepare for a Singles duel against Topaz Vice-Captain Emilio, the "Elegant Lightning." When Emilio formally challenges her mid-game, she stuns the arena by refusing the duel outright — a rare and bold move — choosing to execute her squad's tactical plan first.
 </details>
 
@@ -206,7 +206,7 @@ The second round of the Autumn Games delivers one of the most anticipated matchu
 <details>
 <summary>Detailed Summary</summary>
 Going into the Singles Match against Topaz Vice-Captain Emilio, Keiko has already publicly refused his duel challenge during Team Match T3 — a rare move that inflames Emilio, who carries deep personal wounds: back in his home country, he was beaten and barred from a lead acting role purely because of his ethnic minority status, an injustice that ultimately drove him and his brothers to Hanasaka.
-At the center-circle, Emilio taunts Keiko about her love life. She stays composed, mirrors his elegant style until he drops his guard, then lands a decisive ten-point blow to win by a single point. Emilio earns a deserved slap for an unwanted compliment afterward, to the audience's delight.
+At the center-circle, Emilio taunts Keiko about her love life. She hides her anger, but breaks his spear with a fierce blow to the shoulder. Next, she mirrors his elegant style until he drops his guard, then lands a decisive ten-point blow to win by a single point. Emilio earns a deserved slap for an unwanted compliment afterward, to the audience's delight.
 In the post-match team meeting, veteran Fighter Galpago gently draws out Keiko's truth: her body is broken from overusing the new Foot Enhancers, and her fierce shoulder strike on Emilio was driven by wounded pride. She breaks down in tears, admitting her selfishness and weakness while reaffirming her fierce desire to protect Kasga. Galpago responds by revealing that he personally chose her to inherit the Four Star Spear — because her uncompromising spirit surpasses even her brother's. The whole team rallies behind her with warm applause.
 </details>
 
