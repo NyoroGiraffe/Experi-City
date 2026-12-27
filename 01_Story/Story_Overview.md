@@ -70,7 +70,7 @@ The narrative is organized into three levels of detail to ensure a clear and imm
 ## **Part 1: The Ninth Spring**
 
 ### Summary:
-It is the ninth spring since Hanasaka was founded, and the Kassen season is about to begin. Keiko, the "Sapphire Comet," is fighting her way back from an injury, with powerful rivals and a close friend waiting for her on the field. Akio inspects the Fighters' equipment behind the scenes, and there is one Fighter he cannot face without losing his breath. Kasga, the singer everyone loves, receives a mysterious letter signed "Flora."
+It is the ninth spring since Hanasaka was founded, and the Kassen season is about to begin. Keiko, the "Sapphire Comet," is fighting her way back from an injury, with powerful rivals waiting for her on the field, one of them a gifted archer who is also her friend. Akio inspects the Fighters' equipment behind the scenes, and there is one Fighter he cannot face without losing his breath. Kasga, the singer everyone loves, receives a mysterious letter signed "Flora."
 
 Meanwhile, trains stop, fires break out, and systems fail. Is it coincidence, or is someone testing the city? Part 1 brings you into daily life under AI-Governance and into the excitement of Kassen, while a quiet threat draws closer.
 
