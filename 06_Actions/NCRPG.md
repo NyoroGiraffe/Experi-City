@@ -12,7 +12,7 @@ redirect_from:
 
 # **NCRPG Framework (Narrative Cultivation RPG Framework)**
 
-- Version: 0.38
+- Version: 0.39
 - Used GPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 - December 26, 2026
 
@@ -399,7 +399,10 @@ People: Ben – he finished his story while you fished together
 ```
 
 - The latest full record, together with every short record after it, is the reference. A field or item that is not mentioned has not changed and is not lost. For a new full record, start from the last full one and apply all changes since then, one by one.
-- Show each changed number with its new total and its reason.
+- Show each changed number with its new total and its reason. The number of an item never goes up or down without a reason told in the story (bought, found, given, used, lost, spoiled).
+- No one can use, give, or sell more than they have, and no number of items or amount of money goes below 0. If the Player tries to, show in the story what is missing.
+- A borrowed item stays in the record, with its owner's name, until it is back with its owner, also while it is somewhere else, such as at a repair shop.
+- Write only what is useful to the Player. Never write notes about keeping the record itself, such as whose line was replaced.
 - The first day is Day 1. Equipment lists only items with a Level. Belongings lists the three personal items first, and also items that stand for a right, favor, or promise (4.7), with what they are good for and until when; remove an item when it is used up. Experience lists only counts of 1 or more. An empty field shows "none".
 - People keeps the events that may change how an NPC acts (1.8), good or bad: only important ones, at most one short line per person and at most five people, those most involved in what is going on now. When someone else becomes more involved, replace the line of the person least involved. People who are left out are not forgotten: what happened with them still counts, and their line comes back when they do. What an item under Belongings already shows need not be repeated here. Write only what the Player's character saw or heard, as a fact, with no feelings, guesses, judgments, or numbers ("you brought the script two days in a row", not "she trusts you more"). When something important happens again with the same person, rewrite that line instead of adding one, but never let a small event replace an important one that still matters, such as a broken promise that has not been settled; keep both in the one line if needed. Otherwise carry the lines over unchanged in every full record.
 - The scenario MAY add or rename fields. No hidden values or system terms.
