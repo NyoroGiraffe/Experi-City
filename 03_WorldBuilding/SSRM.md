@@ -5,6 +5,10 @@ meta-author: Nyoro Giraffe
 tags:
   - Core
   - World_Building
+redirect_from:
+  - /04_Analyses/A02_SSI_Energy.html
+  - /04_Analyses/A03_SSI_Material.html
+  - /04_Analyses/A03_SSI_Materials.html
 ---
 # Self-Sufficiency and Resource Management
 

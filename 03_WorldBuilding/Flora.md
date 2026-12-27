@@ -5,6 +5,12 @@ meta-author: Nyoro Giraffe
 tags:
   - Core
   - World_Building
+redirect_from:
+  - /04_Analyses/Analysis_AI_Flora.html
+  - /04_Analyses/Analysis01_AI_Flora.html
+  - /a4_Analyses/Analysis01_AI_Flora.html
+  - /04_R-Analyses/Analysis_r01_Flora.html
+  - /04_Analyses/RA01_Flora.html
 ---
 
 # Flora — The Governing Super-Intelligence

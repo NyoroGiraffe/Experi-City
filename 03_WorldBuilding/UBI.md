@@ -6,6 +6,11 @@ aliases: Universal Basic Income
 tags:
   - Core
   - World_Building
+redirect_from:
+  - /04_Analyses/Analysis03_UBI_ExperiCity.html
+  - /a4_Analyses/Analysis03_UBI_ExperiCity.html
+  - /04_R-Analyses/Analysis_r03_UBI.html
+  - /04_Analyses/RA03_UBI.html
 ---
 # UBI and Perishable Currency
 

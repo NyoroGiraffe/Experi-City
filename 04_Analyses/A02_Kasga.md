@@ -5,6 +5,11 @@ meta-author: Nyoro Giraffe
 tags:
   - Analyses
   - Character
+redirect_from:
+  - /04_Analyses/Analysis02_Kasga_Unifier.html
+  - /a4_Analyses/Analysis02_Kasga_Unifier.html
+  - /04_R-Analyses/Analysis_r02_Kasga.html
+  - /04_Analyses/RA02_Kasga.html
 ---
 # Collaboration Between Super-Intelligence and Individuals with Strong Charisma
 

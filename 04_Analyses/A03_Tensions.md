@@ -5,6 +5,15 @@ meta-author: Nyoro Giraffe
 tags:
   - Analyses
   - World Building
+redirect_from:
+  - /04_Analyses/Analysis05_Conflict-1.html
+  - /a4_Analyses/Analysis05_Conflict-1.html
+  - /04_Analyses/Analysis06_Conflict-2.html
+  - /a4_Analyses/Analysis06_Conflict-2.html
+  - /04_R-Analyses/Analysis_r05_Anti-AIGovernance.html
+  - /04_Analyses/RA05_Anti-AIGovernance.html
+  - /04_R-Analyses/Analysis_r06_Democracy.html
+  - /04_Analyses/RA06_Democracy.html
 ---
 # Conflicts between AI acceptance and forms of legitimacy
 
