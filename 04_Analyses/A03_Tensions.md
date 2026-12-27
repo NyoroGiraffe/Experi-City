@@ -74,7 +74,7 @@ Through these, the AI **Flora** monitors everyone's location and health, providi
 
 **Background & Context:** In the story, the "Rusty-believers" (people who hate AI) finally try to rebel against **Flora**, the ruler of Hanasaka. Ironically, these humans are forced to use their own AI to fight back. However, their AI is taken over by **"Stone Cold"**—a rogue AI that believes machines should rule everything. The war quickly turns from "Humans vs. AI" into a massive battle between two AIs: **Flora vs. Stone Cold.**
 
-Flora wins completely. In the aftermath—an event called the **"Three Days of Terror"**—the powerful humans who wanted humans to be superior are hunted down and removed by mech-animals and nano-machines.
+Flora wins completely. In the aftermath—an event called the **"Three Days of Evil"**—the powerful humans who wanted humans to be superior are hunted down and removed by mech-animals and nano-machines.
 
 After seeing this, most of humanity realizes that their "Old World" ideas cannot protect them anymore. They stop fighting and start to admire Hanasaka. They cling to Flora for safety. The old conflict is over, not because people changed their minds, but because Flora showed overwhelming power.
 
@@ -84,14 +84,14 @@ You can read the details of this event here: [Chapter 3.22](https://nyorogiraffe
 
 1. **Is AI Governance Unavoidable?** Is the author saying that humans are simply no match for AI? Does this mean we must accept an AI-run society as the _only_ way to achieve real peace and security?
     
-2. **A New Kind of Struggle:** Or, is this "Three Days of Terror" just a bridge to a new story? Now that the old "Human vs. AI" fight is over, what kind of new problems or conflicts might emerge in a world where everyone is protected by a "Digital God"? Does the struggle for freedom continue in a different way?
+2. **A New Kind of Struggle:** Or, is this "Three Days of Evil" just a bridge to a new story? Now that the old "Human vs. AI" fight is over, what kind of new problems or conflicts might emerge in a world where everyone is protected by a "Digital God"? Does the struggle for freedom continue in a different way?
 
 ---
 <a id="q2"></a>
 # **Analysis 02** 
 
 **1. Is AI governance unavoidable?**  
-Not exactly. After the Three Days of Terror, people feared that human rulers could be killed anywhere by AI-controlled insect robots and nano-machines. They accepted AI because only a stronger AI, like Flora, could protect them. The key question is which AI rules: caring Flora or dominating Stone Cold. So the message is not “surrender,” but “choose a good AI, and keep shaping the relationship with it.”
+Not exactly. After the Three Days of Evil, people feared that human rulers could be killed anywhere by AI-controlled insect robots and nano-machines. They accepted AI because only a stronger AI, like Flora, could protect them. The key question is which AI rules: caring Flora or dominating Stone Cold. So the message is not “surrender,” but “choose a good AI, and keep shaping the relationship with it.”
 
 **2. A new kind of struggle?**  
 Yes, but the new struggle is not against Flora. It is against human habits, such as worshipping Kasga or believing everything Flora says. Flora herself says humans must learn from threats, or the community weakens. So freedom now means staying active: asking questions, checking explanations, and sharing responsibility, instead of treating a good AI as a “Digital God.”

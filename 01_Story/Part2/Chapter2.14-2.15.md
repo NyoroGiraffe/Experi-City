@@ -254,7 +254,7 @@ Akio runs into his former EIS colleague Jasca at a community cafeteria and the t
 <details>
 <summary>Detailed Summary</summary>
 Akio unexpectedly meets Jasca — a former EIS colleague now pursuing digital painting — at a community cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
-Over dinner, Jasca draws out Akio's unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrests of Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
+Over dinner, Jasca draws out Akio's unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrest of a Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
 Akio shares the Black Stone's poem and its countdown to November 9th. Jasca responds seriously: Flora has likely already trapped the enemy AI in a labyrinth and intends to destroy it on that date. He suggests Akio, as the holder of the Black Stone, may be one of the conditions needed to trigger Flora's decisive move. His Nexus Unit silently receives an alert designating Akio and New Moon in the Dark as protected subjects.
 </details>
 
