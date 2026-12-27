@@ -9,6 +9,11 @@ aliases:
 tags:
   - World_Building
   - Core
+redirect_from:
+  - /04_Analyses/Analysis04_Citizens_ExperiCity.html
+  - /a4_Analyses/Analysis04_Citizens_ExperiCity.html
+  - /04_R-Analyses/Analysis_r04_Identities.html
+  - /04_Analyses/RA04_Identities.html
 ---
 # **Experimental City (Cities)**
 

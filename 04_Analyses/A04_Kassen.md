@@ -6,6 +6,12 @@ tags:
   - Analyses
   - World Building
   - Kassen
+redirect_from:
+  - /04_Analyses/Analysis07_Kassen.html
+  - /a4_Analyses/Analysis07_Kassen.html
+  - /04_R-Analyses/Analysis_r07_Kassen.html
+  - /04_Analyses/RA07_Kassen.html
+  - /04_Analyses/A04_Competition.html
 ---
 # A Sport of Structured Competition under Identical Conditions for All Participants
 
