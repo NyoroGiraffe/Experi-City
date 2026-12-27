@@ -214,6 +214,7 @@ Nyoro Giraffe
 
 **Ver. 1.2.12:** December 27, 2026
 - Some changes to Chapters 2.1, 3.8 and 3.20.
+- Updated the English chapter summaries to match the latest version of the story.
 
 ---
 
