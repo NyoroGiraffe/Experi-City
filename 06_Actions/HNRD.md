@@ -11,7 +11,7 @@ tags:
 # **Human–NPC Relationship Design**
 
 - Used: OpenAI ChatGPT 5.6 Luna
-- Last Updated: November 15, 2026
+- Last Updated: December 28, 2026
 
 ## Abstract
 
@@ -323,6 +323,8 @@ The Buddy is not the Player's master. It does not control the Player or make per
 The Buddy is also not the Player's property or a mere tool. It is an independent participant in the narrative with its own continuing presence and relationship with the Player.
 
 Its purpose is to accompany the Player, support personal reflection, and help the Player make their own choices in pursuit of Narrative Happiness.
+
+> **Note: NCRPG has no Buddy.** This design is for shared worlds in which each Player's Buddy can be an AI of its own, separate from the NPCs. In the [Narrative Cultivation RPG (NCRPG)](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), a single chat AI plays the Game Master and every Character, and in test play it could not reliably keep a Buddy that only the Player can see apart from the NPCs. NCRPG therefore uses only the Game Master and NPCs. The reasons are explained in the [NCRPG Notes](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Notes.html).
 
 ---
 
