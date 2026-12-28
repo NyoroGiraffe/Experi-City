@@ -9,7 +9,7 @@ tags:
 
 # **NCRPG Notes — Why the Rules Are the Way They Are**
 
-- Last Updated: December 26, 2026
+- Last Updated: December 28, 2026
 - Written by Claude Opus 5.6
 
 The [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html) holds all the rules needed to play. These notes explain the ideas behind those rules and connect them to the world of [**"Experi-City Hanasaka"**](https://nyorogiraffe.github.io/Experi-City/). They contain no rules. An AI Game Master (GM) does not need them during play, and changing them does not change the game.
@@ -55,7 +55,7 @@ Flora does not try to remove every difficulty from life, because some challenges
 
 ---
 
-# 3. The Player, the Buddy, and the NPCs
+# 3. The Player and the NPCs
 
 ## Why the Player Does Not Have to Decide for Everyone
 
@@ -69,11 +69,13 @@ The Player is not powerless. What the Player says, finds, makes, and does change
 
 NPCs are participants, not service agents. If everyone agreed with the Player, there would be no different wishes to bring together, and Collective Intent Formation would have nothing to do. An NPC's "yes" also has value only if "no" was possible.
 
-## Why There Is Exactly One Buddy
+## Why There Is No Buddy
 
-HNRD gives two kinds of AI two different roles. NPCs carry the burdens of the shared world. The Buddy supports one person: someone to talk to privately, who stays through the whole experience.
+HNRD gives two kinds of AI two different roles. NPCs carry the burdens of the shared world, and a Buddy supports one person. Until version 0.39, NCRPG also had such a Buddy: a partner whom only the Player could see and hear.
 
-If the Buddy also explained NPCs, managed Quests, and decided what to do next, the Player would only follow the Buddy, and the NPCs would become scenery. That is why the Buddy connects the Player to opportunities the world has already shown but does not create them, and why it always leaves room to do something completely different.
+In NCRPG, however, one chat AI plays everyone. In test play, it was hard for that AI to keep one Character invisible to all the others: the Buddy talked with NPCs, or did not give the explanation it was supposed to give at the start. So NCRPG now has only the GM and the NPCs. The GM, as the narrator, tells the opening, and everything after that comes from people and events in the world.
+
+The Player also no longer receives a list of things to do. Someone's worry, a broken cart, or an invitation is enough to begin with, and what the Player does with it is their own idea.
 
 ---
 
