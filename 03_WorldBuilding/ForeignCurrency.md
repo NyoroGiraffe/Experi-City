@@ -18,6 +18,8 @@ Inside the Experimental Cities, every monetary transaction is made in Experi-Coi
 
 Everyone in an Experimental City, citizen or not, pays in XC. Foreign currency cannot be used directly, even electronically, and physical cash is prohibited. Without XC, a visitor cannot ride a train or buy a loaf of bread.
 
+UBI payments, XC accounts, and currency exchange are managed by a dedicated city system within the Governing Intelligence. Flora guides the city's systems from above, but does not run these accounts herself.
+
 | Money | Use inside the city | Expiry |
 |---|---|---|
 | XC, whoever holds it | Yes | One year, unless returned to the city and re-issued |
@@ -58,7 +60,7 @@ An outside party may still trade with another through someone inside the city. T
 
 **Which currency is used reflects bargaining power.** When the cities badly need something and the seller has no use for XC, they pay in foreign currency. When the seller also wants the cities' products or technology, it may accept XC. As more partners do so, the cities need less foreign currency and become less exposed to outside economies.
 
-The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to Flora, and accounts can be frozen, so companies that depend on XC must live by her rules. To these governments, it looks like Flora's rule reaching across their borders.
+The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to the city's systems, and accounts can be frozen, so companies that depend on XC must live by the cities' rules. Because Flora stands above those systems, these governments feel that her rule is reaching across their borders.
 
 ## 6. Medical Care for Non-Citizens
 
@@ -73,7 +75,7 @@ Basic medical care is free for citizens. Non-citizens pay for theirs, but the ci
 
 A citizen whose XC account is frozen as a sanction cannot fall back on former wealth. The citizen keeps access to free meals at the citizen cafeterias, basic medical care, and their home. What is lost is the freedom to consume beyond these basics.
 
-A person who does not wish to live under these terms may give up citizenship. As a non-citizen, that person may live in the city by continuing to exchange their own foreign currency for XC, but receives no UBI or free medical care. XC obtained this way does not carry over if they later become a citizen again.
+A person may give up citizenship of their own free will and, as long as they respect the Philosophy, remain in the city as a non-citizen. They live by exchanging their own foreign currency for XC, without UBI or free medical care. Giving up citizenship is not a way around a sanction: any period set for a change of heart continues to apply. XC obtained this way does not carry over if the person later becomes a citizen again.
 
 ---
 
