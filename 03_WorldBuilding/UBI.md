@@ -34,13 +34,14 @@ Because UBI provides basic living security directly to each individual, people d
 
 ### Reference Amounts
 
-Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and People under Guardianship_ below).
+Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
 
 The following figures are approximate guides to living costs in Hanasaka:
 
 | Item | Approximate amount |
 | --- | --- |
 | UBI | 1,000 XC per month for every citizen |
+| Family Support Addition | 200 XC per month for each child or supported adult in the household |
 | Rent, small and older apartment (25 m²) | 80 XC per month |
 | Rent, standard apartment (40 m²) | 160 XC per month |
 | Rent, family apartment (75 m²) | 300 XC per month |
@@ -75,33 +76,29 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
 
-<a id="guardianship"></a>
-### Accounts of Children and People under Guardianship
+<a id="supported-accounts"></a>
+### Accounts of Children and Supported Adults
 
-A child is an independent person, not the property of the parents. Every citizen, including every newborn, therefore has a separate XC account, and as a rule only the account holder may use it. Exceptions exist only to protect people who cannot yet, or can no longer, manage their XC alone:
+A child is an independent person, not the property of the parents. Every citizen, including every newborn, therefore has a separate XC account. The same is true of **supported adults**: people aged 18 or older who cannot manage daily life alone.
 
-- **Parents** are those who hold parental authority over a child under 18.
-- **Adult guardians** act for adults who are generally unable to make financial decisions.
-- **Curators** support adults who need help only with important decisions.
+**No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else's money.
 
-| Action | Parent | Adult guardian | Curator |
-| --- | --- | --- | --- |
-| Return XC to the city for re-issuance, so that it does not expire | Yes | Yes | Yes |
-| Spend XC for the account holder's benefit | Yes | Yes | No |
-| Cancel spending by the account holder | Yes | Yes | Yes |
+- **Payments:** Moneta pays for what the account holder needs, such as clothing, study materials, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
+- **Expiry:** Moneta returns unused XC to the city for re-issuance, so that it does not expire. A child who turns 18 can receive up to one year's worth, or 12,000 XC, so that adult life does not begin with a large fortune.
+- **Cancellation:** Moneta may stop or cancel spending that harms the account holder. It checks single purchases of 100 XC or more before they are completed. Daily necessities and smaller purchases are not canceled, but Moneta may set a spending limit if they keep adding up to harm.
+- **Shops:** A shop is told only that a payment did not go through, not the reason. If Moneta cancels a completed purchase, the item is returned as it is, the XC goes back to its original monthly box, and the city covers the loss of a shop that acted honestly.
+- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Themis. Themis also decides whether an adult needs support, and only for the tasks the person cannot manage.
 
-**The city can overrule these decisions in both directions.** It may cancel spending that does not benefit the account holder. Using a child's XC to repay a parent's debt is not allowed, even if it would ease the family budget. The city may also reverse a cancellation when a parent, guardian, or curator is blocking spending that would benefit the account holder.
+**The Family Support Addition**
 
-**How cancellation works:**
+Families buy food and other shared goods for the people they live with. Because they cannot use those people's accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of those who provide the care.
 
-- **Who decides:** [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta) uses the city's power to cancel. It judges each payment, not the person, and hears the account holder's wishes, including those of a child. Anyone affected may bring the case to Themis.
-- **Shared living costs:** A child's fair share of the family's rent and food counts as spending for the child.
-- **Everyday purchases:** Daily necessities and single purchases under 100 XC cannot be canceled. If small purchases keep adding up to harm, a parent, guardian, or curator may ask Moneta to set a spending limit.
-- **Larger purchases:** When the account holder pays 100 XC or more alone, the payment is held for up to seven days. The parent, guardian, or curator may approve or cancel it during that time. If they do nothing, the purchase becomes final.
-- **Shops:** The shop sees only that the payment is on hold, not the reason, and may wait to hand over the item. If a payment is canceled, the item is returned as it is, and the XC goes back to its original monthly box. The city covers the loss of a shop that acted honestly.
-- **Misuse by a parent or guardian:** If the city cancels their spending, whoever received the XC returns it. If the recipient acted honestly, the parent or guardian repays it from their own account instead.
+- **Amount:** As a rule, 200 XC per month, or 20 percent of UBI, for each child or supported adult in the household. Moneta may add more for individual needs, such as special food or intensive care.
+- **Who receives it:** The people who live with the person and actually provide the care. If there are two, each receives half unless they agree otherwise. A single parent with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
+- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at citizen cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
+- **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
 
-A sanction against a parent does not affect the child's account, and the child's XC may not be used to support the parent during an account freeze.
+This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not depend on family form or parental status.
 
 ### Relationship with Foreign Currency
 

@@ -118,7 +118,7 @@ Because of this rejection of human authority, the decisions delivered by **Themi
 
 **5. Revocation, Imprisonment, and Expulsion**
 
-Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct and on the accounts of children and people under guardianship. Non-citizens also have the right to be heard in these cases.
+Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct and on the accounts of children and supported adults. Non-citizens also have the right to be heard in these cases.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
@@ -133,7 +133,7 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 - **UBI:** Pays the monthly UBI into each citizen's account.
 - **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
-- **Protection of children and people under guardianship:** Cancels spending that does not benefit the account holder, and reverses cancellations that block beneficial spending. Anyone affected may bring the case to Themis.
+- **Accounts of children and supported adults:** Makes payments, prevents expiry, and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Themis.
 - **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
 - **Problem conduct and account freezes:** Judges whether conduct that is not a crime goes against the Philosophy, issues a warning, and freezes the account for a reform period of about one month. A person who disagrees may bring the case to Themis. Moneta also carries out freezes ordered by Themis. It judges specific acts and does not score people.
 
