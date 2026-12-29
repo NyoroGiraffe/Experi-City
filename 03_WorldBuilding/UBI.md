@@ -92,6 +92,17 @@ A child is an independent person, not the property of the parents. Every citizen
 
 **The city can overrule these decisions in both directions.** It may cancel spending that does not benefit the account holder. Using a child's XC to repay a parent's debt is not allowed, even if it would ease the family budget. The city may also reverse a cancellation when a parent, guardian, or curator is blocking spending that would benefit the account holder.
 
+**How cancellation works:**
+
+- **Who decides:** [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta) uses the city's power to cancel. It judges each payment, not the person, and hears the account holder's wishes, including those of a child. Anyone affected may bring the case to Themis.
+- **Shared living costs:** A child's fair share of the family's rent and food counts as spending for the child.
+- **Everyday purchases:** Daily necessities and single purchases under 100 XC cannot be canceled. If small purchases keep adding up to harm, a parent, guardian, or curator may ask Moneta to set a spending limit.
+- **Larger purchases:** When the account holder pays 100 XC or more alone, the payment is held for up to seven days. The parent, guardian, or curator may approve or cancel it during that time. If they do nothing, the purchase becomes final.
+- **Shops:** The shop sees only that the payment is on hold, not the reason, and may wait to hand over the item. If a payment is canceled, the item is returned as it is, and the XC goes back to its original monthly box. The city covers the loss of a shop that acted honestly.
+- **Misuse by a parent or guardian:** If the city cancels their spending, whoever received the XC returns it. If the recipient acted honestly, the parent or guardian repays it from their own account instead.
+
+A sanction against a parent does not affect the child's account, and the child's XC may not be used to support the parent during an account freeze.
+
 ### Relationship with Foreign Currency
 
 All transactions within the city use XC. Non-citizens exchange foreign currency for XC at a fixed rate, while citizens may exchange a limited amount of XC for the right to pay outside parties. That right expires with the original XC, so foreign currency cannot be used to avoid perishability.
