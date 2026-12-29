@@ -72,7 +72,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 #### **5. Economic Structure & Public Cafeterias**
 
 - **Universal Basic Income (UBI):** Every citizen receives a monthly digital allowance in **Experi-Coins (XC)**, guaranteeing housing, healthcare, food, and basic necessities regardless of employment status.
-- **Free Public Cafeterias:** To safeguard public health alongside UBI, communal cafeterias are located throughout the city, providing up to three free, nutritious meals daily to every citizen.
+- **Free Public Cafeterias:** To safeguard public health alongside UBI, communal cafeterias are located throughout the city, providing up to three free, nutritious meals daily to every resident.
 - **Perishable Money & Cash Ban:** Experi-Coins automatically expire after one year, preventing wealth hoarding and forcing continuous circulation. Physical paper money and coins are strictly illegal.
 - **One Currency Inside the City:** All transactions within the city use XC. Non-citizens exchange foreign currency for XC at a fixed rate. Citizens cannot convert wealth held before citizenship into XC, and may exchange only a limited amount of XC for expiring rights to pay outside parties.
 - **Public Land Ownership:** Private land monopolies are prevented through extreme taxation. Under a Universal Leasehold System, land is a communal asset used rent-free, provided residents relocate within 22 days if needed for public urban infrastructure.
