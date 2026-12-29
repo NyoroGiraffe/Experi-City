@@ -30,6 +30,9 @@ The Governing Intelligence consists of Flora and the information systems operati
 - **Themis (Judicial System):**  
     Makes consistent and bias-free judgments based on system-wide data.
     
+- **Moneta (Currency Management System):**  
+    Manages Experi-Coins (XC), including UBI payments, accounts, and currency exchange.
+    
 - **Integrated Data Systems:**  
     Connect personal devices, infrastructure, and public services to maintain a shared, real-time understanding of the city. For example, systems monitor citizen health, manage traffic flow, control energy supply, operate water and sewage networks, and track economic transactions. These systems work together under the coordination of the central AI (e.g., Flora), allowing the city to respond quickly and consistently.
 
@@ -123,15 +126,29 @@ Themis alone decides whether a person loses citizenship, is confined, or must le
 
 The **transportation control system** that manages the city's road and railway networks. It enforces full automatic operation of all vehicles within city limits, as human driving is strictly prohibited.
 
-## **4. Health management system**
+<a id="moneta"></a>
+## **4. Moneta**
+
+The **currency management system** that administers Experi-Coins (XC). Moneta operates under Flora's direction, but Flora does not run it directly. Its main functions are:
+
+- **UBI:** Pays the monthly UBI into each citizen's account.
+- **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
+- **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
+- **Account freezes:** Freezes accounts when a sanction applies under the city's rules.
+
+→ See: [**UBI and Perishable Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html)
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
+
+## **5. Health management system**
 
 The city’s health management system works in conjunction with free “citizen cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
 
-## **5. Energy and Water Resource Management System**
+## **6. Energy and Water Resource Management System**
 
 A system that strictly manages annual energy and water usage limits for citizens and individual facilities. In the event of an emergency, the Energy Control Agency activates “emergency power adjustment measures,” which automatically reduce or cut off power supply to non-essential facilities and infrastructure.
 
-## **6. Crime Prevention Analysis System and  Anomaly Detection and Alert System**
+## **7. Crime Prevention Analysis System and  Anomaly Detection and Alert System**
 
 The Police Department’s crime prevention analysis system and the Emergency Services Department’s anomaly detection and alert system work in conjunction with citywide sensors and information terminals (Nexus Units) carried by individual citizens to detect signs of crime and disasters.
 

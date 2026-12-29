@@ -354,6 +354,16 @@ A fictional judicial system operating within the Governing Intelligence, deliver
 
 ---
 
+## Moneta
+
+**Moneta (Short)**: The system that manages Experi-Coins.
+
+A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. Flora directs it from above but does not run it directly.
+
+→ See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta)
+
+---
+
 ## IHE (Institutions of Higher Education)
 
 **IHE (Short)**: Low-cost schools open to citizens of any age after compulsory education, with no graduation.
@@ -418,7 +428,9 @@ The city restricts inefficient animal-based food systems and emphasizes plant-ba
 
 **Cashless Transparency (Short)**: All financial activity is digital and traceable.
 
-The possession and use of physical cash is prohibited within city limits for all persons, including visitors. Non-XC currencies may be used electronically by visitors or in external trade. All internal transactions are digitally monitored to prevent crime, detect anomalies, and support system-level analysis.
+The possession and use of physical cash is prohibited within city limits for all persons, including visitors. All transactions within the city use XC, and non-citizens exchange foreign currency for XC at a fixed rate. Foreign currency is used only for payments outside the city. All internal transactions are digitally monitored to prevent crime, detect anomalies, and support system-level analysis.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 ---
 

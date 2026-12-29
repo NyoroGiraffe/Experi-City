@@ -15,8 +15,8 @@ tags:
 - **Language:** 
 	- Story: Japanese
 	- Other materials: English
-- **Story Latest Version:** 1.2.12
-- **Last Update to the Repository**: December 28, 2026
+- **Story Latest Version:** 1.2.13
+- **Last Update to the Repository**: December 29, 2026
 - [**Official Website**](https://nyorogiraffe.github.io/Experi-City/)
 - [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 - [**Core Concepts (Definitions)**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
@@ -90,6 +90,7 @@ The following notes contain the foundational information required to understand 
 - **Circulation, Equality and Sustainability**
 	- [**Property and Wealth**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Property.html): In Experimental Cities, wealth is measured less by ownership and more by reliable access to resources.
 	- [**Universal Basic Income and Perishable Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html): Experimental Cities provide every citizen with a Universal Basic Income (UBI) through a digital perishable currency called Experi-Coins (XC). 
+	- [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html): How Experi-Coins are exchanged with foreign currency, and how citizens and non-citizens differ.
 	- [**Self-Sufficiency and Resource Management**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/SSRM.html)
 	- [**Restrictions on Citizen's Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
 

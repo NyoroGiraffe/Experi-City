@@ -255,6 +255,9 @@ Nyoro Giraffe
 - Some changes to Chapters 2.1, 3.8 and 3.20.
 - Updated the English chapter summaries to match the latest version of the story.
 
+**Ver. 1.2.13:** December 29, 2026
+- Some changes to Chapter 1.5.
+
 ---
 
 [-> Go to **"Characters"**](../02_Characters/Characters.md)

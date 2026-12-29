@@ -139,7 +139,7 @@ Flora's overall governing role does not make Politis and Themis interchangeable.
 
 ### 5.3 Public Services and Infrastructure
 
-Flora also coordinates the information systems that support daily life. These include healthcare, traffic, energy, water and sewage, economic systems, and public services.
+Flora also coordinates the information systems that support daily life. These include healthcare, traffic, energy, water and sewage, economic systems, and public services. For example, **Moneta** manages UBI payments and Experi-Coin accounts; Flora guides it but does not run it directly.
 
 By using information from across the city, she can respond to changing conditions and coordinate services that depend on one another. For example, an emergency affecting electricity may also affect healthcare, water treatment, and food production.
 
