@@ -83,9 +83,9 @@ A child is an independent person, not the property of the parents. Every citizen
 
 **No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else's money.
 
-- **Payments:** Moneta pays for what the account holder needs, such as clothing, study materials, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
+- **Payments:** As a rule, a person's own expenses are paid from that person's own account. Moneta pays for what the account holder needs, such as clothing, study materials, tuition for higher education, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
 - **Children under 8:** Unused XC is not returned for re-issuance. It simply expires after one year.
-- **Children aged 8 or older:** They may return XC for re-issuance by their own choice, under the same rules as adults.
+- **Children aged 8 or older:** They may return XC for re-issuance by their own choice, under the same rules as adults. Because their own expenses are paid from the same account, large sums rarely build up in practice.
 - **Supported adults:** They may also return XC by their own choice, expressed in any way they can. If a person cannot express a choice, Moneta follows wishes they expressed earlier. Otherwise it returns XC only for a specific future need of that person, and the rest expires.
 - **Cancellation:** Moneta may stop or cancel spending that harms the account holder. It checks single purchases of 100 XC or more before they are completed. Daily necessities and smaller purchases are not canceled, but Moneta may set a spending limit if they keep adding up to harm.
 - **Shops:** A shop is told only that a payment did not go through, not the reason. If Moneta cancels a completed purchase, the item is returned as it is, the XC goes back to its original monthly box, and the city covers the loss of a shop that acted honestly.
