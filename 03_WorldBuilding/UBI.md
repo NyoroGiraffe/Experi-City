@@ -58,7 +58,7 @@ Rent is based on floor area, at about 4 XC per square meter, and is adjusted by 
 
 ### Experi-Coins (XC)
 
- The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **"XC"** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city's Governing Intelligence. It serves as the fundamental unit of value for all transactions within the city's borders.
+ The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **"XC"** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city's Governing Intelligence through its currency management system, [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta). It serves as the fundamental unit of value for all transactions within the city's borders.
 
 ---
 
@@ -74,6 +74,12 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
   Civic Bonds serve a different purpose from personal savings. When citizens purchase these bonds, their XC contribution is not returned as money. Instead, they receive agreed non-monetary priority-use or access rights, which may cover services beyond the project being funded. This allows citizens to support large-scale collective projects without creating a permanent store of non-perishable money. Further details are provided in _Property and Wealth_.
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
+
+### Relationship with Foreign Currency
+
+All transactions within the city use XC. Non-citizens exchange foreign currency for XC at a fixed rate, while citizens may exchange a limited amount of XC for the right to pay outside parties. That right expires with the original XC, so foreign currency cannot be used to avoid perishability.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 ### Relationship with Public Land Ownership
 
@@ -105,7 +111,9 @@ However, the circulation of currency alone cannot guarantee economic sustainabil
 
 ### Safeguarding the Community Philosophy
 
-While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control.
+While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free cafeteria meals, basic medical care, and their home.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 
 ---
