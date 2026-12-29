@@ -100,7 +100,7 @@ Families buy food and other shared goods for the people they live with. Because 
 - **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at citizen cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
 - **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
 
-This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not depend on family form or parental status.
+This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not favor any particular form of family.
 
 ### Relationship with Foreign Currency
 
