@@ -15,7 +15,7 @@ tags:
 - **Language:** 
 	- Story: Japanese
 	- Other materials: English
-- **Story Latest Version:** 1.2.12
+- **Story Latest Version:** 1.2.13
 - **Last Update to the Repository**: December 29, 2026
 - [**Official Website**](https://nyorogiraffe.github.io/Experi-City/)
 - [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
