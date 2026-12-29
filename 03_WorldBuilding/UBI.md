@@ -51,6 +51,12 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
 
+### Relationship with Foreign Currency
+
+All transactions within the city use XC. Non-citizens exchange foreign currency for XC at a fixed rate, while citizens may exchange a limited amount of XC for the right to pay outside parties. That right expires with the original XC, so foreign currency cannot be used to avoid perishability.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
+
 ### Relationship with Public Land Ownership
 
 The Universal Basic Income (UBI) system in Experimental Cities is closely connected to public land ownership. Because most land is owned by the city and housing is provided through low-cost public leases, citizens do not face the high rents or mortgage payments common in many modern societies. As a result, the amount of UBI needed to guarantee a decent standard of living is much lower. This makes the system more financially sustainable while ensuring that everyone has access to affordable housing.
@@ -81,7 +87,9 @@ However, the circulation of currency alone cannot guarantee economic sustainabil
 
 ### Safeguarding the Community Philosophy
 
-While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control.
+While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free cafeteria meals, basic medical care, and their home.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 
 ---

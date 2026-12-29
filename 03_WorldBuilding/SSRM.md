@@ -244,7 +244,7 @@ Local production cannot replace every resource that a modern city needs. Some sp
 
 Experimental Cities manage these dependencies through selective external trade, advance planning, and strategic reserves. Important supplies are stored when practical, and the city seeks to avoid relying on a single outside supplier for resources essential to public safety or daily life.
 
-Reducing imports also helps protect the city's external purchasing power. When international prices rise, a city that depends heavily on imported food, fuel, and materials may need to spend much more of its external funds to secure the same supplies. If those funds become insufficient, essential goods may become unavailable regardless of how much domestic purchasing power UBI provides.
+Reducing imports also helps protect the city's external purchasing power. When international prices rise, a city that depends heavily on imported food, fuel, and materials may need to spend much more of its external funds to secure the same supplies. If those funds become insufficient, essential goods may become unavailable regardless of how much domestic purchasing power UBI provides. For this reason, the League holds foreign-currency reserves jointly, and the amount of XC that citizens may exchange for outside payments is limited (see [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)).
 
 Local production and consumption reduce this risk. They also reduce transportation costs and the energy required to move goods over long distances.
 

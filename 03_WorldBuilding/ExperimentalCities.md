@@ -77,7 +77,9 @@ Experimental Cities provide every citizen with a **Universal Basic Income (UBI)*
 
 ## **2. Prohibition of Physical Cash**
 
-In Experimental Cities, the possession or use of physical cash — including paper money and coins — is **prohibited** for all persons within city limits, including visitors. The use of currencies other than Experi-Coins is not prohibited, provided such transactions are conducted electronically.
+In Experimental Cities, the possession or use of physical cash — including paper money and coins — is **prohibited** for all persons within city limits, including visitors. All monetary transactions within the city use Experi-Coins. Visitors and other non-citizens exchange foreign currency for Experi-Coins at a fixed rate before using it.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 ## **3. Property Policy and Urban Planning**
 
