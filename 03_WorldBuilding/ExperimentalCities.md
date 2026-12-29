@@ -227,11 +227,11 @@ Cyber Experimental Cities are essentially “Experimental Cities” in virtual s
 
 ### Entry into the Virtual Space:
 
-1. General Rule: Anyone who holds citizenship in Experimental City in the physical world (Layer 1) also holds citizenship in Experimental City in the virtual space (Layer 2). Therefore, anyone whose citizenship is revoked in the physical world will also have their citizenship revoked in the virtual space.
+1. General Rule: Anyone who holds citizenship in Experimental City in the physical world (Layer 1) also holds citizenship in Experimental City in the virtual space (Layer 2). Therefore, anyone whose citizenship is revoked in the physical world will also have their citizenship revoked in the virtual space. If they later regain citizenship, it is restored in both.
 
 2. Even those without citizenship may enter Experimental Cities in the virtual space, as well as those in the physical world.
 
-3. Individuals who have committed heinous crimes and have been sentenced by Themis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited.
+3. Individuals who have committed heinous crimes and have been sentenced by Themis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited. This is the heaviest sanction in Experimental Cities, equivalent to the death penalty elsewhere (see [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)).
 
 ### Life in the Virtual Space:
 
