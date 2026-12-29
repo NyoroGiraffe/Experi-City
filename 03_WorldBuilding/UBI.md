@@ -34,7 +34,7 @@ Because UBI provides basic living security directly to each individual, people d
 
 ### Reference Amounts
 
-Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Until a child completes the nine years of compulsory education, a guardian uses the child's UBI for the child's benefit.
+Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and People under Guardianship_ below).
 
 The following figures are approximate guides to living costs in Hanasaka:
 
@@ -74,6 +74,23 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
   Civic Bonds serve a different purpose from personal savings. When citizens purchase these bonds, their XC contribution is not returned as money. Instead, they receive agreed non-monetary priority-use or access rights, which may cover services beyond the project being funded. This allows citizens to support large-scale collective projects without creating a permanent store of non-perishable money. Further details are provided in _Property and Wealth_.
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
+
+<a id="guardianship"></a>
+### Accounts of Children and People under Guardianship
+
+A child is an independent person, not the property of the parents. Every citizen, including every newborn, therefore has a separate XC account, and as a rule only the account holder may use it. Exceptions exist only to protect people who cannot yet, or can no longer, manage their XC alone:
+
+- **Parents** are those who hold parental authority over a child under 18.
+- **Adult guardians** act for adults who are generally unable to make financial decisions.
+- **Curators** support adults who need help only with important decisions.
+
+| Action | Parent | Adult guardian | Curator |
+| --- | --- | --- | --- |
+| Return XC to the city for re-issuance, so that it does not expire | Yes | Yes | Yes |
+| Spend XC for the account holder's benefit | Yes | Yes | No |
+| Cancel spending by the account holder | Yes | Yes | Yes |
+
+**The city can overrule these decisions in both directions.** It may cancel spending that does not benefit the account holder. Using a child's XC to repay a parent's debt is not allowed, even if it would ease the family budget. The city may also reverse a cancellation when a parent, guardian, or curator is blocking spending that would benefit the account holder.
 
 ### Relationship with Foreign Currency
 
