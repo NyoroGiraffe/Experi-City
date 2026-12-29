@@ -220,7 +220,7 @@ In Experimental Cities, the main players in urban defense within the physical sp
 
 (3) Governing Intelligence may issue a warning demanding corrective action to any individual who engages in conduct contrary to the Philosophy or the “Charter of Experimental Cities,” or who commits a malicious violation of city ordinances; if the individual fails to correct such conduct within about one month, or repeats it, Themis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence or aiding hostile forces, Themis may revoke citizenship without a prior warning.
 
-(4) A person whose citizenship is revoked under (3) must leave the city, or is confined if they endanger others. A person who gives up citizenship under (1) may remain in the city as a non-citizen as long as they respect the Philosophy.
+(4) A person whose citizenship is revoked under (3) must leave the city, or is imprisoned if they endanger others. Both may be imposed. A person who gives up citizenship under (1) may remain in the city as a non-citizen as long as they respect the Philosophy.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 

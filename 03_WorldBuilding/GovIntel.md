@@ -116,9 +116,9 @@ The foundation of this trust in AI over humans stems from a deep-seated skeptici
 
 Because of this rejection of human authority, the decisions delivered by **Themis** are regarded as the only acceptable form of justice. Its verdicts are treated as definitive and final judgments, providing a level of psychological security that a human-led court could not achieve.
 
-**5. Revocation, Confinement, and Expulsion**
+**5. Revocation, Imprisonment, and Expulsion**
 
-Themis alone decides whether a person loses citizenship, is confined, or must leave the city. Non-citizens also have the right to be heard in these cases.
+Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes. Non-citizens also have the right to be heard in these cases.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
