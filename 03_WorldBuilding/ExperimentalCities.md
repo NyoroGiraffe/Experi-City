@@ -64,7 +64,7 @@ The main city systems under Flora's direction are:
 - **Politis:** policy-making and legislation
 - **Themis:** judicial decisions
 - **Vulcan:** traffic control
-- **Moneta:** management of Experi-Coins, including UBI payments, accounts, and currency exchange
+- **Moneta:** management of Experi-Coins, including UBI payments, accounts, currency exchange, and account freezes for problem conduct that is not a crime
 - **Other systems:** health management, energy and water management, and crime prevention and anomaly detection
 
 → Detailed Information: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
@@ -218,7 +218,11 @@ In Experimental Cities, the main players in urban defense within the physical sp
 
 (2) Citizenship becomes invalid upon the death of the individual or after three years have elapsed since their survival could no longer be confirmed.
 
-(3) Governing Intelligence may issue a warning demanding corrective action to any individual who engages in conduct contrary to the Philosophy or the “Charter of Experimental Cities,” or who commits a malicious violation of city ordinances; if the individual fails to correct such conduct, Governing Intelligence may revoke their citizenship.
+(3) Moneta may issue a warning demanding corrective action to any individual who engages in conduct that is not a crime but is contrary to the Philosophy, the “Charter of Experimental Cities,” or city ordinances. The individual may bring the case to Themis. If the individual fails to correct such conduct within about one month, or repeats it, Themis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence, aiding hostile forces, or gravely injuring another person's dignity, Themis may revoke citizenship without a prior warning. A sentence of imprisonment always ends citizenship.
+
+(4) A person whose citizenship is revoked under (3) must leave the city, or is imprisoned if they endanger others. Both may be imposed. A person who gives up citizenship under (1) may remain in the city as a non-citizen as long as they respect the Philosophy.
+
+→ See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
 
 ---
@@ -233,11 +237,11 @@ Cyber Experimental Cities are essentially “Experimental Cities” in virtual s
 
 ### Entry into the Virtual Space:
 
-1. General Rule: Anyone who holds citizenship in Experimental City in the physical world (Layer 1) also holds citizenship in Experimental City in the virtual space (Layer 2). Therefore, anyone whose citizenship is revoked in the physical world will also have their citizenship revoked in the virtual space.
+1. General Rule: Anyone who holds citizenship in Experimental City in the physical world (Layer 1) also holds citizenship in Experimental City in the virtual space (Layer 2). Therefore, anyone whose citizenship is revoked in the physical world will also have their citizenship revoked in the virtual space. If they later regain citizenship, it is restored in both, except where a ban under 3 below applies.
 
 2. Even those without citizenship may enter Experimental Cities in the virtual space, as well as those in the physical world.
 
-3. Individuals who have committed heinous crimes and have been sentenced by Themis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited.
+3. Individuals who have committed heinous crimes and have been sentenced by Themis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited. A permanent ban is the heaviest sentence in Experimental Cities, equivalent to the death penalty elsewhere. It is separate from the revocation of citizenship and remains in force even if the person later regains citizenship (see [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)).
 
 ### Life in the Virtual Space:
 

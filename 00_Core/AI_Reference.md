@@ -40,9 +40,11 @@ _This document provides a comprehensive structural reference for Experi-City Han
 - **Freedom of Voluntary Abandonment:**
     - Citizens possess the absolute freedom to renounce their citizenship at any time at their own discretion. However, voluntary renunciation is nullified if proven to be the result of fraud, error, or coercion.
 - **Grounds for Revocation & Invalidation:**
-    - **Revocation for Misconduct:** If an individual engages in acts contrary to the Philosophy, the Charter, or municipal ordinances, the Governing Intelligence (Flora) issues a formal demand for corrective action. If the individual fails to comply, Flora may unilaterally revoke their citizenship.
+    - **Revocation for Misconduct:** If an individual engages in conduct that is not a crime but is contrary to the Philosophy, the Charter, or municipal ordinances, Moneta issues a formal demand for corrective action and freezes their account for a reform period of about one month. The individual may bring the case to Themis. If the individual does not reform or repeats the conduct, Themis may revoke their citizenship. Serious offenses lead to revocation without a reform period.
+    - **Expulsion & Imprisonment:** Conduct is judged, never private thought, and constructive criticism is not sanctioned. Imprisonment, for a fixed term or for life, ends citizenship. It is for those who endanger others or gravely harm someone's dignity, including by extreme contempt or by exposing origins that a person wished to hide. Other offensive speech leads to expulsion at most. Minor crimes usually lead to assigned community service of at least one month, set by Themis, and fines are rarely used. Similar rules apply to non-citizens, who may live in the city as long as they respect the Philosophy.
     - **Invalidation by Death or Disappearance:** Citizenship terminates naturally upon the death of the individual, or automatically after three consecutive years without verified survival.
-    - **Impact on Virtual Citizenship:** Holding physical citizenship (Layer 1) automatically grants citizenship in the virtual city, "Hanasakia" (Layer 2). Revocation or loss of citizenship in the physical world instantly cancels citizenship in the virtual space.
+    - **Impact on Virtual Citizenship:** Holding physical citizenship (Layer 1) automatically grants citizenship in the virtual city, "Hanasakia" (Layer 2). Revocation or loss of citizenship in the physical world instantly cancels citizenship in the virtual space. An expelled citizen may renew the pledge and apply again; regaining citizenship restores both, unless a separate ban applies.
+    - **Loss of the Second Life:** Separately from revocation and expulsion, Themis may ban a person from the virtual city for a heinous crime. A permanent ban, which takes away life after death there, is the heaviest sentence and takes the place of the death penalty. The final sentence stands even if the person regains citizenship.
 
 #### **3. Human Distrust & Two-Tier AI Governance Architecture**
 
@@ -51,7 +53,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Politis (Legislative):** Automatically converts citizen feedback and voting results directly into executable software code (ordinances).
     - **Themis (Judicial):** An automated AI court system delivering binding legal rulings without human judges or lawyers.
     - **Vulcan (Transit):** A central AI that manages all public transportation, traffic signals, and autonomous road traffic.
-    - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange.
+    - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange. Also judges problem conduct that is not a crime and freezes accounts; its judgments can be challenged before Themis.
     - **City Office Systems:** Automated digital operations handling welfare, resource management, and public services.
 - **Governing Intelligence Flora (Super-Intelligence Layer):** Flora sits at the top of this digital hierarchy as the overarching super-intelligence. While sub-systems independently process routine tasks, they consult Flora whenever encountering complex ethical dilemmas, legal gray areas, or emergencies exceeding standard protocols.
 - **Ceremonial Mayor:** After the 3rd Mayor's assassination, citizens stripped the office of administrative power, transferring it permanently to Flora. The Mayor is now a purely ceremonial role selected from ordinary citizens by monthly lottery.
@@ -142,6 +144,7 @@ The work answers six common fears about AI-led societies (details: [Core Concept
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
+		- [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Super-Intelligence Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)

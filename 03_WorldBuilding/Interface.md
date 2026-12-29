@@ -32,6 +32,10 @@ All citizens aged 18 and older carry Micro-Chips implanted in both hands, unless
 
 Chips are not implanted from birth. A chip placed in a growing body may move to an unexpected location, and the cities avoid placing physical or mental burdens on small children. As a result, children before the end of puberty, adults with medical conditions, residents without citizenship, and visitors usually carry no implanted chips.
 
+Non-citizens who commit an offense or repeatedly act against the Philosophy are, as a rule, required to have chips implanted. Those who refuse must wear an ankle band containing the same chip.
+
+→ See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
+
 ### Disposable Adhesive Chips
 
 People without implanted chips can wear a small chip attached to tape or a sticker, placed on the skin or on underwear. Because these chips are easily lost, may peel off, and can be ruined in the laundry, they are simple, disposable, and cheap to replace. They are handed to visitors on arrival and offered to children and adults who cannot receive implants.

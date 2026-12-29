@@ -80,6 +80,7 @@ The following notes contain the foundational information required to understand 
 
 - [**Experimental Cities**](./03_WorldBuilding/ExperimentalCities.md): 23 independent cities established globally to conduct social experiments using [**advanced technology**](./03_WorldBuilding/Technologies.md) ([**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)) and AI governance to ensure human happiness and safety.
 	- [**Charter of the Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html): The supreme legal framework translating the Philosophy's ideals into binding obligations for all subjects.
+	- [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html): How the cities respond to crime and to conduct against the Philosophy, and when a person may be required to leave.
 
 - **Human Happiness, Value and Safety**
 	- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html): It is the practice of assigning certain decisions to AI systems rather than human authorities. 

@@ -99,6 +99,10 @@ It has real advantages over a death sentence. It never ends a physical life, so 
 
 This authority is not entirely new — it extends a power Experimental Cities already hold over ordinary citizenship, applied now to a second layer where the stakes happen to be far higher. That higher stakes deserve extra care is, itself, part of why this punishment is reserved only for the most severe crimes, and never applied lightly or expanded casually. Flora has little reason to want it to grow beyond that: her entire interest lies in more people flourishing in both worlds, not fewer.
 
+This punishment is also separate from expulsion from the physical city. It is normally imposed together with imprisonment, expulsion, or both, but the sentences do not end together. Someone who reforms may one day regain citizenship, yet the final sentence remains as it was given. Only a retrial that finds an error in the judgment itself can change or cancel it.
+
+→ See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
+
 ## Section 9 — Ripples Beyond the City
 
 The consequences of a workable virtual afterlife are unlikely to stay contained within Experimental Cities. Much of what death has traditionally meant — for religion, for the passing of authority between generations, for how people understand their own mortality — is touched by this technology in ways no earlier innovation quite matched.
