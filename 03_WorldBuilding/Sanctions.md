@@ -52,7 +52,7 @@ Article 9 of the Charter allows physical intervention in the body only with free
 
 ## 5. Who Decides
 
-- **Warnings and freezes** are carried out by the city's information systems under Flora's overall direction. Flora does not handle individual accounts herself.
+- **Warnings** are issued by the city's information systems, and **UBI freezes** are carried out by Moneta, the system that manages Experi-Coins. Both work under Flora's overall direction, but Flora does not handle individual cases or accounts herself.
 - **Revocation, confinement, and expulsion** are decided by the judicial system Themis.
 - **The right to object** and the right to be heard by Themis also apply to non-citizens in these cases.
 
