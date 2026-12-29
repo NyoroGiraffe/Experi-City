@@ -16,7 +16,7 @@ redirect_from:
 
 ### Abstract
 
-Experimental Cities provide every citizen with a **Universal Basic Income (UBI)** through a digital currency called **Experi-Coins (XC).** This income is sufficient to cover basic living needs such as food, housing, healthcare, and transportation. Unlike ordinary money, Experi-Coins are **perishable** and gradually expire if they are not used. This design encourages circulation rather than accumulation, helping resources flow throughout the community.
+Experimental Cities provide every citizen with a **Universal Basic Income (UBI)** through a digital currency called **Experi-Coins (XC).** This income is sufficient to cover basic living needs such as food, housing, and transportation, while basic healthcare is provided to citizens free of charge. Unlike ordinary money, Experi-Coins are **perishable** and gradually expire if they are not used. This design encourages circulation rather than accumulation, helping resources flow throughout the community.
 
 ---
 
@@ -29,6 +29,30 @@ This income is distributed equally to every citizen, from newborns to the elderl
 Because UBI provides basic living security directly to each individual, people do not need to inherit monetary wealth to secure their livelihood. Experi-Coins cannot be inherited, and basic living security does not depend on family wealth. For the broader rules governing inheritance, housing rights, and Civic Bond benefits, see _Property and Wealth_.
 
 → See: [**Property and Wealth**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Property.html)
+
+---
+
+### Reference Amounts
+
+Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Until a child completes the nine years of compulsory education, a guardian uses the child's UBI for the child's benefit.
+
+The following figures are approximate guides to living costs in Hanasaka:
+
+| Item | Approximate amount |
+| --- | --- |
+| UBI | 1,000 XC per month for every citizen |
+| Rent, small and older apartment (25 m²) | 80 XC per month |
+| Rent, standard apartment (40 m²) | 160 XC per month |
+| Rent, family apartment (75 m²) | 300 XC per month |
+| Water and electricity | 40–50 XC per person per month |
+| City trains and buses | 1 XC per ride, up to 30 XC per month |
+| Citizen cafeterias | Free for citizens, up to three meals a day |
+| Meal at a private restaurant | 8–15 XC |
+| Tuition at an institution of higher education | 100–150 XC per month |
+| Basic healthcare | Free for citizens |
+| Pay for a regular job, in addition to UBI | 600–1,000 XC per month |
+
+Rent is based on floor area, at about 4 XC per square meter, and is adjusted by a factor of 0.8 to 1.3 for comfort. A citizen without a job can therefore pay for housing and daily needs from UBI alone and still have money left for hobbies, study, and time with others. Special allowances for dangerous or hard work are paid separately.
 
 ---
 

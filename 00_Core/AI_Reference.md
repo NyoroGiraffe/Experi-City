@@ -70,7 +70,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 #### **5. Economic Structure & Public Cafeterias**
 
-- **Universal Basic Income (UBI):** Every citizen receives a monthly digital allowance in **Experi-Coins (XC)**, guaranteeing housing, healthcare, food, and basic necessities regardless of employment status.
+- **Universal Basic Income (UBI):** Every citizen receives a monthly digital allowance in **Experi-Coins (XC)**, guaranteeing housing, food, and basic necessities regardless of age or employment status. In Hanasaka City, the amount is 1,000 XC per month. Basic healthcare is free for citizens.
 - **Free Public Cafeterias:** To safeguard public health alongside UBI, communal cafeterias are located throughout the city, providing up to three free, nutritious meals daily to every resident.
 - **Perishable Money & Cash Ban:** Experi-Coins automatically expire after one year, preventing wealth hoarding and forcing continuous circulation. Physical paper money and coins are strictly illegal.
 - **Public Land Ownership:** Private land monopolies are prevented through extreme taxation. Under a Universal Leasehold System, land is a communal asset used rent-free, provided residents relocate within 22 days if needed for public urban infrastructure.
