@@ -16,7 +16,7 @@ redirect_from:
 
 ### Abstract
 
-Experimental Cities provide every citizen with a **Universal Basic Income (UBI)** through a digital currency called **Experi-Coins (XC).** This income is sufficient to cover basic living needs such as food, housing, healthcare, and transportation. Unlike ordinary money, Experi-Coins are **perishable** and gradually expire if they are not used. This design encourages circulation rather than accumulation, helping resources flow throughout the community.
+Experimental Cities provide every citizen with a **Universal Basic Income (UBI)** through a digital currency called **Experi-Coins (XC).** This income is sufficient to cover basic living needs such as food, housing, and transportation, while basic healthcare is provided to citizens free of charge. Unlike ordinary money, Experi-Coins are **perishable** and gradually expire if they are not used. This design encourages circulation rather than accumulation, helping resources flow throughout the community.
 
 ---
 
@@ -29,6 +29,31 @@ This income is distributed equally to every citizen, from newborns to the elderl
 Because UBI provides basic living security directly to each individual, people do not need to inherit monetary wealth to secure their livelihood. Experi-Coins cannot be inherited, and basic living security does not depend on family wealth. For the broader rules governing inheritance, housing rights, and Civic Bond benefits, see _Property and Wealth_.
 
 → See: [**Property and Wealth**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Property.html)
+
+---
+
+### Reference Amounts
+
+Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
+
+The following figures are approximate guides to living costs in Hanasaka:
+
+| Item | Approximate amount |
+| --- | --- |
+| UBI | 1,000 XC per month for every citizen |
+| Family Support Addition | 200 XC per month for each child or supported adult in the household |
+| Rent, small and older apartment (25 m²) | 80 XC per month |
+| Rent, standard apartment (40 m²) | 160 XC per month |
+| Rent, family apartment (75 m²) | 300 XC per month |
+| Water and electricity | 40–50 XC per person per month |
+| City trains and buses | 1 XC per ride, up to 30 XC per month |
+| Citizen cafeterias | Free for citizens, up to three meals a day |
+| Meal at a private restaurant | 8–15 XC |
+| Tuition at an institution of higher education | 100–150 XC per month |
+| Basic healthcare | Free for citizens |
+| Pay for a regular job, in addition to UBI | 600–1,000 XC per month |
+
+Rent is based on floor area, at about 4 XC per square meter, and is adjusted by a factor of 0.8 to 1.3 for comfort. A citizen without a job can therefore pay for housing and daily needs from UBI alone and still have money left for hobbies, study, and time with others. Special allowances for dangerous or hard work are paid separately.
 
 ---
 
@@ -50,6 +75,32 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
   Civic Bonds serve a different purpose from personal savings. When citizens purchase these bonds, their XC contribution is not returned as money. Instead, they receive agreed non-monetary priority-use or access rights, which may cover services beyond the project being funded. This allows citizens to support large-scale collective projects without creating a permanent store of non-perishable money. Further details are provided in _Property and Wealth_.
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
+
+<a id="supported-accounts"></a>
+### Accounts of Children and Supported Adults
+
+A child is an independent person, not the property of the parents. Every citizen, including every newborn, therefore has a separate XC account. The same is true of **supported adults**: people aged 18 or older who cannot manage daily life alone.
+
+**No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else's money.
+
+- **Payments:** As a rule, a person's own expenses are paid from that person's own account. Moneta pays for what the account holder needs, such as clothing, study materials, tuition for higher education, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
+- **Children under 8:** Unused XC is not returned for re-issuance. It simply expires after one year.
+- **Children aged 8 or older:** They may return XC for re-issuance by their own choice, under the same rules as adults. Because their own expenses are paid from the same account, large sums rarely build up in practice.
+- **Supported adults:** They may also return XC by their own choice, expressed in any way they can. If a person cannot express a choice, Moneta follows wishes they expressed earlier. Otherwise it returns XC only for a specific future need of that person, and the rest expires.
+- **Cancellation:** Moneta may stop or cancel spending that harms the account holder. It checks single purchases of 100 XC or more before they are completed. Daily necessities and smaller purchases are not canceled, but Moneta may set a spending limit if they keep adding up to harm.
+- **Shops:** A shop is told only that a payment did not go through, not the reason. If Moneta cancels a completed purchase, the item is returned as it is, the XC goes back to its original monthly box, and the city covers the loss of a shop that acted honestly.
+- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Themis. The person, the city, or family members and others concerned may apply for support for an adult. Themis then decides whether it is needed, and only for the tasks the person cannot manage.
+
+**The Family Support Addition**
+
+Families buy food and other shared goods for the people they live with. Because they cannot use those people's accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of parents with parental authority and supporters who live with them. Those who live apart do not receive the addition, because their living costs do not rise.
+
+- **Amount:** As a rule, 200 XC per month, or 20 percent of UBI, for each child or supported adult in the household. Moneta may add more for individual needs, such as special food or intensive care.
+- **How it is shared:** If two parents or supporters live with the person, each receives half unless they agree otherwise. If only one does, that one receives the full amount. If a child lives in two homes by turns, it is divided by the number of days in each. A single parent living with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
+- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at citizen cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
+- **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
+
+This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not favor any particular form of family.
 
 ### Relationship with Foreign Currency
 
