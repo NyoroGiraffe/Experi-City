@@ -358,7 +358,7 @@ A fictional judicial system operating within the Governing Intelligence, deliver
 
 **Moneta (Short)**: The system that manages Experi-Coins.
 
-A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. Flora directs it from above but does not run it directly.
+A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. It also judges problem conduct that is not a crime and freezes accounts, and a person who disagrees may turn to Themis. Flora directs it from above but does not run it directly.
 
 → See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta)
 

@@ -118,7 +118,7 @@ Because of this rejection of human authority, the decisions delivered by **Themi
 
 **5. Revocation, Imprisonment, and Expulsion**
 
-Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes. Non-citizens also have the right to be heard in these cases.
+Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct. Non-citizens also have the right to be heard in these cases.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
@@ -134,7 +134,9 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 - **UBI:** Pays the monthly UBI into each citizen's account.
 - **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
 - **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
-- **Account freezes:** Freezes accounts when a sanction applies under the city's rules.
+- **Problem conduct and account freezes:** Judges whether conduct that is not a crime goes against the Philosophy, issues a warning, and freezes the account for a reform period of about one month. A person who disagrees may bring the case to Themis. Moneta also carries out freezes ordered by Themis. It judges specific acts and does not score people.
+
+→ See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
 → See: [**UBI and Perishable Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html)
 
