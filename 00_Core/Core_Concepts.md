@@ -354,6 +354,16 @@ A fictional judicial system operating within the Governing Intelligence, deliver
 
 ---
 
+## Moneta
+
+**Moneta (Short)**: The system that manages Experi-Coins.
+
+A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. Flora directs it from above but does not run it directly.
+
+→ See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta)
+
+---
+
 ## IHE (Institutions of Higher Education)
 
 **IHE (Short)**: Low-cost schools open to citizens of any age after compulsory education, with no graduation.

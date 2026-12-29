@@ -34,7 +34,7 @@ Because UBI provides basic living security directly to each individual, people d
 
 ### Experi-Coins (XC)
 
- The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **"XC"** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city's Governing Intelligence. It serves as the fundamental unit of value for all transactions within the city's borders.
+ The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **"XC"** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city's Governing Intelligence through its currency management system, [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta). It serves as the fundamental unit of value for all transactions within the city's borders.
 
 ---
 

@@ -18,7 +18,7 @@ Inside the Experimental Cities, every monetary transaction is made in Experi-Coi
 
 Everyone in an Experimental City, citizen or not, pays in XC. Foreign currency cannot be used directly, even electronically, and physical cash is prohibited. Without XC, a visitor cannot ride a train or buy a loaf of bread.
 
-UBI payments, XC accounts, and currency exchange are managed by a dedicated city system within the Governing Intelligence. Flora guides the city's systems from above, but does not run these accounts herself.
+UBI payments, XC accounts, and currency exchange are managed by [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system. Flora guides Moneta and the other city systems from above, but does not run these accounts herself.
 
 | Money | Use inside the city | Expiry |
 |---|---|---|
@@ -60,7 +60,7 @@ An outside party may still trade with another through someone inside the city. T
 
 **Which currency is used reflects bargaining power.** When the cities badly need something and the seller has no use for XC, they pay in foreign currency. When the seller also wants the cities' products or technology, it may accept XC. As more partners do so, the cities need less foreign currency and become less exposed to outside economies.
 
-The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to the city's systems, and accounts can be frozen, so companies that depend on XC must live by the cities' rules. Because Flora stands above those systems, these governments feel that her rule is reaching across their borders.
+The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to Moneta, and accounts can be frozen, so companies that depend on XC must live by the cities' rules. Because Flora stands above Moneta, these governments feel that her rule is reaching across their borders.
 
 ## 6. Medical Care for Non-Citizens
 

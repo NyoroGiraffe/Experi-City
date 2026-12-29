@@ -51,6 +51,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Politis (Legislative):** Automatically converts citizen feedback and voting results directly into executable software code (ordinances).
     - **Themis (Judicial):** An automated AI court system delivering binding legal rulings without human judges or lawyers.
     - **Vulcan (Transit):** A central AI that manages all public transportation, traffic signals, and autonomous road traffic.
+    - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange.
     - **City Office Systems:** Automated digital operations handling welfare, resource management, and public services.
 - **Governing Intelligence Flora (Super-Intelligence Layer):** Flora sits at the top of this digital hierarchy as the overarching super-intelligence. While sub-systems independently process routine tasks, they consult Flora whenever encountering complex ethical dilemmas, legal gray areas, or emergencies exceeding standard protocols.
 - **Ceremonial Mayor:** After the 3rd Mayor's assassination, citizens stripped the office of administrative power, transferring it permanently to Flora. The Mayor is now a purely ceremonial role selected from ordinary citizens by monthly lottery.
