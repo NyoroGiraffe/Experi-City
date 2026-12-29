@@ -59,6 +59,14 @@ The **common information system infrastructure** that provides essential daily s
 
 "**Governing Intelligence**" includes [the super-intelligence **Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html) and all systems under her command. Together, they manage laws, administration, and judiciary in Experimental Cities. This network protects citizens and ensures their happiness by handling policy and justice.
 
+The main city systems under Flora's direction are:
+
+- **Politis:** policy-making and legislation
+- **Themis:** judicial decisions
+- **Vulcan:** traffic control
+- **Moneta:** management of Experi-Coins, including UBI payments, accounts, and currency exchange
+- **Other systems:** health management, energy and water management, and crime prevention and anomaly detection
+
 → Detailed Information: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
 → Related Information: [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
@@ -77,7 +85,9 @@ Experimental Cities provide every citizen with a **Universal Basic Income (UBI)*
 
 ## **2. Prohibition of Physical Cash**
 
-In Experimental Cities, the possession or use of physical cash — including paper money and coins — is **prohibited** for all persons within city limits, including visitors. The use of currencies other than Experi-Coins is not prohibited, provided such transactions are conducted electronically.
+In Experimental Cities, the possession or use of physical cash — including paper money and coins — is **prohibited** for all persons within city limits, including visitors. All monetary transactions within the city use Experi-Coins. Visitors and other non-citizens exchange foreign currency for Experi-Coins at a fixed rate before using it.
+
+→ See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 ## **3. Property Policy and Urban Planning**
 

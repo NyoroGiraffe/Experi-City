@@ -62,7 +62,7 @@ To ensure resource circulation, high taxes are imposed on high-value private rea
 
 Experimental Cities use Civic Bonds to help fund large-scale infrastructure projects and expensive equipment that require resources beyond ordinary public budgets.
 
-- **Contribution in XC:** Citizens and eligible outside contributors may purchase Civic Bonds under the city's established rules.
+- **Contribution in XC:** Citizens and eligible outside contributors may purchase Civic Bonds under the city's established rules. Outside contributors first exchange foreign currency for XC at the League's fixed rate.
     
 - **No monetary repayment:** The city does not return the original contribution in XC or other money, and Civic Bonds pay no interest or dividends. This prevents the bonds from becoming a means of preserving and accumulating non-perishable money outside the Return and Re-issuance Mechanism.
     
@@ -105,6 +105,7 @@ The principle is that people may continue what matters to them, but family backg
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
 		- [**UBI and Perishable Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html)
+		- [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 		- [**Values and Social Participation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html)
 		- [**Self-Sufficiency and Resource Management**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/SSRM.html)
 		- [**Restrictions on Citizens’ Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
