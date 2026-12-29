@@ -40,7 +40,8 @@ _This document provides a comprehensive structural reference for Experi-City Han
 - **Freedom of Voluntary Abandonment:**
     - Citizens possess the absolute freedom to renounce their citizenship at any time at their own discretion. However, voluntary renunciation is nullified if proven to be the result of fraud, error, or coercion.
 - **Grounds for Revocation & Invalidation:**
-    - **Revocation for Misconduct:** If an individual engages in acts contrary to the Philosophy, the Charter, or municipal ordinances, the Governing Intelligence (Flora) issues a formal demand for corrective action. If the individual fails to comply, Flora may unilaterally revoke their citizenship.
+    - **Revocation for Misconduct:** If an individual engages in acts contrary to the Philosophy, the Charter, or municipal ordinances, the city's systems issue a formal demand for corrective action and freeze their UBI for a reform period of about one month. If the individual does not reform or repeats the conduct, Themis may revoke their citizenship. Serious offenses lead to revocation without a reform period.
+    - **Expulsion & Confinement:** Conduct is judged, never private thought, and constructive criticism is not sanctioned. People whose only offense is speech may be expelled but are not confined; confinement is for those who endanger others. Similar rules apply to non-citizens, who may live in the city as long as they respect the Philosophy.
     - **Invalidation by Death or Disappearance:** Citizenship terminates naturally upon the death of the individual, or automatically after three consecutive years without verified survival.
     - **Impact on Virtual Citizenship:** Holding physical citizenship (Layer 1) automatically grants citizenship in the virtual city, "Hanasakia" (Layer 2). Revocation or loss of citizenship in the physical world instantly cancels citizenship in the virtual space.
 
@@ -140,6 +141,7 @@ The work answers six common fears about AI-led societies (details: [Core Concept
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
+		- [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Super-Intelligence Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
