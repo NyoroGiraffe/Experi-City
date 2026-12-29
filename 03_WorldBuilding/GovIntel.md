@@ -133,7 +133,7 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 - **UBI:** Pays the monthly UBI into each citizen's account.
 - **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
-- **Accounts of children and supported adults:** Makes payments, prevents expiry, and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Themis.
+- **Accounts of children and supported adults:** Makes payments and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Themis.
 - **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
 - **Problem conduct and account freezes:** Judges whether conduct that is not a crime goes against the Philosophy, issues a warning, and freezes the account for a reform period of about one month. A person who disagrees may bring the case to Themis. Moneta also carries out freezes ordered by Themis. It judges specific acts and does not score people.
 

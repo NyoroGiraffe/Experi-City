@@ -84,17 +84,19 @@ A child is an independent person, not the property of the parents. Every citizen
 **No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else's money.
 
 - **Payments:** Moneta pays for what the account holder needs, such as clothing, study materials, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
-- **Expiry:** Moneta returns unused XC to the city for re-issuance, so that it does not expire. A child who turns 18 can receive up to one year's worth, or 12,000 XC, so that adult life does not begin with a large fortune.
+- **Children under 8:** Unused XC is not returned for re-issuance. It simply expires after one year.
+- **Children aged 8 or older:** They may return XC for re-issuance by their own choice, under the same rules as adults.
+- **Supported adults:** They may also return XC by their own choice, expressed in any way they can. If a person cannot express a choice, Moneta follows wishes they expressed earlier. Otherwise it returns XC only for a specific future need of that person, and the rest expires.
 - **Cancellation:** Moneta may stop or cancel spending that harms the account holder. It checks single purchases of 100 XC or more before they are completed. Daily necessities and smaller purchases are not canceled, but Moneta may set a spending limit if they keep adding up to harm.
 - **Shops:** A shop is told only that a payment did not go through, not the reason. If Moneta cancels a completed purchase, the item is returned as it is, the XC goes back to its original monthly box, and the city covers the loss of a shop that acted honestly.
-- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Themis. Themis also decides whether an adult needs support, and only for the tasks the person cannot manage.
+- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Themis. The person, the city, or family members and others concerned may apply for support for an adult. Themis then decides whether it is needed, and only for the tasks the person cannot manage.
 
 **The Family Support Addition**
 
-Families buy food and other shared goods for the people they live with. Because they cannot use those people's accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of those who provide the care.
+Families buy food and other shared goods for the people they live with. Because they cannot use those people's accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of parents with parental authority and supporters who live with them. Those who live apart do not receive the addition, because their living costs do not rise.
 
 - **Amount:** As a rule, 200 XC per month, or 20 percent of UBI, for each child or supported adult in the household. Moneta may add more for individual needs, such as special food or intensive care.
-- **Who receives it:** The people who live with the person and actually provide the care. If there are two, each receives half unless they agree otherwise. A single parent with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
+- **How it is shared:** If two parents or supporters live with the person, each receives half unless they agree otherwise. If only one does, that one receives the full amount. If a child lives in two homes by turns, it is divided by the number of days in each. A single parent living with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
 - **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at citizen cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
 - **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
 
