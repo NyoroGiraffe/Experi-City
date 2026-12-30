@@ -71,15 +71,15 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Hydrangea (East District):** A quiet residential district along a scenic canal zone.
 - **Hanasaka Castle & Castle Park:** A 1-square-kilometer historic pentagonal fortress at the city center, housing the Castle Office, Kassen Arena, and underground defensive facilities.
 
-#### **5. Economic Structure & Public Cafeterias**
+#### **5. Economic Structure & Citizen Cafeterias**
 
 - **Universal Basic Income (UBI):** Every citizen receives a monthly digital allowance in **Experi-Coins (XC)**, guaranteeing housing, food, and basic necessities regardless of age or employment status. In Hanasaka City, the amount is 1,000 XC per month. Basic healthcare is free for citizens.
 - **Separate Accounts for Children and Supported Adults:** Every child has their own XC account. Moneta, not the parents, makes payments and cancels harmful spending for children under 18 and for adults who cannot manage daily life alone. Parents and supporters who live with them receive a Family Support Addition, as a rule 200 XC per month for each such person.
-- **Free Public Cafeterias:** To safeguard public health alongside UBI, communal cafeterias are located throughout the city, providing up to three free, nutritious meals daily to every citizen.
+- **Free Citizen Cafeterias:** To safeguard public health alongside UBI, Citizen Cafeterias (“Citi-Cafe” for short) are located throughout the city, providing up to three free, nutritious meals daily to every citizen.
 - **Perishable Money & Cash Ban:** Experi-Coins automatically expire after one year, preventing wealth hoarding and forcing continuous circulation. Physical paper money and coins are strictly illegal.
 - **One Currency Inside the City:** All transactions within the city use XC. Non-citizens exchange foreign currency for XC at a fixed rate. Citizens cannot convert wealth held before citizenship into XC, and may exchange only a limited amount of XC for expiring rights to pay outside parties.
 - **Public Land Ownership:** Private land monopolies are prevented through extreme taxation. Under a Universal Leasehold System, land is a communal asset used rent-free, provided residents relocate within 22 days if needed for public urban infrastructure.
-- **Resource Self-Sufficiency:** The city prioritizes local food production, efficient resource use, recycling, and reduced dependence on external supplies. Individual residents and facilities are subject to annual water and electricity usage limits. Over 80% of food served in public cafeterias is grown locally, and individual annual energy and water usage is strictly capped.
+- **Resource Self-Sufficiency:** The city prioritizes local food production, efficient resource use, recycling, and reduced dependence on external supplies. Individual residents and facilities are subject to annual water and electricity usage limits. Over 80% of food served in Citizen Cafeterias is grown locally, and individual annual energy and water usage is strictly capped.
 
 #### **6. Work Ethic & Social Contribution**
 

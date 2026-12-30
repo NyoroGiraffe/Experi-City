@@ -145,7 +145,7 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 ## **5. Health management system**
 
-The city’s health management system works in conjunction with free “citizen cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
+The city’s health management system works in conjunction with free “Citizen Cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
 
 ## **6. Energy and Water Resource Management System**
 

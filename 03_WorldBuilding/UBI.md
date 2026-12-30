@@ -47,7 +47,7 @@ The following figures are approximate guides to living costs in Hanasaka:
 | Rent, family apartment (75 m²) | 300 XC per month |
 | Water and electricity | 40–50 XC per person per month |
 | City trains and buses | 1 XC per ride, up to 30 XC per month |
-| Citizen cafeterias | Free for citizens, up to three meals a day |
+| Citizen Cafeterias | Free for citizens, up to three meals a day |
 | Meal at a private restaurant | 8–15 XC |
 | Tuition at an institution of higher education | 100–150 XC per month |
 | Basic healthcare | Free for citizens |
@@ -97,7 +97,7 @@ Families buy food and other shared goods for the people they live with. Because 
 
 - **Amount:** As a rule, 200 XC per month, or 20 percent of UBI, for each child or supported adult in the household. Moneta may add more for individual needs, such as special food or intensive care.
 - **How it is shared:** If two parents or supporters live with the person, each receives half unless they agree otherwise. If only one does, that one receives the full amount. If a child lives in two homes by turns, it is divided by the number of days in each. A single parent living with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
-- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at citizen cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
+- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at Citizen Cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
 - **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
 
 This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not favor any particular form of family.
@@ -138,7 +138,7 @@ However, the circulation of currency alone cannot guarantee economic sustainabil
 
 ### Safeguarding the Community Philosophy
 
-While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free cafeteria meals, basic medical care, and their home.
+While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free Citizen Cafeteria meals, basic medical care, and their home.
 
 → See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
