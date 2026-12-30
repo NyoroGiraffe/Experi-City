@@ -249,30 +249,30 @@ Juliaはそう言っていなしたが, 妙に気になった. 
 
 ### Overview (Spoiler-Free)
 
-Akio runs into his former EIS colleague Jasca at a community cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio's unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
+Akio runs into his former EIS colleague Jasca at a Citizen Cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio's unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
 
 <details>
 <summary>Detailed Summary</summary>
-Akio unexpectedly meets Jasca — a former EIS colleague now pursuing digital painting — at a community cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
+Akio unexpectedly meets Jasca — a former EIS colleague now pursuing digital painting — at a Citizen Cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
 Over dinner, Jasca draws out Akio's unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrest of a Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
 Akio shares the Black Stone's poem and its countdown to November 9th. Jasca responds seriously: Flora has likely already trapped the enemy AI in a labyrinth and intends to destroy it on that date. He suggests Akio, as the holder of the Black Stone, may be one of the conditions needed to trigger Flora's decisive move. His Nexus Unit silently receives an alert designating Akio and New Moon in the Dark as protected subjects.
 </details>
 
 ### Scene 2.15.1: 
 
-8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Hydrangea Stationの近くにある“市民食堂”にプラプラ歩いて向かった. 
+8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Hydrangea Stationの近くにある“Citizen Cafeteria”にプラプラ歩いて向かった. 
 
 市民権を有するすべての者に所定の“Experi-Coins”を毎月付与するUniversal Basic Income (UBI) によって, Hanasaka市民は最低限の所得は保障されてはいるが, それが直ちに衣食住に困らず健康的な生活を営めることを意味するかと言えば必ずしもそうではない.  得られた所得で不健康なものばかりを食べる人や, 自分の好きなことばかりにその所得を使って衣食住に十分に回さない人もいるからだ. 
 
 そのためHanasaka Cityは, 人間が生きていくうえで最も重要な“食”については, 毎日3度まで無料で健康的な食事をとれることを市民に保障し, 市内に160か所ほど食堂を設置した.  この食堂は市民であれば, 朝の6時から夜の20時までの間, いつでも誰でも無料で利用でき, 利用者に埋め込まれたmicro-chipsを読み取って本人の健康状態を考慮した栄養バランスの良い食事をとることができる. 
 
-また, Experimental Citiesでは食糧とエネルギーの自給自足にこだわるため, Hanasakaの市民食堂で使われる食材の約8割は市内で生産されたものであり, こうした施策を通じて生産と消費のサイクルを, 輸送コストを抑えて回しているのであった. 
+また, Experimental Citiesでは食糧とエネルギーの自給自足にこだわるため, HanasakaのCitizen Cafeteriaで使われる食材の約8割は市内で生産されたものであり, こうした施策を通じて生産と消費のサイクルを, 輸送コストを抑えて回しているのであった. 
 
 このような食堂ができると, 一般の飲食店の営業を妨害することになるように思えるが, Hanasakaでは共存できていた. 
 
-市民食堂ではアルコール飲料の提供はなく, 市の健康管理システムがその人にとって健康的だと判断した飲食物しか選択できないし, 量も制限されている.  栄養はあるとしても飛び切りおいしいわけでもないし, 市外で生産されたものはほとんど味わえない.  それに宅配サービスもしていない.  従って, 市民食堂では得られないものがほしければ民間の飲食店を, お金 (Experi-Coins) を使って利用することになる. 
+Citizen Cafeteriaではアルコール飲料の提供はなく, 市の健康管理システムがその人にとって健康的だと判断した飲食物しか選択できないし, 量も制限されている.  栄養はあるとしても飛び切りおいしいわけでもないし, 市外で生産されたものはほとんど味わえない.  それに宅配サービスもしていない.  従って, Citizen Cafeteriaでは得られないものがほしければ民間の飲食店を, お金 (Experi-Coins) を使って利用することになる. 
 
-Akioが市民食堂のHydrangea店の入口から中に入ろうとした時, 後ろから, “おーい, Akioさん.”と声をかけられた.  振り返ると, 昨年までEISに所属し, 今はCastle Officeを離れているJascaが右手を挙げ, Akio本人だと確認できるとなお一層, 明るい笑顔を見せた. 
+AkioがCitizen CafeteriaのHydrangea店の入口から中に入ろうとした時, 後ろから, “おーい, Akioさん.”と声をかけられた.  振り返ると, 昨年までEISに所属し, 今はCastle Officeを離れているJascaが右手を挙げ, Akio本人だと確認できるとなお一層, 明るい笑顔を見せた. 
 
 “Jascaさん, お久しぶりです.  お, お元気ですか?”
 

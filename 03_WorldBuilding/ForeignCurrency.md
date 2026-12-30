@@ -73,7 +73,7 @@ Basic medical care is free for citizens. Non-citizens pay for theirs, but the ci
 
 ## 7. When an XC Account Is Frozen
 
-A citizen whose XC account is frozen as a sanction cannot fall back on former wealth. The citizen keeps access to free meals at the citizen cafeterias, basic medical care, and their home. What is lost is the freedom to consume beyond these basics.
+A citizen whose XC account is frozen as a sanction cannot fall back on former wealth. The citizen keeps access to free meals at the Citizen Cafeterias, basic medical care, and their home. What is lost is the freedom to consume beyond these basics.
 
 A person may give up citizenship of their own free will and, as long as they respect the Philosophy, remain in the city as a non-citizen. They live by exchanging their own foreign currency for XC, without UBI or free medical care. Giving up citizenship is not a way around a sanction: any period set for a change of heart continues to apply. XC obtained this way does not carry over if the person later becomes a citizen again.
 
