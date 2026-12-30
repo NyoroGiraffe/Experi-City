@@ -20,8 +20,8 @@ On match day, Castle Office faces a double system crisis: first the ticketing sy
 
 <details>
 <summary>Detailed Summary</summary>
-On match day, a computer virus disables the Arena's ticketing system, delaying spectator entry. A second attack then falsifies and locks Equipment data for 88 items across both teams, pushing the start time back two hours. During the wait, EIS staff eat lunch together and briefly speculate about who may be responsible. 
-The chapter also explains in detail how Fighters prepare for a match: passing through a security gate, receiving their Outfits in stages from conveyor belts — hip protector, shin protector, arm-guard, shoulder protector, Torso, skirt, and helmet — before collecting their Weapons directly from EIS staff at a counter. When the system is finally restored and the match is ready to begin, Akio is assigned to hand weapons to Keiko's squad. A squadmate, Cocorico, complains about the long delay, drawing a fierce glare from Keiko that silences him instantly. Keiko then approaches the counter herself and uses a loosely worded question about her new spear as an excuse to exchange a few words with Akio. The long-delayed match finally begins.
+On match day, a computer virus disables the Arena's ticketing system, delaying spectator entry. A second attack then falsifies and locks Equipment data for 88 items across both teams, pushing the start time back two hours. During the wait, the Inspectors eat lunch together and briefly speculate about who may be responsible. 
+The chapter also explains in detail how Fighters prepare for a match: passing through a security gate, receiving their Outfits in stages from conveyor belts — hip protector, shin protector, arm-guard, shoulder protector, Torso, skirt, and helmet — before collecting their Weapons directly from Inspectors at a counter. When the system is finally restored and the match is ready to begin, Akio is assigned to hand weapons to Keiko's squad. A squadmate, Cocorico, complains about the long delay, drawing a fierce glare from Keiko that silences him instantly. Keiko then approaches the counter herself and uses a loosely worded question about her new spear as an excuse to exchange a few words with Akio. The long-delayed match finally begins.
 </details>
 
 ### Scene 1.11.1: 
@@ -46,7 +46,7 @@ Fighterたちが使うEquipmentに関するデータは, Castle Officeと各club
 
 ところがこの日は, 88件の不一致が見つかったのだ.  これは極めて不自然であり, 明らかに人為的な改ざんによるものといえた.  そして, Sapphire WestとEmerald NorthのEquipmentそれぞれ44件ずつに異常があったため, これはCastle Office側のデータが書き換えられたと考えて良さそうだった. 
 
-もちろんこの場合でも, Equipmentのinspectorが試合当日にすべてのEquipmentを事前に検査する時にその88のEquipmentを現物確認してデータを修正することはできるが, 今回の厄介な異常は, データの修正値を入力できないようにロックがかかっていた.  そうなると, Equipment管理システムとしては, データ上の88のEquipmentが現物と一致しない状態であることをアラームし続け, 試合を開始することができない. 
+もちろんこの場合でも, Inspectorが試合当日にすべてのEquipmentを事前に検査する時に, その88のEquipmentを現物確認してデータを修正することはできるが, 今回の厄介な異常は, データの修正値を入力できないようにロックがかかっていた.  そうなると, Equipment管理システムとしては, データ上の88のEquipmentが現物と一致しない状態であることをアラームし続け, 試合を開始することができない. 
 
 困ったCastle Officeは, 保守会社のエンジニアに引き続き臨時サポートを求め, このロック解除に当たらせたが, 作業は難航し, 問題解消まで時間がかかることから, 今日の試合の開始時間を2時間延ばし15時半にする旨を, 13時ちょうどにアナウンスした.  もちろん, 何者かにCastle Officeのシステムに侵入されデータを改ざんされ, まだ復旧できていないためという理由も添えて. 
 
@@ -88,7 +88,7 @@ Matildaの質問に対してJuliaは, “見当つかないわ.”と, ぼそっ
 
 そのため少しいら立って, “でも, Juliaさんの上はDirectorじゃないですか.  HarukiさんやどなたかからJuliaさんに伝えられていないのですか?  それとも, 今は私たちには言えないのですか?”と, さらに問うた. 
 
-Castle Officeはフラットな組織であるため, Board of Directorsのメンバーである4人のDirectorがいわゆる経営幹部であり, その下にJuliaやSuyuanのようなSection Managerがいて, その下はもう, Akioたちのような一般の担当者である. 
+Castle Officeはフラットな組織であるため, Board of Directorsのメンバーである4人のDirectorがいわゆる経営幹部であり, その下にJuliaやSuyuanのようなSection Managerがいて, その下はもう, Akioたちのような一般のスタッフである. 
 
 Matildaは, Castle Officeのようなヒエラルキーがほとんどない組織の良いところは, 情報が広く共有されやすいことにあるのに, なぜこの組織の存亡に関わるかもしれない大事な情報を, ミドルマネージャーであるJuliaが知らない, もしくは教えてくれないのかいぶかった. 
 
@@ -114,9 +114,9 @@ MatildaはAkioの顔をまじまじと見つめ, “本当にそう思う?”と
 
 14時半頃, Equipment管理システムが復旧し, 予告どおり15時半から試合を開始できることが確実になった.  とはいえ, だらだらと待たされた観客たちは待ちくたびれていた. 
 
-中途半端に待たされて調子が狂ったFighterたちも同じ気分だった.  彼らは, 試合の開始時間を遅らせるアナウンスが流れた時点ではすでにArena内にいた.  いつもであれば, EISに事前に預けていたEquipmentの返却を受け始める時間だったからだ. 
+中途半端に待たされて調子が狂ったFighterたちも同じ気分だった.  彼らは, 試合の開始時間を遅らせるアナウンスが流れた時点ではすでにArena内にいた.  いつもであれば, Inspectorに事前に預けていたEquipmentの返却を受け始める時間だったからだ. 
 
-ところが今日のシステム不正侵入事件により, どちらのteamのFighterたちも, EISがEquipmentを預かったままの状態でさらに2時間もロッカールームで待たされることになった.  一応そこはロッカーがあるだけでなく, 簡易な飲食や休憩ができるようになっているものの, 暇つぶしに練習したくてもできず, Outfitsの下に着るスウェット・シャツとパンツのままで過ごすしかなかった. 
+ところが今日のシステム不正侵入事件により, どちらのteamのFighterたちも, InspectorがEquipmentを預かったままの状態でさらに2時間もロッカールームで待たされることになった.  一応そこはロッカーがあるだけでなく, 簡易な飲食や休憩ができるようになっているものの, 暇つぶしに練習したくてもできず, Outfitsの下に着るスウェット・シャツとパンツのままで過ごすしかなかった. 
 
 まもなく15時になろうとする頃, 彼らはようやくいつものEquipment装着のプロセスに入った. 
 
@@ -130,11 +130,11 @@ Hip protectorとshin protectorは受け取り次第, その場で自分で装着
 
 その後, さらに奥にあるコンベヤでTorsoとskirtを受け取り, そして最後のコンベヤでhelmetを受け取り, Outfitsをすべて装着し終える.  この4段階のOutfitsの受け取りと装着はテキパキとやらないと, 後ろから次々に入ってくるFighterたちの邪魔になるので, その部屋の各所にCastle Officeのスタッフがいてサポートしている. 
 
-Outfitsの次はWeaponsである.  部屋の一番奥に設置されているカウンターで, Spear Fighterに対してはspearとswordとdaggerを, Bow Fighterには対してはbowとarrow 10本とquiver (arrowを収納する筒状のもの) とswordとdaggerを, EISの担当者が名前を呼んで直接本人に渡す.  Swordとdaggerはscabbardに収められた状態で渡される. 
+Outfitsの次はWeaponsである.  部屋の一番奥に設置されているカウンターで, Spear Fighterに対してはspearとswordとdaggerを, Bow Fighterに対してはbowとarrow 10本とquiver (arrowを収納する筒状のもの) とswordとdaggerを, Inspectorが名前を呼んで直接本人に渡す.  Swordとdaggerはscabbardに収められた状態で渡される. 
 
 こうしたWeaponsもコンベヤに乗せて渡しても構わないかもしれないが, 何もかも機械がやってしまうと人間どうしのコミュニケーションが希薄になりすぎるため, Castle Officeとしてはあえて人間に扱わせていたのであった. 
 
-この日, 受け渡しカウンターでSapphireのFighterたちにWeaponsを返却するEISの担当者は, AkioとYugoとYoenであった.  返却を始める時にはすでに3割近くのFighterたちがOutfitsの装着を終えてカウンター前に待っていた. 
+この日, 受け渡しカウンターでSapphireのFighterたちにWeaponsを返却するInspectorは, AkioとYugoとYoenであった.  返却を始める時にはすでに3割近くのFighterたちがOutfitsの装着を終えてカウンター前に待っていた. 
 
 “本日はシステム異常の発生により..., み, 皆様を長らく待たせてしまい, 申し訳ございませんでした.  た, ただ今から..., お預かりしていたWeaponsを, 返却いたします.”
 
@@ -144,13 +144,13 @@ Outfitsの次はWeaponsである.  部屋の一番奥に設置されている�
 
 Akioは, Hanasakaに移住した直後の最初の2年間は, 臨時スタッフとしてCastle Officeで仕事をしていたが, その当時はEquipmentの検査に関わる仕事は一切していなかった. 
 
-その後, Castle Officeの無期限雇用スタッフになってEISに配属され, 半年後の6 E.E.のAutumn Gamesから試合中のEquipmentの検査にもたずさわるようになたが, EISの仕事上でKeikoに初めて会ったのは, その少し前の夏であった.  Akioは, Equipmentを扱ういくつかの事業者に, その当時すでにEISのマネージャーであったJuliaと一緒に着任のあいさつも兼ねて定期診断に回っていた. 
+その後, Castle Officeの無期限雇用スタッフになってEISに配属され, 半年後の6 E.E.のAutumn GamesからInspectorとして試合中のEquipmentの検査にもたずさわるようになったが, そうした仕事上でKeikoに初めて会ったのは, その少し前の夏であった.  Akioは, Equipmentを扱ういくつかの事業者に, その当時すでにEISのマネージャーであったJuliaと一緒に着任のあいさつも兼ねて定期診断に回っていた. 
 
-EISのメンバーがそうした事業者の職場に立ち入る場合として, “定期診断”と“立入検査”がある.  前者は, Castle Officeが決めた規格に定める要求事項に基づききちんと業務がなされているかを定期的にチェックするものであり, 後者は, その要求事項に違反している可能性がある場合, 例えば不正なEquipmentを作っているという情報を得た場合に, それを確かめるために臨時におこなうものである. 
+EquipmentのInspectorがそうした事業者の職場に立ち入る場合として, “定期診断”と“立入検査”がある.  前者は, Castle Officeが決めた規格に定める要求事項に基づききちんと業務がなされているかを定期的にチェックするものであり, 後者は, その要求事項に違反している可能性がある場合, 例えば不正なEquipmentを作っているという情報を得た場合に, それを確かめるために臨時におこなうものである. 
 
 そしてAkioがJuliaとともにworkshopの“Nemophila”を訪問し玄関の扉を開けた時に, たまたまなのかその作業場にKeikoがいた. 
 
-“こ, このたびEISに着任しましたAkioと申します.”
+“こ, このたびEquipment Inspectorに着任しましたAkioと申します.”
 
 Akioは, Hanasaka CastleのKeepをモチーフにしたCastle Officeのロゴと, “Four Heart Emblem”と呼ばれるHanasaka Cityの紋章, すなわち4つのハートが四つ葉のクローバーのように組み合わされ, 上から時計回りに, 黄緑色, 桃色, 黄色, 水色に塗られ, 順にそれぞれ春夏秋冬を表すとともに, さわやかな心, 熱い心, 豊かな心, 冷静な心を表すといわれるマークが入った紙の名刺を, 玄関まで出迎えたKagero社長に手渡した. 
 
@@ -160,7 +160,7 @@ Akioは, Hanasaka CastleのKeepをモチーフにしたCastle Officeのロゴと
 
 しかしKageroは, 目の前にいる人物が, 妹の小学校の時の同級生のKAWAI Akimoriであることに気づいた.  玄関から見渡せる作業場の片隅にいた妹本人がAkioの姿を見るや驚きのあまり何か言葉を発しようとして慌てて手で口を覆い, 心の動揺を必死に隠そうとAkioのほうをまともに見ようともせず, 作業場からそそくさと出て奥のほうに隠れてしまったからだ. 
 
-Akioも, 自分がEISにいることがばれてしまったと感じた.  そして, 今後, Equipmentを検査する時にどういうふうにKeikoと顔を合わせれば良いのか, Nemophilaに対する定期診断中, ずっとその問いが頭の中をぐるぐる回っていた. 
+Akioも, 自分がInspectorであることがばれてしまったと感じた.  そして, 今後, Equipmentを検査する時にどういうふうにKeikoと顔を合わせれば良いのか, Nemophilaに対する定期診断中, ずっとその問いが頭の中をぐるぐる回っていた. 
 
 診断が終わり, JuliaとAkioがworkshopの奥にある応接室を出て玄関のほうに向かっていると, “診断, お疲れ様です.”と, 玄関脇に立っていたKeikoが2人に声をかけてきた. 
 
@@ -172,7 +172,7 @@ Juliaが明るい声で応じると, Keikoは, “今日は, 私のspearを, 兄
 
 Akioも, Juliaの後に何か言おうとしたが, “さ, 急いで帰るわよ.”とJuliaに封じられ, “失礼します.”とだけ言って一礼した.  そして頭を上げると, Keikoはほほ笑みながらAkioのほうを見て, “お疲れ様です.”と改めて言葉をかけた. 
 
-その時Akioは, Keikoのほうから, 今後どのように接すれば良いのか答えを示してくれていることに気づいた.  FighterとEISのメンバーは親しげに話すことは禁じられているが, あいさつ程度の会話まで禁じられているわけではない.  また, その程度であれば, 笑顔で言葉を交わしてもおかしくはないのだ.  Akioは, Kassen communityの先輩のありがたい教えを胸にしまいこんでそこを出た. 
+その時Akioは, Keikoのほうから, 今後どのように接すれば良いのか答えを示してくれていることに気づいた.  FighterとInspectorは親しげに話すことは禁じられているが, あいさつ程度の会話まで禁じられているわけではない.  また, その程度であれば, 笑顔で言葉を交わしてもおかしくはないのだ.  Akioは, Kassen communityの先輩のありがたい教えを胸にしまいこんでそこを出た. 
 
 その後, Akioは, 試合日にSapphire WestのEquipmentを検査し, 直接, Fighterに渡す際には, Keikoとも数秒間のあいさつ程度の会話をしているが, あくまでその域を出ることはなかった. 
 
@@ -186,17 +186,17 @@ Akioは組織を代表して素直に, “申し訳ございませんでした.�
 
 Sapphire WestのFighterたちにとって, 平時においてもKeikoを怒らせるということは決してやってはいけない愚かなことであった.  それは自身に悪い結果が及ぶことが明らかな行為だからだ. 
 
-そのため周りのFighterたちは, 冷や汗をかきながら, 目の前の検査員に早く謝れとCocoricoに目で合図した.  もちろんCocoricoも自分が今置かれている状況をすぐに察知したので, 唾をゴクリとのみ込んだうえで, “あぁ, いや, すみません.  実は私, 待つのは嫌いじゃないので何時間でも待てます.  ハハハ, あの, 決して文句を言っているわけじゃないので, 気にしないでください.”と弁明した. 
+そのため周りのFighterたちは, 冷や汗をかきながら, 目の前のInspectorに早く謝れとCocoricoに目で合図した.  もちろんCocoricoも自分が今置かれている状況をすぐに察知したので, 唾をゴクリとのみ込んだうえで, “あぁ, いや, すみません.  実は私, 待つのは嫌いじゃないので何時間でも待てます.  ハハハ, あの, 決して文句を言っているわけじゃないので, 気にしないでください.”と弁明した. 
 
 そして, すぐさま手渡されたものを両手で抱え, “さっ, 次, Leader Keiko様, どうぞ, どうぞ.”と必死の笑顔を作って自分が立っていた場所を彼女に明け渡し, そそくさと部屋から出て行った. 
 
 次に誰にWeaponsを渡すかはCocoricoが決めるわけではなく, Akioの横に並べられているWeaponsが誰のものかによって決まるのだが, たまたま次はKeikoだったので, Akioは, “Leader Keikoさん.”と彼女の名前を呼んだ. 
 
-するとKeikoは瞬時に温和な顔に変わり, “はい.”とかわいらしく返事をしたうえで, “あの, 今回, 私, spearを新調したんですけど, その..., えっと, Equipmentのデータがおかしくなったって聞いたんですけど, それは, その, 私のデータが合っていなかったんでしょうか?”と, いまひとつ何を聞きたいのかよく分からない質問をもじもじしながらAkioに投げかけた.  周りのFighterたちも, うちのLeaderはEISの人に何を聞こうとしているのか首を傾げた. 
+するとKeikoは瞬時に温和な顔に変わり, “はい.”とかわいらしく返事をしたうえで, “あの, 今回, 私, spearを新調したんですけど, その..., えっと, Equipmentのデータがおかしくなったって聞いたんですけど, それは, その, 私のデータが合っていなかったんでしょうか?”と, いまひとつ何を聞きたいのかよく分からない質問をもじもじしながらAkioに投げかけた.  周りのFighterたちも, うちのLeaderはInspectorに何を聞こうとしているのか首を傾げた. 
 
 “た, 確かに, Leader Keikoさんのデータも改ざんされていましたけど..., でも, Keikoさんがspearを, 新調したのは, べ, 別に, 何の関係もありませんので..., ご安心ください.”
 
-Akioは, 異常な脈拍の上昇を感じながら, 平静を装って, EISの人らしく冷静に答えた.  それは多くのFighterたちにとっても予想の範囲内での回答であるが, うるんだ目でAkioの顔を時々ちらちら見ながら聞いていたKeikoは, “そ, そうですか.  良かったです.  ありがとうございます.”と言って歯を見せて笑顔を見せた. 
+Akioは, 異常な脈拍の上昇を感じながら, 平静を装って, Inspectorらしく冷静に答えた.  それは多くのFighterたちにとっても予想の範囲内での回答であるが, うるんだ目でAkioの顔を時々ちらちら見ながら聞いていたKeikoは, “そ, そうですか.  良かったです.  ありがとうございます.”と言って歯を見せて笑顔を見せた. 
 
 そして, さらに何か質問をしようとしたが, それは思い留まって, spear, sword, daggerの3本セットを受け取って, その場から引き下がった. 
 
@@ -330,7 +330,7 @@ Umpireは, 反則行為を見つけた場合や, 反則ではないが救護が�
 
 反則と判断されたFighterは速やかにbattle areaの外に出て, その時点で再びumpireが笛を吹き, 無反応状態を解除する信号を出して, 試合を再開させる.  その再開までの間, つまり試合を停止している間, 各FighterはEquipmentを下ろし, 自分のいるところから動かず, 再開の笛が吹かれるまで止まっていなければならない. 
 
-反則をしたFighterは, battle areaの外を通って自陣のend-lineまで戻り, そこにEquipmentのinspectorが走り寄ってきて, HPの書き込み端末でそのFighterからHPを5点引き抜き, その後, 再びbattle areaの中に戻っていく. 
+反則をしたFighterは, battle areaの外を通って自陣のend-lineまで戻る.  そしてそこにInspectorが走り寄ってきて, HPの書き込み端末でそのFighterからHPを5点引き抜き, その後, Fighterは再びbattle areaの中に戻っていく. 
 
 “Medic!”
 
@@ -352,7 +352,7 @@ Chammeiは, この時すでに相手方の陣の深くまで攻め込んでい�
 
 *“悔しい...  Bow Fighter squadの攻撃はKeikoさんには通じなかった.  まさか馬に飛び移ってくるなんて思っていなかった.  あの時, 私が反則をとられてむしろ良かったぐらい.  あと10秒ぐらいKeikoさんにしがみつかれてたら, 私はどうすることもできずにやられていただろう.”*
 
-Chammeiは, end-lineに戻り, EquipmentのinspectorにHPの書き込み端末をTorsoに当てられ5点を差し引かれた.  そして, mech-horseに乗った彼女は, 再びend-lineをまたいでbattle areaに入った時に, ふと気づいた. 
+Chammeiは, end-lineに戻り, InspectorにHPの書き込み端末をTorsoに当てられ5点を差し引かれた.  そして, mech-horseに乗った彼女は, 再びend-lineをまたいでbattle areaに入った時に, ふと気づいた. 
 
 *“あるいは..., 私が手綱を引いた時, Keikoさんの右腕が案外さっと離れた気がする...  もしかしたらここまですべてKeikoさんのシナリオどおりなのかしら.”*
 
@@ -566,7 +566,7 @@ Keikoは, 右手でspearを持って相手を牽制しつつ, あまりかっこ
 
 “おおぉ!  出た!  ‘Sapphire Comet’だ!”
 
-Fieldのnear-sideの外側に並んで設置されていある各teamのloungeに挟まれる位置にあるEIS用の試合中の控え室で観戦していたYugoは目を見張り, 驚きの声を発した.  Arena内の観客も大いに興奮し立ち上がった. 
+Fieldのnear-sideの外側に並んで設置されている各teamのloungeに挟まれる位置にあるInspector用の試合中の控え室で観戦していたYugoは目を見張り, 驚きの声を発した.  Arena内の観客も大いに興奮し立ち上がった. 
 
 Fighter Keikoの愛称“Sapphire Comet”は, 彼女が, helmetの三日月のcrestを日の光で青白く光らせながら, 誰も追いつけない猛スピードでfield内の長い距離を走るその姿から来ている. 
 

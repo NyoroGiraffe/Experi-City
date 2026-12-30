@@ -14,7 +14,7 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Akio's EIS colleague Yugo — for dinner at a restaurant outside the city. Their conversation touches on Keiko's preparations for the coming threat, her brother Kagero's situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
+Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Yugo, Akio's fellow Inspector — for dinner at a restaurant outside the city. Their conversation touches on Keiko's preparations for the coming threat, her brother Kagero's situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
 
 <details>
 <summary>Detailed Summary</summary>
@@ -203,13 +203,13 @@ Keikoは目を見開いてLuiの顔をじっと見据えた. 
 
 “いや, そうじゃないですけど.”
 
-Keikoは, いまひとつ話に乗ってこないなと思いつつ, “でも, なんで, EISにいるんですか?”と聞いてみた. 
+Keikoは, いまひとつ話に乗ってこないなと思いつつ, “でも, なんで, Inspectorなんですか?”と聞いてみた. 
 
 “さぁ...  やつもKassenが大好きですからね.  不思議なやつです.  就職先はCastle Officeしかないって決めていましたから.”
 
-“そうなんですか.  いや, その..., EISの人って, どんな人がなるんやろうって思ったんで...”
+“そうなんですか.  いや, その..., Inspectorって, どんな人がなるんやろうって思ったんで...”
 
-Keikoの質問に対してLuiは少し考えたうえで, “そうですね.  基本的にEquipmentのinspectorはまじめで優秀な人間が選ばれます.”と答えた. 
+Keikoの質問に対してLuiは少し考えたうえで, “そうですね.  基本的にInspectorはまじめで優秀な人間が選ばれます.”と答えた. 
 
 “まず, 地味な仕事ですが確実にやる必要があります.  Equipmentが正しく扱われて正しく動くことはKassenがスポーツとして成り立つ一番肝心なことですので, Castle Officeは, Equipmentの信頼性を確保するのにかなり厳格に運用していますよね.  正直, あそこまで厳しくしなくてもいいんじゃないかって思いますけど...”
 
@@ -219,7 +219,7 @@ Keikoの質問に対してLuiは少し考えたうえで, “そうですね.  
 
 Luiは, Keikoが彼女なりにちゃんと本質を理解していると分かりうれしくなった.  話が全く通じない人ではないのだ. 
 
-“でも, 彼らの仕事は, 残念ながら, 自分の成果をアピールするような場面はありません.  できていて当たり前ですから.  それに業務上の理由で行動も制限されますし, まあ, 窮屈な環境で生きてますよね.  だから, まあ, 忍耐力というか, 何でしょうね, 自分なりの信念みたいなものを持っている人じゃないとできないだろうと思います.  EISに入るのを希望する人は少ないそうですが, 希望しても簡単には入れないそうです.”
+“でも, 彼らの仕事は, 残念ながら, 自分の成果をアピールするような場面はありません.  できていて当たり前ですから.  それに業務上の理由で行動も制限されますし, まあ, 窮屈な環境で生きてますよね.  だから, まあ, 忍耐力というか, 何でしょうね, 自分なりの信念みたいなものを持っている人じゃないとできないだろうと思います.  Inspectorを希望する人は少ないそうですが, 希望しても簡単には入れないそうです.”
 
 “そうですか...”
 

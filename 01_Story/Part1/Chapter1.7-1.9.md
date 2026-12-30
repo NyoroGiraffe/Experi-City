@@ -240,7 +240,7 @@ Keikoの隣に座っていたFalconが心配した.  彼としては, Keikoが�
 
 Keikoは, 自分があまり積極的に動いていないのは, けがのせいではなく, 計算どおりだからだと説明した. 
 
-First-halfとsecond-halfのいずれも, 最初のTeam Match, すなわちT1またはT3が終わった後, 次のT2またはT4が始まるまで, “intermission”と呼ばれる15分間の休憩時間が設けられているが, その間にFighterたちは, まずEquipmentが正常に動作しているかの簡易なチェックをEquipmentのinspectorから受け, HPを20点に戻すリセットをかけてもらう.  (これを“Equipment Reset”といい, 略して“ER”ともいう.)
+First-halfとsecond-halfのいずれも, 最初のTeam Match, すなわちT1またはT3が終わった後, 次のT2またはT4が始まるまで, “intermission”と呼ばれる15分間の休憩時間が設けられているが, その間にFighterたちは, まずEquipmentが正常に動作しているかの簡易なチェックをInspectorから受け, HPを20点に戻すリセットをかけてもらう.  (これを“Equipment Reset”といい, 略して“ER”ともいう.)
 
 そのうえで, loungeでしばらく体を休めて水分等を補給できるのだが, Representative Match (“Shoot-off”または“Singles Match”) はこの15分の間におこなわれる.  従って, それに出るFighter (Shoot-offは5人) は, Equipment Resetを真っ先に受けてすぐにfieldに出て, それが終わった後にやっと休憩ができるのである.
 
@@ -363,7 +363,7 @@ Sapphire Westの次の試合の対戦相手はChammeiがいるEmerald Northで�
 
 もう1人, KeikoのT3での華麗なバトルを見て, Chammeiと同じ感想を持ったのがAbilioだった. 
 
-すでに“Mech-giraffe”と呼ばれるロボット1機が次のSingles Matchの組み方と戦い方を説明するために, “center-circle” (center-lineとmiddle-lineの交点を中心にした半径5.5メートルの円) の線上に立っていたが, Abilioはbattle areaの外でまだEquipmentのinspectorからEquipment Resetを受けていた. 
+すでに“Mech-giraffe”と呼ばれるロボット1機が次のSingles Matchの組み方と戦い方を説明するために, “center-circle” (center-lineとmiddle-lineの交点を中心にした半径5.5メートルの円) の線上に立っていたが, Abilioはbattle areaの外でまだInspectorからEquipment Resetを受けていた. 
 
 Mech-giraffeは, mech-horseより首が長く, 頭の高さがおよそ3メートルある, 監視用ロボットで, Kassenの試合ではumpireを務めている.
 
@@ -677,9 +677,9 @@ Keikoは, 自分が知らない世の中のいろんなことを教えてくれ�
 
 それを聞いてKeikoは立ち止まって振り返り, “変なことしてへんやろね.”と兄をにらんだ. 
 
-“おい, うちを違法業者と一緒にすんなよ.  規格にはちゃんと従ってんで.  せやないと..., EISの人に怒られるやろが.  そやろ?”
+“おい, うちを違法業者と一緒にすんなよ.  規格にはちゃんと従ってんで.  せやないと..., Inspectorに怒られるやろが.  そやろ?”
 
-"EIS"の単語を聞いて思わずドキッとしたKeikoは,明らかに動揺していることが分かる表情になっていたものの, これ以上内心を悟られまいと, 慌ててまた背を向けて, “じゃぁいい.”とだけ言って部屋を出て行った.
+"Inspector"の単語を聞いて思わずドキッとしたKeikoは,明らかに動揺していることが分かる表情になっていたものの, これ以上内心を悟られまいと, 慌ててまた背を向けて, “じゃぁいい.”とだけ言って部屋を出て行った.
 
 ---
 [<- Previous](Chapter1.4-1.6.md) | [-> Next](Chapter1.10.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

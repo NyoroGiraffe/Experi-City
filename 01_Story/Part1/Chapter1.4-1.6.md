@@ -340,7 +340,7 @@ As the Spring Games begin, the chapter introduces the structure and rules of Kas
 
 <details>
 <summary>Detailed Summary</summary>
-The Spring Games open at Hanasaka Arena, and the chapter provides a detailed explanation of Kassen's structure: the four clubs, the two-round league format (with a final if each round has a different winner), the roles of Captains and Squad Leaders, and the Hit Point system that determines when a Fighter is defeated. EIS members are subject to a strict rule prohibiting any personal relationship with Fighters or others in the Kassen community, in order to ensure the integrity and impartiality of Equipment checks. 
+The Spring Games open at Hanasaka Arena, and the chapter provides a detailed explanation of Kassen's structure: the four clubs, the two-round league format (with a final if each round has a different winner), the roles of Captains and Squad Leaders, and the Hit Point system that determines when a Fighter is defeated. Inspectors are subject to a strict rule prohibiting any personal relationship with Fighters or others in the Kassen community, in order to ensure the integrity and impartiality of Equipment checks. 
 During a break, Akio lingers in front of Keiko's vertical flag, quietly acknowledging she was once his elementary school classmate and that being near her during Equipment checks causes him a distress he cannot fully explain. 
 Meanwhile, Akio, Yugo, and colleague Polina discuss two alarming developments: arson attacks on Castle grounds and the homes of four star Fighters, and a public statement issued in Kasga's name that may be inadvertently casting Rusty-believers as the culprits. Polina also raises a rumor — that Flora may be quietly deprioritizing citizens whose behavior diverges from Kasga's values, effectively using her as a moral compass. The chapter ends with Sapphire West announcing Keiko's return for the next match against Topaz South.
 </details>
@@ -353,7 +353,7 @@ Meanwhile, Akio, Yugo, and colleague Polina discuss two alarming developments: a
 
 Kassenのseason gamesは, Hanasaka Cityにある4つのclub, すなわち, “Garnet East”, “Topaz South”, “Sapphire West”, “Emerald North”によって実施されるが, 各clubに招集をかけるのは, Kassen communityのUnifierであるKasgaである. 
 
-彼女は形式的な存在であるが, 市内外のすべてのKassen clubの上に立つ存在であるため, 春と秋のseason gamesの開始にあたり, 自らの名で, 市内の各clubの最高責任者である“Club Manager” (略して“CM”とも呼ばれる.) に対し, Kassenの実施のために手勢を連れて城に参上するよう記した命令書を出すことになっている.  もちろん正確には城に来るのではなくKassenの試合をする競技場に来るべきであり, また詳細な連絡はCastle Officeの担当者から出されているが, やや古風な雰囲気を醸し出した命令書が正式なものとされている. 
+彼女は形式的な存在であるが, 市内外のすべてのKassen clubの上に立つ存在であるため, 春と秋のseason gamesの開始にあたり, 自らの名で, 市内の各clubの最高責任者である“Club Manager” (略して“CM”とも呼ばれる.) に対し, Kassenの実施のために手勢を連れて城に参上するよう記した命令書を出すことになっている.  もちろん正確には城に来るのではなくKassenの試合をする競技場に来るべきであり, また詳細な連絡はCastle Officeのスタッフから出されているが, やや古風な雰囲気を醸し出した命令書が正式なものとされている. 
 
 そのUnifierの命令に基づき, 市内の4つのclub teamが総当たり戦を2回, 約3週間余りの間に渡っておこなう. 
 
@@ -377,9 +377,9 @@ Donが所属する“Garnet East”, Keikoが所属する“Sapphire West”, �
 
 このHanasaka Arenaのfieldに, 初日はHanasakaの各clubから50人余り, 合計200人を超えるFighterたちが集結し, Kassen communityのUnifierであるKasgaも出席する中で開会式がおこなわれる. 
 
-そして, EIS (Equipment Inspection Section) に所属するinspectorのAkioやYugoたちは, 開会式では特にやるべき仕事はないが, その後から始まる第1試合からchampionを決めるfinal gameまでの間, 大忙しとなる. 
+そして, Equipment InspectorのAkioやYugoたちは, 開会式では特にやるべき仕事はないが, その後から始まる第1試合からchampionを決めるfinal gameまでの間, 大忙しとなる. 
 
-試合の当日, Equipmentのinspectorは, 試合開始の2時間前にclubから, Fighterたちが試合で使うEquipment一式を預かり, 規格外のものがないか, 不正に改造されていないかを, Arena内にある検査室でまとめて調べる.  問題がなければ試合の30分ほど前に引き渡し場に運び込み, そこで双方のFighterに引き渡す.  また試合中も, その進行に従って, Fighterたちが装着するEquipmentに異常が生じていないかチェックしたり, Kassenの規則に基づき様々な調整をおこなったりする. 
+試合の当日, Inspectorは, 試合開始の2時間前にclubから, Fighterたちが試合で使うEquipment一式を預かり, 規格外のものがないか, 不正に改造されていないかを, Arena内にある検査室でまとめて調べる.  問題がなければ試合の30分ほど前に引き渡し場に運び込み, そこで双方のFighterに引き渡す.  また試合中も, その進行に従って, Fighterたちが装着するEquipmentに異常が生じていないかチェックしたり, Kassenの規則に基づき様々な調整をおこなったりする. 
 
 EISには常勤のスタッフが7人いるが, この時期はとてもそれでは人手が足りないため, ほかのスタッフが応援についたりさらに臨時のスタッフが集められたりする.  ただ, Equipmentの検査の質と公平性を期すために, Equipmentに触れて検査をするのはあくまでEISのメンバーに限られ, EIS以外のスタッフは段取りよく検査できるよう準備や手配などをしているにすぎない. 
 
@@ -407,13 +407,13 @@ AkioがKeikoにうまく説明できない感情を抱いてしまう原因を�
 
 KAWAI AkimoriだったAkioが, 小学3年生の時に, ASAKURA Keiko (Hanasaka市民になる前のKeikoの旧名) が転校してきた.  家が近かったことから2人は時々一緒に遊ぶ仲になったが, 小学5年生のある出来事を境に疎遠になり, 6年生になる前に彼女はよそに転校したため, それ以後, 関わり合いがなくなった. 
 
-ところがKeikoがKassenのFighterになり, さらにその後AkioがCastle Officeのスタッフとして就職し, しかもEISに配属されたことから, ごく細い線ながらも, ただEquipmentを検査する側と検査される側という意味だけであるが, つながりが復活したのだ. 
+ところがKeikoがKassenのFighterになり, さらにその後AkioがCastle Officeのスタッフとして就職し, しかもEquipmentのInspectorになったことから, ごく細い線ながらも, ただEquipmentを検査する側と検査される側という意味だけであるが, つながりが復活したのだ. 
 
-Akioは, 自分が平凡なEquipmentのinspectorであるのに対し, Keikoが世界的に有名なFighterであることにひがみや劣等感を持っているわけではなかった. 
+Akioは, 自分が平凡なInspectorであるのに対し, Keikoが世界的に有名なFighterであることにひがみや劣等感を持っているわけではなかった. 
 
-そもそも同級生であったほうがおかしいと思えるくらい雲の上の存在になっているので, それは全く構わないのだが, EISに所属するAkioにとっては, 特定のFighterと何らかの関係があると思われないよう注意して行動する必要があり, 彼女のEquipmentを検査して手渡す時も, 何も意識せず淡々とやりたいのだが, 現実はそうはいかない.  意識していないと意識して振る舞わなければならない.  しかしそうした注意を継続するのは疲れるため意識の外に追い出したいが, どうしてもできなかった. 
+そもそも同級生であったほうがおかしいと思えるくらい雲の上の存在になっているので, それは全く構わないのだが, InspectorのAkioにとっては, 特定のFighterと何らかの関係があると思われないよう注意して行動する必要があり, 彼女のEquipmentを検査して手渡す時も, 何も意識せず淡々とやりたいのだが, 現実はそうはいかない.  意識していないと意識して振る舞わなければならない.  しかしそうした注意を継続するのは疲れるため意識の外に追い出したいが, どうしてもできなかった. 
 
-この厄介な状況にずっと身を置いている彼としては, もちろんEquipmentのinspectorをやめることで, そうした状態から脱出することはできる.  にもかかわらず, それもしなかった.  自分でも説明が難しいが, そうする気が起こらなかった.  やはり, Sapphire Cometは, 彼自身の固有の事情を抜きにしても, 純粋にかっこよく, Equipmentのinspectorであることで, fieldの近くで彼女が戦う姿を見ることができるというのは容易に捨てがたい特権であった. 
+この厄介な状況にずっと身を置いている彼としては, もちろんInspectorをやめることで, そうした状態から脱出することはできる.  にもかかわらず, それもしなかった.  自分でも説明が難しいが, そうする気が起こらなかった.  やはり, Sapphire Cometは, 彼自身の固有の事情を抜きにしても, 純粋にかっこいいのだ.  自分がInspectorであることで, fieldの近くで彼女が戦う姿を見ることができるというのは, 容易に捨てがたい特権であった. 
 
 そんな複雑な感情を抱いているAkioは, 少なくともfirst roundの間は彼女に会わずに済むという安堵と, 早く治してfieldに戻ってきてほしいという願望とが混在している状態で, このvertical flagを見つめていた. 
 
@@ -597,7 +597,7 @@ Nelioは, Topaz Southの練習場がある, “Verbena”という名の地区�
 KeikoとNelioは5年前 (4 E.E.) の春にそれぞれ入団した"Douki Peers"であり, 愚痴や悩み事混じりの雑談ができる間柄でもあるが, season gamesの期間中は, ほかのclubに所属する者との通信は禁止されている.  そのため, そのアイコンを押さずに, またどこか骨折しろと, 良からぬことを念じていた. 
 
 >補足: "Douki Peers"について
->Kassen communityでは, 所属するclubに関わらず, 同じシーズンに入団したFighterたちは"Douki Peers"と言われる.  彼らは同じ時にKassen communityに入ってきた者どうしとして, 独特の絆で結ばれていることが多い.
+>― Kassen communityでは, 所属するclubに関わらず, 同じシーズンに入団したFighterたちは"Douki Peers"と言われる.  彼らは同じ時にKassen communityに入ってきた者どうしとして, 独特の絆で結ばれていることが多い.
 
 Nelioが言う“倒す”とは, Kassenの試合では, バトルをこれ以上継続できない状態にするという意味で, 人類が実際にやってきた殺し合いのイメージを抜き取り, スポーツにしている重要な要素といえる. 
 
@@ -617,7 +617,7 @@ Outfitsは, 頭に乗せる“helmet”, 胴体を守る“torso protector” (�
 
 一方, Bow Fighterであれば, 自分のbowを使ってarrowを相手のTorsoやArm-guardに当てて減点させるか, swordやdaggerを使ってSpear Fighterと同様に減点させる. 
 
-Equipmentのinspectorは, この減点が正確に確実にされるように, 接触時に減点させる側のWeaponsと, 減点される側のOutfitsの両方がちゃんと動作しているかを, 試合の直前や最中に確認しているのである. 
+Equipment Inspectorは, この減点が正確に確実にされるように, 接触時に減点させる側のWeaponsと, 減点される側のOutfitsの両方がちゃんと動作しているかを, 試合の直前や最中に確認しているのである. 
 
 また彼らは, FighterのEquipmentが故障していないかどうかを点検するのみならず, 不正改造によって, 規格外の攻撃力や防御力をひそかに使うことのないよう取り締まっている.  Castle Officeが定める規格に従ったWeaponsは,人を殺傷することはできないはずであるのに, Kassenの試合中に, そうしたWeaponsで本当に相手を殺したり重傷を負わしたりするようなことが起きれば, Kassenの存続自体が危うくなるため, その検査には神経をとがらせている.
 

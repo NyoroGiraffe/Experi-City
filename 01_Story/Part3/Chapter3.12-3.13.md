@@ -15,11 +15,11 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-As the Autumn Games final match resumes after half-time, an emergency power reduction notice interrupts the arena — Hanasaka's policy AI Politis is under cyberattack. Despite the tension, the match continues. Near the entrance to the lounge, a careful exchange between EIS inspectors Yugo and Yoen, and an injured Falcon, reveals something about Keiko's state of mind. In second-half Team Match T3, Sapphire executes a brilliant coordinated play that turns the tide decisively.
+As the Autumn Games final match resumes after half-time, an emergency power reduction notice interrupts the arena — Hanasaka's policy AI Politis is under cyberattack. Despite the tension, the match continues. Near the entrance to the lounge, a careful exchange between Inspectors Yugo and Yoen, and an injured Falcon, reveals something about Keiko's state of mind. In second-half Team Match T3, Sapphire executes a brilliant coordinated play that turns the tide decisively.
 
 <details>
 <summary>Detailed Summary</summary>
-A city-wide emergency power reduction takes effect during half-time, as Politis faces an unprecedented data-tampering attack. The match continues with reduced arena lighting. Yugo and Yoen — two of only four EIS inspectors present — are asked by Falcon about the reduced staffing. Yugo and Yoen deflect with a gentle half-truth, telling him the absent members have minor colds and will surely be watching. The remark reaches Keiko; her expression softens visibly, and she seems to shed the emotional weight she has carried all match.
+A city-wide emergency power reduction takes effect during half-time, as Politis faces an unprecedented data-tampering attack. The match continues with reduced arena lighting. Yugo and Yoen — two of only four Inspectors present — are asked by Falcon about the reduced staffing. Yugo and Yoen deflect with a gentle half-truth, telling him the absent members have minor colds and will surely be watching. The remark reaches Keiko; her expression softens visibly, and she seems to shed the emotional weight she has carried all match.
 In second-half Team Match T3, Captain Soa and Keiko execute a coordinated attack on Don, exploiting a bond that runs deeper than Kassen: years earlier, Soa and Don fought side by side in a brutal warzone, where Don's unit rescued a gravely wounded Soa from an attack she had predicted. That history makes Don instinctively reluctant to raise a weapon against her — a hesitation Soa calculates on deliberately. The combined assault fractures Garnet's defensive line, allowing Sapphire to push both Blocks past the first line. T3 ends with Garnet 2, Sapphire 4.
 </details>
 
@@ -119,11 +119,11 @@ Yugoは, KeikoのEquipmentに問題が残っていたのかと思って彼女に
 
 T2でCaptain Donに右の脇腹を強打され担架で運ばれた後, Arenaの医務室で診断を受けたFalconは, 鍛え抜かれた肉体のおかげか, 幸いにも骨が折れたり筋肉が断たれたりしたわけではなかった.  医師は痛み止めの処置をし, 患者に対して医務室で安静にすることを勧めたが, その患者は大事な試合だからloungeで見たいと強く希望し, 医師もそれを認めたのであった. 
 
-Yugoが, “はい.”と返事するや, Falconは, “あ, いや, 今日は, Sapphire側もGarnet側も, EISさん, 2人だけのようで, たいへんじゃないかなと思って...”と, YugoとYoenに気遣いの言葉をやや唐突に発した. 
+Yugoが, “はい.”と返事するや, Falconは, “あ, いや, 今日は, Sapphire側もGarnet側も, Inspectorの皆さん, 2人だけのようで, たいへんじゃないかなと思って...”と, YugoとYoenに気遣いの言葉をやや唐突に発した. 
 
-これに対しYoenは, 人数不足でEquipmentのinspectorとしてのサービスが行き届いていないことを遠回しに伝えているのかと思い, “申し訳ございません.  こんなことは初めてなんで, 皆さんにご迷惑をおかけしています.”と謝った. 
+これに対しYoenは, 人数不足でInspectorとしてのサービスが行き届いていないことを遠回しに伝えているのかと思い, “申し訳ございません.  こんなことは初めてなんで, 皆さんにご迷惑をおかけしています.”と謝った. 
 
-Falconは, 謝罪を求めていたわけでは全くなかったので慌てて, “いえいえ, 不満があるわけじゃなくて.”と, 左手を少し上げて敵意のないことを示したうえで, “ただ..., その...  EISさんの中で風邪でもはやっているのかなと思って...”と, Keikoが聞きたい情報を聞き出せないか探りを入れた. 
+Falconは, 謝罪を求めていたわけでは全くなかったので慌てて, “いえいえ, 不満があるわけじゃなくて.”と, 左手を少し上げて敵意のないことを示したうえで, “ただ..., その...  風邪でもはやっているのかなと思って...”と, Keikoが聞きたい情報を聞き出せないか探りを入れた. 
 
 YugoもYoenも, 先ほどからじっとこちらを見て我々の会話を一言も漏らさずに聞こうとしているKeikoの代わりに, Falconが彼女の知りたいことを尋ねていると直感的に気づいたため, どう答えようか2人はそれぞれ一瞬ためらった.  そして, ここは先輩のYoenが答えた. 
 
@@ -133,7 +133,7 @@ Akioは風邪とはとても言えない状態であり, Altanもどのぐらい
 
 “そうですか.  お大事になさってください.”
 
-Falconは, 病気の2人のスタッフを気遣ったうえで, さらにFighterとEquipmentのinspectorとの間で越えてはいけないラインを意識しながら, “そのおふたりが少しでも元気になれるよう, いい試合をしたいと思います.”と言って, さわやかな笑顔を見せた. 
+Falconは, 病気の2人のスタッフを気遣ったうえで, さらにFighterとInspectorとの間で越えてはいけないラインを意識しながら, “そのおふたりが少しでも元気になれるよう, いい試合をしたいと思います.”と言って, さわやかな笑顔を見せた. 
 
 これに対しYugoは, “ありがとうございます.  我々はみんなKassenが大好きなんで, 病気の時でもきっと試合を見ていると思います.”と, 社交辞令として返答した.  もちろん, この会話の中にKeikoが我々から聞きたかったことを感じ取れるであろうと考えての発言だった. 
 
@@ -316,9 +316,9 @@ Chammeiは, 何とか話を長く引っ張ろうとするEmilioとの密談を�
 
 Kageroは, “Nemophila”の店内で従業員のみんなと一緒に, 壁に設置された大型スクリーンに試合の実況放送を映して応援していた. 
 
-*“Keikoさん.  Half-timeでEISの人から何を聞いたか知らないけど, どうやらそれでブーストがかかったようね.”*
+*“Keikoさん.  Half-timeでInspectorから何を聞いたか知らないけど, どうやらそれでブーストがかかったようね.”*
 
-Captain Soaは, half-time中にFalconとEISのスタッフ2人が話をしているところにKeikoもいたのをloungeから見えていた.  そしてT3では, Keikoの表情から硬さが取れて, 不気味さを誘う笑みを見せるようになったのも認識していた.  それゆえ, フフッとほくそ笑んだ.  ついにKeikoがDonを倒す瞬間がやってくる予感がしたのだ. 
+Captain Soaは, half-time中にFalconが2人のInspectorと話をしているところにKeikoもいたのをloungeから見えていた.  そしてT3では, Keikoの表情から硬さが取れて, 不気味さを誘う笑みを見せるようになったのも認識していた.  それゆえ, フフッとほくそ笑んだ.  ついにKeikoがDonを倒す瞬間がやってくる予感がしたのだ. 
 
 *“いける.  Keikoさん.  勝利の女神'Nike'はあなたにほほ笑む.”*
 
