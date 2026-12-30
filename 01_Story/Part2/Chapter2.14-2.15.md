@@ -249,18 +249,18 @@ Juliaはそう言っていなしたが, 妙に気になった. 
 
 ### Overview (Spoiler-Free)
 
-Akio runs into his former EIS colleague Jasca at a Citizen Cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio's unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
+Akio runs into his former colleague Jasca at a Citizen Cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio's unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
 
 <details>
 <summary>Detailed Summary</summary>
-Akio unexpectedly meets Jasca — a former EIS colleague now pursuing digital painting — at a Citizen Cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
+Akio unexpectedly meets Jasca — a former Inspector now pursuing digital painting — at a Citizen Cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
 Over dinner, Jasca draws out Akio's unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrest of a Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
 Akio shares the Black Stone's poem and its countdown to November 9th. Jasca responds seriously: Flora has likely already trapped the enemy AI in a labyrinth and intends to destroy it on that date. He suggests Akio, as the holder of the Black Stone, may be one of the conditions needed to trigger Flora's decisive move. His Nexus Unit silently receives an alert designating Akio and New Moon in the Dark as protected subjects.
 </details>
 
 ### Scene 2.15.1: 
 
-8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Hydrangea Stationの近くにある“Citizen Cafeteria”にプラプラ歩いて向かった. 
+8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Hydrangea Stationの近くにある“Citizen Cafeteria” (略して"Citi-Cafe"と呼ばれることが多い) にプラプラ歩いて向かった. 
 
 市民権を有するすべての者に所定の“Experi-Coins”を毎月付与するUniversal Basic Income (UBI) によって, Hanasaka市民は最低限の所得は保障されてはいるが, それが直ちに衣食住に困らず健康的な生活を営めることを意味するかと言えば必ずしもそうではない.  得られた所得で不健康なものばかりを食べる人や, 自分の好きなことばかりにその所得を使って衣食住に十分に回さない人もいるからだ. 
 
@@ -280,15 +280,18 @@ AkioがCitizen CafeteriaのHydrangea店の入口から中に入ろうとした�
 
 “あぁ, 今は定職についていないけど, 自分のやりたいことをして過ごしてるよ.”
 
-Hanasakaにおいては, 定常的に何らかの職やお金を得ていないことは, 好ましからざる状態ではない.  UBIがある以上, 無職であっても生活に困ることはないからだ.  市外と比べて段違いに機械化が進んでいる市内では, 定職のある人の数は全人口の3分の1に満たず, 無職の人や散発的に仕事をする人に対して何らの偏見も侮蔑もない. 
+Hanasakaにおいては, 定常的に何らかの職やお金を得ていないことは, 好ましからざる状態ではない.  UBIがある以上, 無職であっても生活に困ることはないからだ.  市外と比べて段違いに機械化が進んでいる市内では, 定職のある人, すなわち継続的に同じ仕事についている人の数は全人口の3分の1に満たず, 無職の人や散発的に仕事をする人に対して何らの偏見も侮蔑もない. 
 
-しかしながら,無職であっても普通に生きていけるがゆえに, 市外の人たちから, Hanasakaの人たちは甘やかされただらしないという印象を持たれ, 羨望が混ざった軽蔑の態度で接せられることが少なくなく, Hanasaka市民が市外に出ると, 恐喝されたり暴力を振るわれたりすることもあった.  そうした市外の人の目を気にして働いている人もいるが, Jascaは全く気にしないタイプであった. 
+しかしながら,無職であっても普通に生きていけるがゆえに, 市外の人たちから, Hanasakaの人たちは甘やかされただらしないという印象を持たれ, 羨望が混ざった軽蔑の態度で接せられることが少なくなかった.  そして彼らが市外に出ると時として, 恐喝されたり暴力を振るわれたりすることもあった.  それゆえ, そうした市外の人の目を気にして働いている人もいるが, Jascaは全く気にしないタイプであった. 
 
 “こ, こんなところでお会いするのって, 奇遇ですね.”
 
 “そうだね.  この近くの‘Canal Zone’で絵を描いていたんだ.”
 
-東のほうにある山地から伸びてきた複数の水路が結合しMinerva Riverに流れ込もうとするその地帯を, Hanasaka市民は“Canal Zone”と呼び, その辺りはアジサイや柳の木などがたくさん植えられ, 東洋風の庭園となっていた.  緑豊かで落ち着きを感じさせるそこは, 絵を描く趣味のある人が必ず訪れる場所であった.
+東のほうにある山地から伸びてきた複数の水路が結合しMinerva Riverに流れ込もうとするその地帯を, Hanasaka市民は“Canal Zone”と呼び, その辺りはアジサイや柳の木, カキツバタやセリなどの草花がたくさん植えられ, 東洋風の庭園となっていた.  緑豊かで落ち着きを感じさせるそこは, 絵を描く趣味のある人が必ず訪れる場所であった.
+
+> 補足: Canal Zoneの周辺について
+> ― この心が落ち着く環境は, その周りに, 医療, 介護, リハビリなどに関わる施設を多く集め, そうしたサービスを受ける人たちの精神面をもケアしている.  Experimental Citiesでは, 75歳以上の市民は, いくつかの例外を除き, 自分に合った介護や医療を受けながら暮らす市の施設に入って残りの生涯を過ごす.  そうした施設は景勝の地の近くに建てられ, それに関わる医療や福祉関係の施設も集まっている.
 
 2人は店内のロビーで, 備え付けられたモニターの画面に右手をかざして自分に埋め込まれているmicro-chipを読み取らせ, いくつかある選択肢から自分が食べたいものを選んで, 食堂の運営システムが指定する席のほうに向かった. 
 
@@ -332,7 +335,7 @@ Akioは, “そうなるかもしれませんけど...”と, 明らかに賛成
 
 昨年まで自分を指導してくれた先輩から謝られて, また自分の今の心情が顔に出ていたと思ったAkioは慌てて作り笑いをして, “あ, いえ, こちらこそすみません...”と謝った.  そして, つい何かを取り繕いたい心理が働いて, “あ, えっと, 私としては, き, 気になることもあって...”と, 自分が業務上の悩みを持っていることを口にしてしまい, “あ, でも, たとえJascaさんでも..., 外部のかたには言えませんが.”と言って急いでガードを張った. 
 
-“心配するな.  EISの君には厳しい守秘義務があることは分かってるし, こちらから詮索することはないよ.  まあでも元同僚の悩みに先輩として何らかの手助けをするために, 私が, Akioさんが何に悩んでいそうか勝手に想像して, それを話すのは構わないだろう?”
+“心配するな.  Inspectorの君には厳しい守秘義務があることは分かってるし, こちらから詮索することはないよ.  まあでも元同僚の悩みに先輩として何らかの手助けをするために, 私が, Akioさんが何に悩んでいそうか勝手に想像して, それを話すのは構わないだろう?”
 
 占い師のようなことを言うなぁと思いながらAkioは, “えぇ, まあ, それは...”と拒否はしなかった. 
 

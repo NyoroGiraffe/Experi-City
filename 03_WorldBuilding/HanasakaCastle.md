@@ -123,7 +123,7 @@ Here are the four Directors and their roles:
 
 ### **Equipment Inspection Section (EIS)**:
 
-Formally known as the "Equipment Inspection Section," this is one section within the Castle Office. Its primary roles include inspecting whether the **Equipment** used by Kassen Fighters during Kassen games is functioning correctly, as well as rewriting the HP recorded on Outfits according to the progression of the games.
+Formally known as the "Equipment Inspection Section," this is one section within the Castle Office. Its primary roles include inspecting whether the **Equipment** used by Kassen Fighters during Kassen games is functioning correctly, as well as rewriting the HP recorded on Outfits according to the progression of the games. Its members are formally called **Equipment Inspectors**, but most people, including Fighters, simply call them **Inspectors**.
 #### **Members:**
 - **Julia**: Section Manager
 - **Akio** (until Chapter 3.19)

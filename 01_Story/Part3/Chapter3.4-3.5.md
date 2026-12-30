@@ -20,7 +20,7 @@ As the Autumn Games move into the second round, Keiko's performance has become a
 <details>
 <summary>Detailed Summary</summary>
 After the first round, Garnet East leads with three wins, followed by Sapphire West with two, Topaz South with one, and Emerald North with zero. Each win now grants a club defensive rights over a zone within Hanasaka Castle's perimeter.
-Keiko's squadmates Falcon and Makena have noticed a pattern: on days when Castle Office staffer Akio is not assigned to the Sapphire side of the Equipment inspection counter, Keiko becomes subdued. 
+Keiko's squadmates Falcon and Makena have noticed a pattern: on days when Inspector Akio is not assigned to the Sapphire side of the Equipment inspection counter, Keiko becomes subdued. 
 In a flashback, Keiko recalls the defining moment that made her a Fighter: in elementary school, she was held down by four boys in a fight behind the school, and got free only because Akio stepped in and took the blows for her. That humiliation and gratitude have powered her career ever since.
 In the second round's opening match against Topaz South, Keiko deliberately conserves energy during the Team Match to prepare for a Singles duel against Topaz Vice-Captain Emilio, the "Elegant Lightning." When Emilio formally challenges her mid-game, she stuns the arena by refusing the duel outright — a rare and bold move — choosing to execute her squad's tactical plan first.
 </details>
@@ -79,9 +79,9 @@ Second roundの初戦, Sapphire WestとTopaz Southとの試合は, 2対2の引�
 
 Makenaは, Falconほど意識していなかったが, 思い返してみるとFalconの言うとおり, 試合開始30分前のEquipmentの装着エリアで, あの男がSapphire側のWeaponsの受け渡しカウンターに現れなかったことを認めた. 
 
-FalconとMakenaは, Cocoricoと合わせてこれまでLeader Keikoを補佐し, squadの一員としてKeikoとともに行動している時間が長いこともあり, Equipmentのinspectorの中のある男がWeaponsの返却時にSapphire側を担当するかどうかで, 自分たちのLeaderの機嫌が違うという法則に気づき始めていた. 
+FalconとMakenaは, Cocoricoと合わせてこれまでLeader Keikoを補佐し, squadの一員としてKeikoとともに行動している時間が長いこともあり, EquipmentのInspectorの中のある男がWeaponsの返却時にSapphire側を担当するかどうかで, 自分たちのLeaderの機嫌が違うという法則に気づき始めていた. 
 
-EIS (Equipment Inspection Section) のメンバーがFighterたちから検査のために預かっていたEquipmentを返却する時は, Juliaを除いた6人を半分に割ってどちらかのteamを担当するが, どちらに行くかは不正防止の観点から, 直前にくじ引きで決めることになっている.  従って, あるinspectorがSapphire West側に来るかどうかの確率は長期的に見れば2分の1だが, 短い期間で見れば, 連続して来ないこともあり得る. 
+InspectorがFighterたちから検査のために預かっていたEquipmentを返却する時は, Juliaを除いた6人を半分に割ってどちらかのteamを担当するが, どちらに行くかは不正防止の観点から, 直前にくじ引きで決めることになっている.  従って, あるInspectorがSapphire West側に来るかどうかの確率は長期的に見れば2分の1だが, 短い期間で見れば, 連続して来ないこともあり得る. 
 
 “確か, Akioとかいう名前ですよね...”
 
@@ -256,7 +256,7 @@ Emilioのspearが折れたことでumpireが時間を止めて, Emilioが新し�
 
 “同意見だ.”
 
-Emilioも不愛想に答えた.  Umpireも了解して, Topaz側のEquipmentのinspectorに新しいspearを持って来させ, またSapphire側のinspectorに, 一応Keikoのspearにも異常がないかを簡易的に調べるために来させた. 
+Emilioも不愛想に答えた.  Umpireも了解して, Topaz側のInspectorに新しいspearを持って来させ, またSapphire側のInspectorに, 一応Keikoのspearにも異常がないかを簡易的に調べるために来させた. 
 
 *“こいつ, 叩いても何の得点にもならない肩をわざと叩いたな...  規則上, グレーなことをやりやがって...”*
 
@@ -276,7 +276,7 @@ Emilioが即座に抗議するとKeikoは, “私はspearに任せただけで�
 
 Keikoのふてぶてしい態度はEmilioの闘志に火をつけた. 
 
-そこに, Emilioのために, fieldの西側にあるEISのメンバーが控えている部屋から1人のinspectorが新しいspearを持ってきた. 
+そこに, Emilioのために, fieldの西側にある, Inspectorが控えている部屋から1人の男が新しいspearを持ってきた. 
 
 *“Akiくん...”*
 
@@ -284,7 +284,7 @@ Keikoは一瞬目を大きく見開いたが, 表情を悟られまいとうつ�
 
 “Vice-captain Emilio.  新しいspearです.  壊れたものをお渡しください.”
 
-そのinspectorは事務的な態度でEmilioとの間でspearを授受してすぐに立ち去った. 
+そのInspectorは事務的な態度でEmilioとの間でspearを授受してすぐに立ち去った. 
 
 一方, Keikoの“Four Star Spear”については, 今日のSapphire側の検査を担当していたMatildaが来て簡易的なチェックをし, その結果, 異常は見つからなかったため, Keikoはそのまま使うことになった.  彼女の使い方が荒すぎて折れまくるため, workshop “Nemophila”の職人たちが軽くて丈夫な繊維でshaftを巻いて保護していたのだ. 
 
@@ -312,7 +312,7 @@ EmilioがKeikoとなんとなく円を描きながら美しく舞い, 幻想的�
 
 *“見事な変身ぶりね, Keikoさん...  どうやらあの男の子があなたのスーパー・ブースターなのは本当のようね...”*
 
-Loungeに設置されている大型スクリーンでKeikoとEmilioの戦いの様子を見ていたCaptain Soaは, Topaz側のEISの担当者がEmilioに新しいspearを渡しに行った後から, Keikoの戦い方がレベルアップしたように見えた. 
+Loungeに設置されている大型スクリーンでKeikoとEmilioの戦いの様子を見ていたCaptain Soaは, この試合でTopaz側を担当するInspectorがEmilioに新しいspearを渡しに行った後から, Keikoの戦い方がレベルアップしたように見えた. 
 
 *“Keikoさんがなぜあの男の子を意識しているのか知らないけど, 今日の試合を通じて, 今の3分間が最も気持ちが乗っている.  無駄に力を使わず, 一瞬の隙に全力をぶつける彼女本来の戦い方だ.  Keikoさん, もしかしてあの男の子を...  いやいやそれは考えすぎだ...  彼女がそこまで考えられるとは思えない.”*
 
@@ -414,7 +414,7 @@ Galpagoも, Keikoの性格上, この告白はきつかっただろうと推し�
 
 Keikoは再び黙り込んだ.  そしてその沈黙時間は10秒に及んだ. 
 
-*“まさか, Keikoさん.  Fighter Emilioのspearを破壊したのは, EISのあの男の子を呼ぶためだったの?  もしそんなことがバレたら, Fighterとしてのキャリアに致命傷となるのよ...”*
+*“まさか, Keikoさん.  Fighter Emilioのspearを破壊したのは, Inspectorのあの男の子を呼ぶためだったの?  もしそんなことがバレたら, Fighterとしてのキャリアに致命傷となるのよ...”*
 
 Captain Soaは, 試合中は一旦否定した考えを再び呼び起こした. 
 

@@ -274,7 +274,7 @@ In Kassen, **human umpires do not exist** because the people of Hanasaka believe
 
 • **Mech-dragonflies:** Sixteen small flying robots hover about 5 meters above the battle area, monitoring the Fighters' actions from an aerial perspective to provide complete coverage.
 
-**How they officiating:** When a foul is detected or an injury occurs, the umpire emits a **whistle sound** and wirelessly sends a signal that **deactivates all Equipment** on the field, bringing the match to an immediate halt. The umpire then identifies the offender, who must leave the battle area and return to their end-line to have **5 HP deducted** by an EIS inspector.
+**How they officiate:** When a foul is detected or an injury occurs, the umpire emits a **whistle sound** and wirelessly sends a signal that **deactivates all Equipment** on the field, bringing the match to an immediate halt. The umpire then identifies the offender, who must leave the battle area and return to their end-line to have **5 HP deducted** by an Equipment Inspector.
 
 ### **Prohibited Actions (Fouls)**:
 Fighters must adhere to strict rules of conduct. The following behaviors are considered fouls:
@@ -455,11 +455,11 @@ The members from each club are as follows:
 
 The Kassen community maintains strict codes of conduct to ensure the fairness, safety, and integrity of the sport.
 
-### 1. Restrictions on EIS Personnel and Fighters
+### 1. Restrictions on Inspectors and Fighters
 
-- Prohibition of Private Interaction: Members of the Equipment Inspection Section (EIS) are strictly forbidden from having private or personal relationships with Kassen Fighters, club staff, or equipment-related businesses.
+- Prohibition of Private Interaction: Equipment Inspectors, who belong to the Equipment Inspection Section (EIS), are strictly forbidden from having private or personal relationships with Kassen Fighters, club staff, or equipment-related businesses.
 - Ensuring Impartiality: This rule is designed to prevent collusion or unauthorized equipment modifications that could compromise competitive fairness or the safety of the non-lethal weapons used.
-- Public Conduct: EIS members must avoid even the appearance of a close relationship, such as speaking familiarly in public, to maintain their status as impartial inspectors.
+- Public Conduct: Inspectors must avoid even the appearance of a close relationship, such as speaking familiarly in public, to protect their impartiality.
 
 ### 2. Reporting of Expensive Gifts
 

@@ -345,7 +345,7 @@ In the aftermath of Kasga's rally speech, Castle Office seizes the momentum to a
 <summary>Detailed Summary</summary>
 Kasga's rally speech reshapes Hanasaka's political landscape almost overnight: the Pro-Mayor Faction collapses and critics fall silent. 
 Castle Office capitalizes on the momentum by announcing major changes to Kassen. Season games will now determine which clubs control Defense Areas around Hanasaka Castle, with the champion club earning the right to guard the Main Keep Area under Kasga's direct command. A new outdoor Grand Prix — held inside the castle grounds, with Fighters battling combat robots — will determine the Apex Fighter, who receives a lethal "Diamond Sword" from Kasga and serves as her personal guard. 
-EIS members are unsettled: the outdoor format disrupts their inspection procedures, and its AR-based scoring suggests their traditional role may eventually become obsolete. Meanwhile, Akio notices that "New Moon in the Dark" reappeared after the Keep attack — but now claims to have only 108 days left to live, pointing to November 9th, the Grand Prix date. Akio suspects the stone may be predicting an attempt on Kasga's life that day, and quietly asks Julia to arrange another meeting with Mogla.
+The Inspectors are unsettled: the outdoor format disrupts their inspection procedures, and its AR-based scoring suggests their traditional role may eventually become obsolete. Meanwhile, Akio notices that "New Moon in the Dark" reappeared after the Keep attack — but now claims to have only 108 days left to live, pointing to November 9th, the Grand Prix date. Akio suspects the stone may be predicting an attempt on Kasga's life that day, and quietly asks Julia to arrange another meeting with Mogla.
 </details>
 
 ### Scene 2.12.1: 
@@ -435,7 +435,7 @@ Season gamesでfirst roundとsecond roundとあるうち, firstのほうは“tr
 
 ### Scene 2.12.3: 
 
-一方, このアップグレイドに非常に困惑している人たちもいた.  それは, Kassenの運営の最も根幹に関わっているEquipment Inspection Section (EIS) のメンバーだった. 
+一方, このアップグレイドに非常に困惑している人たちもいた.  それは, Kassenの運営の最も根幹に関わっているEquipmentを検査するEISのメンバーだった. 
 
 “これってまさか, Directorたちが現場の意見を聞かずにノリで決めたんじゃないでしょうね.  機械じゃなくて, 人間が決めたことなら, 従えないです.  元々このGrand Prixの話って来年の春からやる予定だったのに, いきなり前倒しにされても間に合わないですよ.”
 
@@ -479,11 +479,11 @@ Yoenがルールやマニュアルにこだわることにも理由があるこ�
 
 それに対しJuliaは, “その点は大丈夫ですよ.  今までのようなWeaponsとOutfitsを実際に接触させるようなことはせずに, Fighterたちがsmart gogglesを付けてAR viewの中でWeaponsとOutfitsが一定の至近距離に近づければ接触したとみなすことにする予定です.  つまり, ARのソフトがリアルタイムに視覚情報を基に処理しますから, 物理的なEquipmentは, そうね..., Torsoに付いているビーコンと赤色灯が生きていれば個々のFighterの特定と戦闘継続性は識別できるからそれで十分.  あとの機能は殺してしまってもいいんです.”と無感情に説明した. 
 
-この発言はEISのメンバーにとっては衝撃的だった.  HPの減らし合いがすべてソフトウェアで処理され, しかもJuliaが言う, Fighterたちの特定と戦闘継続性もほかの手段で確認できるのであれば, Equipmentが電気的に壊れても, 磁気が異常であっても, 試合の進行には影響はなく, Equipmentは古来からの使い方で使うだけで, EISの仕事はなくなる.  もちろんそのソフトウェアが正確に処理するよう改良を重ねていく必要はあるが, それはプログラマーたちの仕事であって, EISの人たちができることではない. 
+この発言はEISのメンバーにとっては衝撃的だった.  HPの減らし合いがすべてソフトウェアで処理され, しかもJuliaが言う, Fighterたちの特定と戦闘継続性もほかの手段で確認できるのであれば, Equipmentが電気的に壊れても, 磁気が異常であっても, 試合の進行には影響はなく, Equipmentは古来からの使い方で使うだけで, Inspectorの仕事はなくなる.  もちろんそのソフトウェアが正確に処理するよう改良を重ねていく必要はあるが, それはプログラマーたちの仕事であって, EISの人たちができることではない. 
 
 “Juliaさん, いきなりの死刑宣言はやめてくださいよ.”
 
-Resilinが嘆くと, Yoenが, “そうですよ.  EISが用済みになるだけじゃなくて, これってKassenが仮想現実のゲームになって, Kassenの雰囲気を変えることになるじゃないですか.  小説とかだったら, 途中でいきなり世界観が変わって, 何この話って思われて本を閉じられるパターンですよ.  レビュー欄にも酷評されますよ.”と言って大いに失望した. 
+Resilinが嘆くと, Yoenが, “そうですよ.  Inspectorが用済みになるだけじゃなくて, これってKassenが仮想現実のゲームになって, Kassenの雰囲気を変えることになるじゃないですか.  小説とかだったら, 途中でいきなり世界観が変わって, 何この話って思われて本を閉じられるパターンですよ.  レビュー欄にも酷評されますよ.”と言って大いに失望した. 
 
 “みんな, 心配しないで.  あくまで新しく導入されるGrand Prixだけ, そういう新しい方法でやってみるだけです.  Arena gamesは従来どおりですから.”
 

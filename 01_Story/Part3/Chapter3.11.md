@@ -20,7 +20,7 @@ November 4th brings the final match of the Autumn Kassen Games: Sapphire West ve
 <summary>Detailed Summary</summary>
 The Autumn Games' final match pits Sapphire West against Garnet East, with the winner claiming the championship and the coveted Main Keep Area defense rights. For Keiko, defeating Captain Don is a personal milestone: she sees it as the minimum requirement to be recognized as Kasga's true protector. Don, for his part, has privately resolved to retire once Keiko beats him — a quiet act of respect for her brother Kagero, whom he accidentally injured years ago.
 In the first half, Garnet newcomers Ares and Fei each try to make their mark against Keiko and are dispatched swiftly. Garnet's FAS leaders Harimou, Buaya, and Saza push hard, and Keiko executes a bold counterstrategy to neutralize each in turn — though not without cost. In Team Match T2, Don himself charges the front line, and his devastating power puts Vice-Leader Falcon out of action with a severe strike to the ribs. Despite the blow, Sapphire holds on, and the half ends at 2–2.
-Throughout the match, Keiko is visibly subdued — Akio, whose presence has always sharpened her performance, is absent from the Equipment inspection team, and she quietly notices.
+Throughout the match, Keiko is visibly subdued — Akio, whose presence has always sharpened her performance, is not among the Inspectors on duty, and she quietly notices.
 </details>
 
 ### Scene 3.11.1: 
@@ -29,7 +29,7 @@ Throughout the match, Keiko is visibly subdued — Akio, whose presence has alwa
 
 Sapphire WestのVice-Leader Falconは, FAS (Flag Attacker Squad) の一員として, M2-point (Middle-lineとsecond-lineの交点) についたLeader Keikoの右後方に控えて, 自らのボスの精神状態を心配した. 
 
-ここしばらくずっと, 意図的に避けられているのではないかと思えるほど, Akioと名乗るEquipmentのinspectorがSapphire側の担当につかず, この大事な最終戦でもついに彼はこちらには来なかった.  そのハズレの連続にさすがにKeikoの心もへこんでいるのか, 試合が始まる前に一言二言, 雑談を交わしても良さそうなloungeで, 彼女は機嫌が悪いというより, 何か物思いにふけているような表情を見せていた. 
+ここしばらくずっと, 意図的に避けられているのではないかと思えるほど, Akioと名乗るInspectorがSapphire側の担当につかず, この大事な最終戦でもついに彼はこちらには来なかった.  そのハズレの連続にさすがにKeikoの心もへこんでいるのか, 試合が始まる前に一言二言, 雑談を交わしても良さそうなloungeで, 彼女は機嫌が悪いというより, 何か物思いにふけているような表情を見せていた. 
 
 そのためFalconは意を決し, 左前方3メートルほどにいるKeikoに大きな声で呼びかけて駆け寄り, “Keikoさんには, 絶対, Donさんを倒してほしいんで, 今日は自分を好きなように使ってください.  自分はボロボロになりますから.”と頼んでみた. 
 
@@ -277,13 +277,13 @@ Loungeに戻ってきたBow FighterたちをKeikoもねぎらった.  しかし
 
 “どんなことですか?”
 
-“あ, いや..., 今日, EISの人, えらい少ないんやなって.  ウチらのほう2人だけやったけど, あっちのほうも2人だけっぽいから.”
+“あ, いや..., 今日, Inspectorの皆さん, えらい少ないんやなって.  ウチらのほう2人だけやったけど, あっちのほうも2人だけっぽいから.”
 
-KeikoもFalconも, EIS  (Equipment Inspection Section) は6人のメンバーとマネージャー1人からなる組織であることは知っていた.  通常は, メンバーが3人ずつに分かれて各teamにつき, EISのマネージャーは普段は検査をせず, メンバーの誰かが病気などで休んだ場合は代わりを務めていた. 
+KeikoもFalconも, Castle OfficeのInspectorが合計7人いることは知っていた.  通常は, メンバーが3人ずつに分かれて各teamにつき, Inspectorたちのリーダーは普段は検査をせず, メンバーの誰かが病気などで休んだ場合は代わりを務めていることも理解していた. 
 
-ところが今日は, Sapphire側を担当するEquipmentのinspectorは2人だけだった.  そのため試合前のEquipmentの装着プロセスも, 試合中のEquipment Resetの作業もいつも以上に時間がかかっていた. 
+ところが今日は, Sapphire側を担当するInspectorは2人だけだった.  そのため試合前のEquipmentの装着プロセスも, 試合中のEquipment Resetの作業もいつも以上に時間がかかっていた. 
 
-さらにKeikoは, 今日の試合の進行過程で, Garnet側についているinspectorも2人しかいないことに気づいた.  ということは, 7人いるEISのメンバーのうち3人もいないことになり, こんなことは今までになかったことを, loungeの床に視線を落としながらFalconに話した. 
+さらにKeikoは, 今日の試合の進行過程で, Garnet側についているInspectorも2人しかいないことに気づいた.  ということは, 7人いるInspectorのうち3人もいないことになり, こんなことは今までになかったことを, loungeの床に視線を落としながらFalconに話した. 
 
 “なるほど, そう言われると向こうにも2人しかいなかったですね...  つまり..., マネージャーの女性と, いかつくて無口な感じの男性と, ちょっとぼーっとした感じの男性がいないってことですよね.”
 
@@ -293,7 +293,7 @@ KeikoもFalconも, EIS  (Equipment Inspection Section) は6人のメンバー�
 
 “心配なんですね.”
 
-いつもの快活さがなくうつむいたままのKeikoの気持ちをFalconが推し量ると, Keikoは, “ウチらが試合できるんは, EISの人のおかげやねんで.”と理屈を言って, 心配して何が悪いという態度を示した. 
+いつもの快活さがなくうつむいたままのKeikoの気持ちをFalconが推し量ると, Keikoは, “ウチらが試合できるんは, Inspectorのおかげやねんで.”と理屈を言って, 心配して何が悪いという態度を示した. 
 
 “ええ, もちろんです.  彼らなしに試合は成り立ちませんし, いつも丁寧にサポートしてくれてる彼らに我々はもっと気遣うべきかもしれませんね.”
 

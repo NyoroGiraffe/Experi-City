@@ -251,7 +251,7 @@ Akio finally arrives at Princess Tree Hall deep beneath Hanasaka Castle, where J
 <details>
 <summary>Detailed Summary</summary>
 Akio arrives at Princess Tree Hall at 7:20 a.m., greeted warmly but urgently by his EIS colleagues. Julia leads him into a private room where Directors Monica and Prisha are waiting. Following Julia's instructions, Akio holds the black stone and speaks the words he is given. The stone shatters, revealing a small black chip — Flora's embedded proxy. Akio inserts it into a specially prepared Shining Sword, and Flora's voice speaks directly to him for the first time, naming the completed weapon the "Shining Black Sapphire Booster" — a decisive weapon designed to destroy the enemy in a single strike.
-Flora instructs that Akio himself must hand the sword to Keiko, touch her hand, and speak a kind word. Monica immediately relieves Akio of his EIS inspector role to remove the professional barrier. Julia then gently explains that Keiko's win rate rises from sixty to ninety percent when Akio personally hands her weapons — and that Keiko's cryptic post-match press conference remarks about the rain were a message meant for him alone. Akio falls silent, then resolves to go.
+Flora instructs that Akio himself must hand the sword to Keiko, touch her hand, and speak a kind word. Monica immediately relieves Akio of his role as an Inspector to remove the professional barrier. Julia then gently explains that Keiko's win rate rises from sixty to ninety percent when Akio personally hands her weapons — and that Keiko's cryptic post-match press conference remarks about the rain were a message meant for him alone. Akio falls silent, then resolves to go.
 </details>
 
 ### Scene 3.19.1: 
@@ -352,13 +352,13 @@ Akioは, 昨日の朝, Harukiから, “‘Go towards the blue light.’とそ�
 
 そして, そうだとしたら, 自分が城内に入ってKeikoのもとに行き, 何かをしないといけないのだろうと想像した.  自分にとっては全く気乗りしないことであり, できればほかの人にやってほしいと思えることであるものの, 結局, 自分の意思は尊重されずに, それを強いられるのだろうとあきらめながら. 
 
-しかし今, Floraから, “あなたが彼女の手に触れて, そして一言でもいいので優しい言葉をかけて, このswordを渡してください”と, より具体的かつ彼にとってはハードルの高いことを言われて, 全身が震えて止まらなかった.  小学生の時にKeikoに情けない醜態を見せてしまって以来, もう二度と彼女の前でまともに会話することなどできないし, したくもないと思い続け, EISの規則のおかげで最小限の会話に留めることができていたのに, それを明らかに越える行為をいきなりするよう言われても, 自分の脳のみならず身体もついていけないのだ. 
+しかし今, Floraから, “あなたが彼女の手に触れて, そして一言でもいいので優しい言葉をかけて, このswordを渡してください”と, より具体的かつ彼にとってはハードルの高いことを言われて, 全身が震えて止まらなかった.  小学生の時にKeikoに情けない醜態を見せてしまって以来, もう二度と彼女の前でまともに会話することなどできないし, したくもないと思い続け, Inspectorに関する規則のおかげで最小限の会話に留めることができていたのに, それを明らかに越える行為をいきなりするよう言われても, 自分の脳のみならず身体もついていけないのだ. 
 
-“で, でも, 私はEISのメンバーなんで..., そんなこと...”
+“で, でも, 私はInspectorなんで..., そんなこと...”
 
-Akioは, そのような行為はEquipmentのinspectorとして厳に禁止されているからできないと訴えようとした.  あくまでEISに所属する者として, Fighter Keikoに何かをするのだと思っていた彼にとっては, 明らかに親しげな態度で接するようなことは職務規則に違反し, 直ちに解雇され得る危険なことだからだ. 
+Akioは, そのような行為はInspectorとして厳に禁止されているからできないと訴えようとした.  あくまでInspectorの身分のままで, Fighter Keikoに何かをするのだと思っていた彼にとっては, 明らかに親しげな態度で接するようなことは職務規則に違反し, 直ちに解雇され得る危険なことだからだ. 
 
-“Akioさん, 心配しなくていいですよ.  これは最高司令官のFloraからの指示です.  断ることはできません.  だから, 今ここで, あなたをEISのinspectorから解任します.”
+“Akioさん, 心配しなくていいですよ.  これは最高司令官のFloraからの指示です.  断ることはできません.  だから, 今ここで, AkioさんをEquipment Inspectorから解任します.”
 
 Castle Officeの人事の最高責任者であるMonicaがニコニコしながら, あっさりとAkioにかけられた呪縛を解いた. 
 
@@ -392,7 +392,7 @@ Monicaは, 何の意思表示もしていないAkioがこのクエストを受�
 
 2分後, Resilin, Matilda, Yoen, Yugoがこの会議室に入って来るや, Monicaは, “時間がないから皆さんに大事な話を手短かにお伝えします.  Akioさんは, Floraからの指名で, 今から, このShining SwordをSapphireのFighter Keikoに渡してきます.  これはほかのものと違って, Floraと直接つながり, Floraから出される攻撃の指示に基づいて彼女が使う特別なものです.  もちろん, 彼女のバトルスタイルである一撃必殺で, 敵の息の根を止めます.”と, 早口で彼らに, 本題に入る前の前提を説明した. 
 
-“ただ, 1つ問題があります.  Floraはなぜか, Akioさんに, Fighter Keikoの手に触れて, 優しい言葉をかけて, このswordを渡すよう求めてきました.  おそらくFloraなりの特別な計算があるのだと思いますが, それはEISとして禁じられている, 特定のFighterと親密な関係を疑われる行為です.  いくら我々がそれを否定しても, Fighter Keikoがそう解釈する可能性があります.  なので, やむを得ず, AkioさんについてはEquipmentのinspectorの職を解いて, 私の秘書ということにしました.  JuliaさんもAkioさんも同意しています.”
+“ただ, 1つ問題があります.  Floraはなぜか, Akioさんに, Fighter Keikoの手に触れて, 優しい言葉をかけて, このswordを渡すよう求めてきました.  おそらくFloraなりの特別な計算があるのだと思いますが, それはInspectorとして禁じられている, 特定のFighterと親密な関係を疑われる行為です.  いくら我々がそれを否定しても, Fighter Keikoがそう解釈する可能性があります.  なので, やむを得ず, AkioさんについてはInspectorの職を解いて, 私の秘書ということにしました.  JuliaさんもAkioさんも同意しています.”
 
 KeikoがAkioに特別な思いを持っていると認識していたYugoはMonicaが言っている意味を完全に理解した.  その蓋然性もしくは疑念を若干有していたYoenもなんとなくそれを理解した.  しかしResilinとMatildaは, FloraとKeikoとAkioが相互に結び付く因子に思えず, 言語上の意味しか理解できなかった. 
 

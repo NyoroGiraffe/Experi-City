@@ -18,7 +18,7 @@ So that life under AI would never lose its human heat, the city created **Kassen
 
 The story follows four figures whose fates meet around that castle:
 
-- **Akio**, a quiet equipment inspector who speaks with a stutter, and who owns a black stone that has begun to speak in riddles.
+- **Akio**, a quiet Equipment Inspector who speaks with a stutter, and who owns a black stone that has begun to speak in riddles.
 - **Keiko**, the "Sapphire Comet," a star Fighter who aims to become the strongest in Kassen. She and Akio were classmates in elementary school, but now the rules of the sport keep them at a distance.
 - **Kasga**, Keiko's close friend, a beloved singer and the symbolic leader of the Kassen community. She holds no political power, yet many citizens trust her more than their elected mayor.
 - **Flora**, the AI who watches over them all, and who takes a strangely deep interest in Kassen.
@@ -43,7 +43,7 @@ Part of the answer lies in what Hanasaka asks of humanity. To live in peace with
 | **Language** | Japanese, with English summaries for every chapter |
 | **License** | CC BY 4.0 (free to quote, translate, and adapt with credit to Nyoro Giraffe) |
 
-**Short summary (free to quote):** *Experi-City Hanasaka* is a science fiction novel by Nyoro Giraffe set in a near-future city governed by Flora, an AI devoted to human happiness. When unknown enemies begin to target the city and its popular sport, Kassen, an equipment inspector, a star Fighter, and a beloved singer are drawn into a struggle over what humans and AI can protect together. The novel offers an alternative to the familiar AI dystopia.
+**Short summary (free to quote):** *Experi-City Hanasaka* is a science fiction novel by Nyoro Giraffe set in a near-future city governed by Flora, an AI devoted to human happiness. When unknown enemies begin to target the city and its popular sport, Kassen, an Equipment Inspector, a star Fighter, and a beloved singer are drawn into a struggle over what humans and AI can protect together. The novel offers an alternative to the familiar AI dystopia.
 
 *The overview and the Part summaries on this page do not reveal how major events unfold or how the story ends. Chapter titles may hint at later events.*
 
@@ -257,6 +257,9 @@ Nyoro Giraffe
 
 **Ver. 1.2.13:** December 29, 2026
 - Some changes to Chapter 1.5.
+
+**Ver. 1.2.14:** December 30, 2026
+- Some changes to Chapters 1.1, 1.2, 1.5-1.9, 1.11-1.13, 2.1-2.4, 2.7, 2.12, 2.13, 2.15, 2.16, 3.4, 3.5, 3.7-3.16, 3.19 and 3.21-3.23.
 
 ---
 

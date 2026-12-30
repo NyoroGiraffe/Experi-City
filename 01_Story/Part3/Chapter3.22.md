@@ -18,7 +18,7 @@ With the enemy defeated and the children safe, Kasga steps into the Palace garde
 
 <details>
 <summary>Detailed Summary</summary>
-With all enemy robots destroyed and the children's explosives safely removed by a specialist police team, Kasga declares victory to the gathered Fighters, police, and children. She then quietly redirects Keiko to go thank the person who delivered her sword. Keiko returns to Blue House and finds Akio waiting. He explains he has been relieved of his EIS role — meaning no rules now stand between them. Speechless, Keiko grabs both his arms; the two perform the micro-chip handshake ritual that will allow them to exchange Nexus Unit contact details later, then part with a promise to meet again.
+With all enemy robots destroyed and the children's explosives safely removed by a specialist police team, Kasga declares victory to the gathered Fighters, police, and children. She then quietly redirects Keiko to go thank the person who delivered her sword. Keiko returns to Blue House and finds Akio waiting. He explains he has been relieved of his role as an Inspector — meaning no rules now stand between them. Speechless, Keiko grabs both his arms; the two perform the micro-chip handshake ritual that will allow them to exchange Nexus Unit contact details later, then part with a promise to meet again.
 In City Office's shielded room, acting mayor Nora, League representative Zeronain, and Police chief Toppo receive Flora's victory report. Zeronain voices unease: Stone Cold surely anticipated its own defeat, and may have set a final trap triggered by its own destruction. Flora confirms the concern. His prediction proves correct — within days, the event known as the "Three Days of Evil" unfolds: 23 influential Rusty-believer leaders are assassinated worldwide by mech-animals and nano-machines, reshaping the global political order and cementing Flora's status as an untouchable power — while inadvertently beginning the process of Kasga's unwanted deification.
 </details>
 
@@ -70,7 +70,7 @@ Castle OfficeのDirectorやスタッフは, Kasgaのように明確に殺害の�
 
 その中には, Rose Bridge前のBlue HouseでこっそりAkioとKeikoの様子をうかがっていたJuliaも戻ってきていたが, Akioはそこにいなかった. 
 
-彼は, Keikoにswordを渡した場所に留まっていた.  彼は, Keikoに, 自分がもうEISのメンバーではないことを告げていなかったため, 先ほどの会話が, EISのメンバーとFighterは親密な関係になってはならないとするKasen規則に抵触しないか, Keikoが気になってもう一度ここに戻ってくるのではないかと考えたからだ.  おそらく彼女としては, Akioがなぜ今日に限っては“Keiちゃん”といきなり呼びかけたのか説明を求めるであろうし, また彼女自身が“Akiくん”と呼んでしまったことに何らかの釈明をしようとするだろうと考えた. 
+彼は, Keikoにswordを渡した場所に留まっていた.  彼は, Keikoに, 自分がもうInspectorではないことを告げていなかったため, 先ほどの会話が, InspectorとFighterは親密な関係になってはならないとするKassenの規則に抵触しないか, Keikoが気になってもう一度ここに戻ってくるのではないかと考えたからだ.  おそらく彼女としては, Akioがなぜ今日に限っては“Keiちゃん”といきなり呼びかけたのか説明を求めるであろうし, また彼女自身が“Akiくん”と呼んでしまったことに何らかの釈明をしようとするだろうと考えた. 
 
 *“ちゃんと説明しておかないと, Keiちゃんに申し訳ない.”*
 
@@ -94,7 +94,7 @@ KasgaはKeikoの背中を優しくなでながら, この場において最初�
 
 “人間が命がけで戦うなんて, Floraの監視下では元々, 無理だったのよ.  今の時代, AIや機械たちじゃないとまともに戦えないわけだし, 主役は人間じゃないのよ.  それに, 彼らだって人間だって, 大事なのは, できるだけ戦わずに勝つことよ.  そのためにはちゃんと準備をすることが大事なの.  だから, Keiちゃんが次にすべきなのは, その手に持っているswordを渡してくれた人にお礼を言うことじゃないかしら?”
 
-Kasgaは, Rose Bridgeの近くにあるBlue Houseの中で, KeikoとAkioがどのような会話をしたかまでは知らなかったが, Castle Officeとの秘匿回線によってMonicaから, そのswordを渡したのは, Keikoの意中の人であるAkioであったこと, そしてそのAkioは直前にEquipmentのinspectorを解任され, Fighterたちとの交流に制約がない普通のCastle Officeのスタッフになっていたことを, ひそかに知らされていた.
+Kasgaは, Rose Bridgeの近くにあるBlue Houseの中で, KeikoとAkioがどのような会話をしたかまでは知らなかったが, Castle Officeとの秘匿回線によってMonicaから, そのswordを渡したのは, Keikoの意中の人であるAkioであったこと, そしてそのAkioは直前にInspectorを解任され, Fighterたちとの交流に制約がない普通のCastle Officeのスタッフになっていたことを, ひそかに知らされていた.
 
 従って, Kasgaとしては, 自分の妹のようにかわいがっているKeikoがいつまでも思いをひそかに抱き続けるだけでそれを実現できないままでいる状態は良くないと思っていたために, 今がチャンスと, 彼女をAkioとくっつけてしまおうとたくらみ, AIと人間の主従逆転の話をしているのかと思いきや, 彼に再び会って話す方向に誘導したのである. 
 
@@ -134,7 +134,7 @@ Keikoが再びCastle OfficeのBlue Houseにやってきて, 扉の前に足を�
 
 Akioが肯定の返答をしなかったために不安に思ったKeikoはすぐさま切り返した.  Keikoはすっかり忘れているのかもしれないが, AkioがShining Black Sapphire Boosterを彼女に手渡した時, 彼女はsmart gogglesを付けたまま会話していたため, その内容を今ここで2人でなかったことにしようと合意したところで, とっくにPolice Departmentのシステムに記録されていてもおかしくはないため, 意味はない. 
 
-Akioとしてはそれをまず指摘しようと思ったが, 彼女が顔を近づけて迫ってきたのにたじろぎ, それを言うのを差し控えて, “あ, いや, そうじゃなくて...  その, 実は, さ, さっき, それを渡す前に, え, Equipmentのinspectorを, 解任されたんです.  だから, 今は, ふ, 普通のスタッフなんです.  だいたい, え, EISの人が, そんな本物のswordとか, わ, 渡せないですし, それに, ‘Keiちゃん’って, 呼ぶことも, ないし...  それをさっき, 言い忘れてて..., すみませんでした.”と, うつむきながら言った. 
+Akioとしてはそれをまず指摘しようと思ったが, 彼女が顔を近づけて迫ってきたのにたじろぎ, それを言うのを差し控えて, “あ, いや, そうじゃなくて...  その, 実は, さ, さっき, それを渡す前に, えっと, Inspectorを, 解任されたんです.  だから, 今は, ふ, 普通のスタッフなんです.  だいたい, その, Inspectorが, そんな本物のswordとか, わ, 渡せないですし, それに, ‘Keiちゃん’って, 呼ぶことも, ないし...  それをさっき, 言い忘れてて..., すみませんでした.”と, うつむきながら言った. 
 
 そして恐る恐るAkioが頭を上げようとしたが, いきなり両方の上腕をガツッと彼女に握られた. 
 

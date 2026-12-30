@@ -26,7 +26,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 # Main Characters
 
 ## Akio
-- Akio is an EIS Equipment inspector at Castle Office with darker skin than most people in "Moto". Diligent, honest, and unpretentious, he speaks with a stutter and is unable to hide his emotions on his face. He is a former elementary classmate of Keiko. He collects virtual stones via the "Stone Souls" app, holding the unique black stone "New Moon in the Dark".
+- Akio is an Equipment Inspector at Castle Office with darker skin than most people in "Moto". Diligent, honest, and unpretentious, he speaks with a stutter and is unable to hide his emotions on his face. He is a former elementary classmate of Keiko. He collects virtual stones via the "Stone Souls" app, holding the unique black stone "New Moon in the Dark".
 - **Name:** [Akio Dias] 
 - **Former Name:** [KAWAI Akimori ("河合秋森" in Kanji)] 
 - **Alias / Nickname:** Keiko calls him “Aki-kun.” 
@@ -329,7 +329,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 	 - A former special agent
  
 ## Yugo
-- Yugo is a passionate EIS inspector with thick eyebrows and sharp eyes. Self-aware as neuro-atypical, he values absolute consistency and honesty, disliking deceit or moral ambiguity. Despite surviving childhood abuse from his half-brother Lui, Yugo remains deeply empathetic and protective of his peers. Driven by profound reverence for Kasga, he joined Castle Office specifically to support her and the city's philosophy.
+- Yugo is a passionate Equipment Inspector with thick eyebrows and sharp eyes. Self-aware as neuro-atypical, he values absolute consistency and honesty, disliking deceit or moral ambiguity. Despite surviving childhood abuse from his half-brother Lui, Yugo remains deeply empathetic and protective of his peers. Driven by profound reverence for Kasga, he joined Castle Office specifically to support her and the city's philosophy.
 - **Name:** [Yugo Cefiro] 
 - **Gender:** [Male]
 - **Date of Birth:** [Unknown] (2 or 3 years younger than Akio) 
@@ -348,7 +348,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 	 - Yugo describes himself as **"neuro-atypical"** and feels he lacks the social "dexterity" of others.
 
 ## Matilda
-- Matilda is a candid, voluptuous EIS inspector who is slightly hard of hearing due to an illness. Although she tends to get bored easily and can be somewhat suspicious, she speaks her mind frankly and enjoys interacting with others. Having overcome severe personal tragedy—losing her family home in a wildfire and enduring deep depression—she found a second chance in Hanasaka, viewing the city as her emotional stronghold.
+- Matilda is a candid, voluptuous Equipment Inspector who is slightly hard of hearing due to an illness. Although she tends to get bored easily and can be somewhat suspicious, she speaks her mind frankly and enjoys interacting with others. Having overcome severe personal tragedy—losing her family home in a wildfire and enduring deep depression—she found a second chance in Hanasaka, viewing the city as her emotional stronghold.
 - **Name:** [Matilda] (Last name: unknown) 
 - **Gender:** [Female]
 - **Date of Birth:** [Unknown]  
@@ -390,7 +390,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 - **Characteristics**: [Flexible/Adaptable]
 
 ## Altan
-- Altan is a quiet, expressionless EIS inspector who usually works in complete silence. Despite his low-profile presence at Castle Office, he possesses exceptional martial arts skills that surpass those of ordinary police officers. Unbeknownst to most colleagues, Altan is also a trusted operative under Director Haruki, carrying out dangerous covert security missions alongside Julia to protect the team and the city.
+- Altan is a quiet, expressionless Equipment Inspector who usually works in complete silence. Despite his low-profile presence at Castle Office, he possesses exceptional martial arts skills that surpass those of ordinary police officers. Unbeknownst to most colleagues, Altan is also a trusted operative under Director Haruki, carrying out dangerous covert security missions alongside Julia to protect the team and the city.
 - **Name:** [Altan] (Last name: unknown) 
 - **Gender:** [Male]
 - **Date of Birth:** [Unknown]  

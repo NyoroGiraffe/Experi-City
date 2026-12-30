@@ -19,7 +19,7 @@ Part 2 opens with a recap of Part 1's key events. Akio and Yugo share lunch afte
 <details>
 <summary>Detailed Summary</summary>
 Part 2 begins with a brief recap of Part 1's key events. 
-Over lunch after the Spring Games, Yugo tells Akio that the moment he found most memorable was Keiko's unusually familiar behavior toward Akio at the weapons counter — and wonders aloud whether she might have feelings for him. EIS members are strictly prohibited from forming personal relationships with Fighters to ensure Equipment inspections remain impartial. Akio is rattled by Yugo's observation, but eventually shares a secret: he and Keiko were elementary school classmates. In fifth grade, Keiko challenged four boys who had been bullying her close friend. Akio followed in secret and stepped in when she was overwhelmed — only to be beaten badly and reduced to tears while Keiko held hers. The boys then redirected their cruelty at Akio, driving him to withdraw into himself. Keiko transferred schools shortly after, leaving a farewell letter and a photograph, both of which Akio still keeps. He insists she spoke warmly to him at the counter simply out of kindness. Yugo apologizes — but privately believes Keiko remembers exactly what Akio did for her.
+Over lunch after the Spring Games, Yugo tells Akio that the moment he found most memorable was Keiko's unusually familiar behavior toward Akio at the weapons counter — and wonders aloud whether she might have feelings for him. Inspectors are strictly prohibited from forming personal relationships with Fighters to ensure Equipment inspections remain impartial. Akio is rattled by Yugo's observation, but eventually shares a secret: he and Keiko were elementary school classmates. In fifth grade, Keiko challenged four boys who had been bullying her close friend. Akio followed in secret and stepped in when she was overwhelmed — only to be beaten badly and reduced to tears while Keiko held hers. The boys then redirected their cruelty at Akio, driving him to withdraw into himself. Keiko transferred schools shortly after, leaving a farewell letter and a photograph, both of which Akio still keeps. He insists she spoke warmly to him at the counter simply out of kindness. Yugo apologizes — but privately believes Keiko remembers exactly what Akio did for her.
 </details>
 
 ### Scene 2.1.1: 
@@ -44,9 +44,9 @@ Hanasaka Cityは, その設立以来ずっと, 市外にいるRusty-believersと
 
 5月の汗ばむ陽気のお昼時, AkioとYugoはHanasaka Castleのそばにある職場を後にして, 弁当を売りに来るワゴンが集まってきている, Lily Bridge付近の場所にプラプラと出向いた.  この季節になると太陽の光が真上から容赦なく照りつけるため, できるだけ日陰を選びながら歩いて行った. 
 
-Spring Gamesが終わり, EISのメンバーとしても仕事がひと段落ついたところだったが, season gamesを挟んでその前後約1か月間は, Hanasakaのclubが, 同盟関係にある市外のAlliance clubが他のAlliance clubとおこなう試合 (Inter-Alliance game) に, 自らのFighterを派遣して一緒に戦い, 各地方を盛り上げるという, “Alliance tour”と呼ばれる一連の行事があった. 
+Spring Gamesが終わり, Equipment Inspectorとしても仕事がひと段落ついたところだったが, season gamesを挟んでその前後約1か月間は, Hanasakaのclubが, 同盟関係にある市外のAlliance clubが他のAlliance clubとおこなう試合 (Inter-Alliance game) に, 自らのFighterを派遣して一緒に戦い, 各地方を盛り上げるという, “Alliance tour”と呼ばれる一連の行事があった. 
 
-そして, Inter-Alliance gameでは運営の規律が緩いためEIS以外の, 例えばAlliance clubのスタッフがEquipmentの検査をすることも可能にしているが, 各試合にEISに所属する2人のinspectorを派遣して不正行為の監視をすることにしているため, EISのメンバーも各地に手分けして出向くことになり, AkioもYugoも多忙な日が続いている中, 今日は2人ともHanasakaに戻ってきていたのだ. 
+そして, Inter-Alliance gameでは運営の規律が緩いためEIS以外の, 例えばAlliance clubのスタッフがEquipmentの検査をすることも可能にしているが, 各試合にEISに所属する2人のInspectorを派遣して不正行為の監視をすることにしているため, 各地に手分けして出向くことになり, AkioもYugoも多忙な日が続いている中, 今日は2人ともHanasakaに戻ってきていたのだ. 
 
 Spring Gamesは, 結局, 大方の予想に反して, Emerald Northがchampionとなった. 
 
@@ -99,7 +99,7 @@ Yugoに意外なことを言われて, どう答えたらいいのかAkioが迷�
 
 “でも, Fighter KeikoがFighter Cocoricoに, ‘文句を言うヤツは殺す’みたいな雰囲気でにらみつけてたじゃないですか.  そりゃあ, 非礼な態度をした自分の部下に怒っていたんだと思いますが, 普通は, あれぐらいのことで殺意級の怒りまで示さないですよ.”
 
-Yugoは, 自分の推論の1つ目の根拠をまず示したが, Akioから, “それはYugoの解釈だろ?  EISの人に..., その..., ぶ, 無礼な態度をとる者を許さないという, そ, そういう強い気持ちがあっただけだろ.”とすぐさま反論された. 
+Yugoは, 自分の推論の1つ目の根拠をまず示したが, Akioから, “それはYugoの解釈だろ?  Inspectorに..., その..., ぶ, 無礼な態度をとる者を許さないという, そ, そういう強い気持ちがあっただけだろ.”とすぐさま反論された. 
 
 “いやでもその後Akioさんから名前を呼ばれたら, いきなりかわいらしく返事して, それに単に話がしたいだけとしか思えない質問をAkioさんにしてたじゃないですか.”
 
@@ -174,7 +174,7 @@ Akioにとっては長めのセリフを, 小休止を挟みながらがんば�
 
 それはYugoの率直な思いだった. 
 
-*“でもAkioさん...  Fighter KeikoはAkioさんのことがきっと好きですよ.  まっすぐで優しい人なんだったら, 今でも自分を助けようとしてくれたことを覚えていますよ.  Akioさんは最小限の関係でいいかもしれませんけど, 彼女は..., きっと違いますよ.  しかも, よりによってあなたはEISの人ですよ.  Equipmentを介してあいさつ程度の会話しかできないなんて, それは彼女にとってつらすぎませんか.  Flash Lightningに最強だと言われたFighter Keikoは, Kassenの規則上, 好きな人に思いを伝えることもできないんですよ...”*
+*“でもAkioさん...  Fighter KeikoはAkioさんのことがきっと好きですよ.  まっすぐで優しい人なんだったら, 今でも自分を助けようとしてくれたことを覚えていますよ.  Akioさんは最小限の関係でいいかもしれませんけど, 彼女は..., きっと違いますよ.  しかも, よりによってあなたはInspectorですよ.  Equipmentを介してあいさつ程度の会話しかできないなんて, それは彼女にとってつらすぎませんか.  Flash Lightningに最強だと言われたFighter Keikoは, Kassenの規則上, 好きな人に思いを伝えることもできないんですよ...”*
 
 ---
 [<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html#chapter1.13) | [-> Next](Chapter2.2-2.3.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
