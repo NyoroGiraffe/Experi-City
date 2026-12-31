@@ -56,7 +56,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange. Also judges problem conduct that is not a crime and freezes accounts; its judgments can be challenged before Themis.
     - **City Office Systems:** Automated digital operations handling welfare, resource management, and public services.
 - **Governing Intelligence Flora (Super-Intelligence Layer):** Flora sits at the top of this digital hierarchy as the overarching super-intelligence. While sub-systems independently process routine tasks, they consult Flora whenever encountering complex ethical dilemmas, legal gray areas, or emergencies exceeding standard protocols.
-- **Ceremonial Mayor:** After the 3rd Mayor's assassination, citizens stripped the office of administrative power, transferring it permanently to Flora. The Mayor is now a purely ceremonial role selected from ordinary citizens by monthly lottery.
+- **Ceremonial Mayor:** After the 3rd Mayor's assassination, citizens stripped the office of administrative power, transferring it permanently to Flora. The Mayor is now a purely ceremonial role selected from ordinary citizens by monthly lottery. Five are chosen each month for a 50-day term, and anyone chosen may decline.
 
 #### **4. Geography & Key Neighborhoods**
 
