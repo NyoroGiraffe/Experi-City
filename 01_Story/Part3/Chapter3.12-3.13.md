@@ -11,16 +11,16 @@ tags:
 ---
 # Part 3: The Ninth Autumn
 <a id="chapter3.12"></a>
-## Chapter 3.12: Sapphire West's Counterattack
+## Chapter 3.12: Sapphire West’s Counterattack
 
 ### Overview (Spoiler-Free)
 
-As the Autumn Games final match resumes after half-time, an emergency power reduction notice interrupts the arena — Hanasaka's policy AI Politis is under cyberattack. Despite the tension, the match continues. Near the entrance to the lounge, a careful exchange between Inspectors Yugo and Yoen, and an injured Falcon, reveals something about Keiko's state of mind. In second-half Team Match T3, Sapphire executes a brilliant coordinated play that turns the tide decisively.
+As the Autumn Games final match resumes after half-time, an emergency power reduction notice interrupts the arena — Hanasaka’s policy AI Politis is under cyberattack. Despite the tension, the match continues. Near the entrance to the lounge, a careful exchange between Inspectors Yugo and Yoen, and an injured Falcon, reveals something about Keiko’s state of mind. In second-half Team Match T3, Sapphire executes a brilliant coordinated play that turns the tide decisively.
 
 <details>
 <summary>Detailed Summary</summary>
 A city-wide emergency power reduction takes effect during half-time, as Politis faces an unprecedented data-tampering attack. The match continues with reduced arena lighting. Yugo and Yoen — two of only four Inspectors present — are asked by Falcon about the reduced staffing. Yugo and Yoen deflect with a gentle half-truth, telling him the absent members have minor colds and will surely be watching. The remark reaches Keiko; her expression softens visibly, and she seems to shed the emotional weight she has carried all match.
-In second-half Team Match T3, Captain Soa and Keiko execute a coordinated attack on Don, exploiting a bond that runs deeper than Kassen: years earlier, Soa and Don fought side by side in a brutal warzone, where Don's unit rescued a gravely wounded Soa from an attack she had predicted. That history makes Don instinctively reluctant to raise a weapon against her — a hesitation Soa calculates on deliberately. The combined assault fractures Garnet's defensive line, allowing Sapphire to push both Blocks past the first line. T3 ends with Garnet 2, Sapphire 4.
+In second-half Team Match T3, Captain Soa and Keiko execute a coordinated attack on Don, exploiting a bond that runs deeper than Kassen: years earlier, Soa and Don fought side by side in a brutal warzone, where Don’s unit rescued a gravely wounded Soa from an attack she had predicted. That history makes Don instinctively reluctant to raise a weapon against her — a hesitation Soa calculates on deliberately. The combined assault fractures Garnet’s defensive line, allowing Sapphire to push both Blocks past the first line. T3 ends with Garnet 2, Sapphire 4.
 </details>
 
 ### Scene 3.12.1: 
@@ -285,13 +285,13 @@ ChammeiもEmilioの考えに異存はなかった.  しかしT3が終わってF
 
 ### Overview (Spoiler-Free)
 
-The Autumn Games' most anticipated moment arrives: Keiko faces Captain Don in a Singles Match that will determine Hanasaka's strongest Fighter. Watched by teammates, rivals, and a hidden Kasga herself, Keiko enters the rain-soaked arena battered and determined. Don shows no mercy, and the gap in raw power between them is undeniable — yet Keiko refuses to yield, and the match delivers one of the most unforgettable duels in Kassen history.
+The Autumn Games’ most anticipated moment arrives: Keiko faces Captain Don in a Singles Match that will determine Hanasaka’s strongest Fighter. Watched by teammates, rivals, and a hidden Kasga herself, Keiko enters the rain-soaked arena battered and determined. Don shows no mercy, and the gap in raw power between them is undeniable — yet Keiko refuses to yield, and the match delivers one of the most unforgettable duels in Kassen history.
 
 <details>
 <summary>Detailed Summary</summary>
-As rain falls on the open arena, Keiko and Don face off in a Singles Match both have prepared their entire season for. Don fights without restraint, landing crushing blows to Keiko's left side that leave her barely able to stand. When the umpire tries to stop the match on safety grounds, Keiko refuses, raising her sword in one hand and pressing on.
+As rain falls on the open arena, Keiko and Don face off in a Singles Match both have prepared their entire season for. Don fights without restraint, landing crushing blows to Keiko’s left side that leave her barely able to stand. When the umpire tries to stop the match on safety grounds, Keiko refuses, raising her sword in one hand and pressing on.
 In the last thirty seconds, with the score against her, Keiko picks up her spear and feigns total helplessness — stumbling, flailing — until Don lowers his guard and steps closer. In the final second, she drives a full-speed spear thrust into his unprotected Front Torso, securing a win by three points.
-After the match, as Keiko is stretchered off and treated for multiple injuries, Don sits beside her and admits she is the strongest Fighter he has faced. He also addresses a long-standing wound: Kagero's career-ending accident was unintentional, and he has never stopped feeling responsible. Keiko accepts his words with composure, and extends her right hand toward him. Don takes it quietly and holds it with a gentle smile.
+After the match, as Keiko is stretchered off and treated for multiple injuries, Don sits beside her and admits she is the strongest Fighter he has faced. He also addresses a long-standing wound: Kagero’s career-ending accident was unintentional, and he has never stopped feeling responsible. Keiko accepts his words with composure, and extends her right hand toward him. Don takes it quietly and holds it with a gentle smile.
 </details>
 
 ### Scene 3.13.1: 

@@ -10,18 +10,18 @@ tags:
 ---
 # Part 3: The Ninth Autumn
 <a id="chapter3.1"></a>
-## Chapter 3.1: Mayor's Assassination
+## Chapter 3.1: Mayor’s Assassination
 
 ### Overview (Spoiler-Free)
 
-It is early October, and tensions are rising in Hanasaka City. Castle Office staff members Akio and Yugo finally meet with Mogla, a detective from the Police Department's Cyber Patrol Section, after waiting over two months. During a drive and walk through the city's Green Field Zone, Mogla reveals unsettling information about a mysterious stone Akio has been carrying, and the conversation turns to Hanasaka's growing security threats, the role of AI governance, and what the city may be facing in the weeks ahead.
+It is early October, and tensions are rising in Hanasaka City. Castle Office staff members Akio and Yugo finally meet with Mogla, a detective from the Police Department’s Cyber Patrol Section, after waiting over two months. During a drive and walk through the city’s Green Field Zone, Mogla reveals unsettling information about a mysterious stone Akio has been carrying, and the conversation turns to Hanasaka’s growing security threats, the role of AI governance, and what the city may be facing in the weeks ahead.
 
 <details>
 <summary>Detailed Summary</summary>
-It is October 4th, ten days before the Autumn Games opening ceremony. After a two-month wait, Castle Office staff Akio and Yugo finally meet Mogla, a detective from the Police Department's Cyber Patrol Section. Mogla reveals that the stone Akio found — dubbed "New Moon in the Dark" in the Stone Souls app — contains a hidden communication device covertly syncing with Akio's Nexus Unit. Mogla installs monitoring and deception programs on Akio's Nexus and asks him to keep the stone as bait.
-Mogla's colleague Lemolain suspects the criminal AI Stone Cold of operating behind the scenes, using innocent citizens as unwitting instruments of crime. 
-During a drive to the Green Field Zone, Mogla recaps recent events: Mayor Goblino was publicly exposed for plotting against Kasga, then assassinated by an elite sniper before police could arrest him, effectively destroying the Pro-Mayor Faction. The trio discusses the broader geopolitical situation, Flora's role as Hanasaka's supreme protector, and why no citizen — not even an eager Fighter — can participate in foreign wars as long as Flora governs the city. 
-Privately, Lemolain makes a stunning discovery: the device inside Akio's mysterious stone appears to be directly linked to Flora herself.
+It is October 4th, ten days before the Autumn Games opening ceremony. After a two-month wait, Castle Office staff Akio and Yugo finally meet Mogla, a detective from the Police Department’s Cyber Patrol Section. Mogla reveals that the stone Akio found — dubbed “New Moon in the Dark” in the Stone Souls app — contains a hidden communication device covertly syncing with Akio’s Nexus Unit. Mogla installs monitoring and deception programs on Akio’s Nexus and asks him to keep the stone as bait.
+Mogla’s colleague Lemolain suspects the criminal AI Stone Cold of operating behind the scenes, using innocent citizens as unwitting instruments of crime. 
+During a drive to the Green Field Zone, Mogla recaps recent events: Mayor Goblino was publicly exposed for plotting against Kasga, then assassinated by an elite sniper before police could arrest him, effectively destroying the Pro-Mayor Faction. The trio discusses the broader geopolitical situation, Flora’s role as Hanasaka’s supreme protector, and why no citizen — not even an eager Fighter — can participate in foreign wars as long as Flora governs the city. 
+Privately, Lemolain makes a stunning discovery: the device inside Akio’s mysterious stone appears to be directly linked to Flora herself.
 </details>
 
 ### Scene 3.1.1: 

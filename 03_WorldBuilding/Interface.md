@@ -24,7 +24,7 @@ The Nexus Unit is a personal communication and identity device carried by every 
 
 ### Smart Glasses
 
-Smart Glasses provide an augmented reality interface for both visual and audio information. They can display names, navigation guidance, and contextual information directly within the user's field of view. They also perform **real-time translation of speech and text, allowing people from different linguistic backgrounds to communicate naturally without learning each other's languages.**
+Smart Glasses provide an augmented reality interface for both visual and audio information. They can display names, navigation guidance, and contextual information directly within the user’s field of view. They also perform **real-time translation of speech and text, allowing people from different linguistic backgrounds to communicate naturally without learning each other’s languages.**
 
 ### Micro-Chips
 
@@ -56,14 +56,14 @@ For this reason, **privacy in Experimental Cities is not defined as the absence 
 
 ## Watching Over People Outside the Network
 
-The city does not depend only on each person's own devices. Sensors, mech-animals, and other people's Smart Glasses also observe the surroundings, and people without chips are still identified by the city's systems and shown with a mark indicating that they carry no chip.
+The city does not depend only on each person’s own devices. Sensors, mech-animals, and other people’s Smart Glasses also observe the surroundings, and people without chips are still identified by the city’s systems and shown with a mark indicating that they carry no chip.
 
 - **Automatic watchers:** When a person is not carrying a Nexus Unit or has no implanted micro-chips, mech-animals of various kinds, such as mech-dragonflies, mech-roaches, or mech-dogs, automatically come near and keep watch. This responds only to the condition of being outside the device-based network, not to who the person is. Children without chips draw these watchers especially.
 - **On-demand watchers:** Anyone who senses danger, including a person without a chip, can use a Nexus Unit or Smart Glasses to call mech-animals to watch over them.
 
-## Children's Data and Parents
+## Children’s Data and Parents
 
-Parents may access part of their children's data to the extent needed to protect the child's life, body, and property, but a child and the child's data are not the property of the parents. Because Flora has a direct one-to-one relationship with every citizen, including every child, the city's systems decide in both directions: an act that could endanger a child does not take place if the systems refuse it, even with a parent's consent, and an act necessary to protect or raise a child may take place with the systems' approval, even if a parent refuses. If a parent becomes a source of harm, the city can limit that parent's access to the child's data.
+Parents may access part of their children’s data to the extent needed to protect the child’s life, body, and property, but a child and the child’s data are not the property of the parents. Because Flora has a direct one-to-one relationship with every citizen, including every child, the city’s systems decide in both directions: an act that could endanger a child does not take place if the systems refuse it, even with a parent’s consent, and an act necessary to protect or raise a child may take place with the systems’ approval, even if a parent refuses. If a parent becomes a source of harm, the city can limit that parent’s access to the child’s data.
 
 ## Smart Glasses and Privacy
 

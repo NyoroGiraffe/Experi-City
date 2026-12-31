@@ -10,7 +10,7 @@ tags:
 
 ### Summary
 
-Experimental Cities are communities built on a shared Philosophy. People who repeatedly act against it, and show no sign of change, may lose their citizenship and be required to leave. The cities judge conduct, never private thought. Problem conduct that is not a crime leads to a reform period of about one month, and minor crimes to assigned community service, after which the person returns to ordinary life. Imprisonment is reserved for people who endanger others or gravely harm someone's dignity. A separate sentence, the loss of a second life in the virtual city, takes the place of the death penalty for heinous crimes.
+Experimental Cities are communities built on a shared Philosophy. People who repeatedly act against it, and show no sign of change, may lose their citizenship and be required to leave. The cities judge conduct, never private thought. Problem conduct that is not a crime leads to a reform period of about one month, and minor crimes to assigned community service, after which the person returns to ordinary life. Imprisonment is reserved for people who endanger others or gravely harm someone’s dignity. A separate sentence, the loss of a second life in the virtual city, takes the place of the death penalty for heinous crimes.
 
 ---
 
@@ -31,8 +31,8 @@ Holding a different opinion is not an offense. What matters is whether a person 
 
 In most cases, a person whose only offense is speech faces nothing heavier than expulsion. Imprisonment is possible when words gravely harm a particular person:
 
-- **Extreme contempt** that seriously injures another person's dignity.
-- **Exposing someone's origins** that they wished to keep private. Article 4 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html) forbids this whether the claim is fact or speculation. Many citizens joined the city to be free of their past, and an exposure cannot be undone.
+- **Extreme contempt** that seriously injures another person’s dignity.
+- **Exposing someone’s origins** that they wished to keep private. Article 4 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html) forbids this whether the claim is fact or speculation. Many citizens joined the city to be free of their past, and an exposure cannot be undone.
 
 Constructive criticism of the city, Flora, or the Philosophy is never sanctioned, however severe it is. Only Temis can decide that words were grave enough for imprisonment.
 
@@ -48,7 +48,7 @@ Constructive criticism of the city, Flora, or the Philosophy is never sanctioned
 
 **Fines are rarely used.** Most people hold only money that expires, so a fine would mean little. The closest equivalent is the account freeze.
 
-**Assigned community service** differs from the voluntary service that citizens are encouraged to do. It is imposed by Temis for crimes, must be safe and never humiliating, and leaves time for work or study. It lasts at least one month, and Temis sets the length according to the gravity of the act. Temis may also freeze the person's account. It sets the two periods separately, so they may differ in length. When the periods end, the person lives in the city as before. Refusing it without good reason is treated as failing to reform.
+**Assigned community service** differs from the voluntary service that citizens are encouraged to do. It is imposed by Temis for crimes, must be safe and never humiliating, and leaves time for work or study. It lasts at least one month, and Temis sets the length according to the gravity of the act. Temis may also freeze the person’s account. It sets the two periods separately, so they may differ in length. When the periods end, the person lives in the city as before. Refusing it without good reason is treated as failing to reform.
 
 **Imprisonment ends citizenship.** A citizen sentenced to imprisonment loses citizenship at that moment and is then confined. The food and clothing provided there are not UBI. They are the minimum that any such facility must provide.
 
@@ -85,7 +85,7 @@ Article 9 of the Charter allows physical intervention in the body only with free
 - **Flora** guides both systems from above but does not handle individual cases or accounts herself.
 - **The right to object** and the right to be heard by Temis also apply to non-citizens in these cases.
 
-Moneta judges specific acts, not people. It keeps no score of a person's character, loyalty, or danger. (See [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html).)
+Moneta judges specific acts, not people. It keeps no score of a person’s character, loyalty, or danger. (See [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html).)
 
 A separate procedure applies to members of a designated criminal organization. Citizens who do not leave the organization within 14 days of its formal designation lose their citizenship.
 
@@ -118,7 +118,7 @@ Only a retrial that finds an error in the judgment itself can change or cancel i
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)

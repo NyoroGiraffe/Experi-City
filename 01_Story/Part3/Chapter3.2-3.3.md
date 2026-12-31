@@ -15,13 +15,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-On October 5th, Kasga holds an emergency gathering at Hanasaka Arena, bringing together Club Managers from all Kassen clubs. Speaking calmly before an audience of Fighters' representatives, City Office staff, and Castle Office officials — under heavy police guard — she addresses the looming threat from the Hanasaka Citizens' Liberation Front. She outlines a bold and controversial plan for how Hanasaka will face the enemy when their self-declared deadline arrives on November 9th.
+On October 5th, Kasga holds an emergency gathering at Hanasaka Arena, bringing together Club Managers from all Kassen clubs. Speaking calmly before an audience of Fighters’ representatives, City Office staff, and Castle Office officials — under heavy police guard — she addresses the looming threat from the Hanasaka Citizens’ Liberation Front. She outlines a bold and controversial plan for how Hanasaka will face the enemy when their self-declared deadline arrives on November 9th.
 
 <details>
 <summary>Detailed Summary</summary>
 On October 5th, Kasga holds a heavily secured emergency gathering at Hanasaka Arena, broadcast live worldwide. Present are Club Managers from Hanasaka and Alliance Kassen clubs, Castle Office Directors Monica and Prisha, and City Office representatives including acting mayor Nora and former mayoral aide Zansi.
-Kasga speaks with characteristic warmth, expressing hope they will be alive to celebrate Kassen's 10th anniversary next year. She confirms that the enemy's self-declared deadline is November 9th — the scheduled date of the Grand Prix — and announces she will spend the 35 preceding days in hiding. However, she shocks the room by revealing that on the deadline itself, she will position herself alone inside the castle's Palace.
-This is the core of "Operation Shark Teeth": Kasga will open a deliberate path through the castle's outer gates, inviting the Liberation Front to approach unarmed for dialogue, while police establish a triple defensive perimeter. If they come armed, Hanasaka will fight. Though Kasga is personally reluctant to involve Fighters in combat, she yields to strong requests from the Club Managers and agrees that each Hanasaka-based club may contribute two Fighters to participate in Operation Shark Teeth.
+Kasga speaks with characteristic warmth, expressing hope they will be alive to celebrate Kassen’s 10th anniversary next year. She confirms that the enemy’s self-declared deadline is November 9th — the scheduled date of the Grand Prix — and announces she will spend the 35 preceding days in hiding. However, she shocks the room by revealing that on the deadline itself, she will position herself alone inside the castle’s Palace.
+This is the core of “Operation Shark Teeth”: Kasga will open a deliberate path through the castle’s outer gates, inviting the Liberation Front to approach unarmed for dialogue, while police establish a triple defensive perimeter. If they come armed, Hanasaka will fight. Though Kasga is personally reluctant to involve Fighters in combat, she yields to strong requests from the Club Managers and agrees that each Hanasaka-based club may contribute two Fighters to participate in Operation Shark Teeth.
 </details>
 
 ### Scene 3.2.1: 
@@ -232,11 +232,11 @@ Kasgaはそう言って頭を下げた.  もはやClub Managerの全員が, あ
 
 ### Overview (Spoiler-Free)
 
-With the Autumn Games underway and the clock ticking toward the enemy's November 9th deadline, Fighters across Hanasaka are quietly competing for a place among the eight warriors chosen to defend Kasga at Hanasaka Castle. Chammei, Bow Fighter and Squad Leader of Emerald North, reflects on her past and her desire to prove herself alongside her battle friend Keiko. But her performance in the first round of the Autumn Games does not go as planned.
+With the Autumn Games underway and the clock ticking toward the enemy’s November 9th deadline, Fighters across Hanasaka are quietly competing for a place among the eight warriors chosen to defend Kasga at Hanasaka Castle. Chammei, Bow Fighter and Squad Leader of Emerald North, reflects on her past and her desire to prove herself alongside her battle friend Keiko. But her performance in the first round of the Autumn Games does not go as planned.
 
 <details>
 <summary>Detailed Summary</summary>
-With Operation Shark Teeth looming, all Club Managers know that eight Fighters will be selected to stand with Kasga at the castle on November 9th. Chammei, Squad Leader of Emerald North's Bow Fighter squad, is determined to be among them. 
+With Operation Shark Teeth looming, all Club Managers know that eight Fighters will be selected to stand with Kasga at the castle on November 9th. Chammei, Squad Leader of Emerald North’s Bow Fighter squad, is determined to be among them. 
 In a private conversation with Keiko, she opens up about her troubled past: her father, a regional official in her home country, was ordered to carry out a harsh political purge in a city whose resisters were secretly backed by Stone Dance, the predecessor of the criminal AI Stone Cold. When the purge backfired, the government made him take all the blame. Keiko responds with characteristic directness and warmth, telling Chammei her past does not matter and that she has no intention of leaving her side.
 During the Autumn Games, however, Chammei suffers a series of crushing defeats. A quick-footed rookie Fighter named Fei unsettles her in a duel, and the psychological blow lingers across multiple matches. Emerald North finishes the first round with zero wins. Deeply shaken, Chammei is consoled by Vice-Captain Apti, who argues logically that she and Keiko are already the most natural pairing for the honored eight — not because of raw strength, but because of mutual trust, complementary skills, and unwavering loyalty.
 </details>

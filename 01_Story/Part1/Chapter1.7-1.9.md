@@ -16,13 +16,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Keiko returns to the field for her first match since her injury, as Sapphire West faces Topaz South. The chapter provides a detailed look at how a Kassen match unfolds in real time — including team formations, Block-pushing mechanics, mech-horses, and the Arena's movable Petal structures. Watched by Emerald North's Fighter Chammei and her cousin in the stands, the first half of the match gets underway, and both teams begin revealing their strategies.
+Keiko returns to the field for her first match since her injury, as Sapphire West faces Topaz South. The chapter provides a detailed look at how a Kassen match unfolds in real time — including team formations, Block-pushing mechanics, mech-horses, and the Arena’s movable Petal structures. Watched by Emerald North’s Fighter Chammei and her cousin in the stands, the first half of the match gets underway, and both teams begin revealing their strategies.
 
 <details>
 <summary>Detailed Summary</summary>
-Keiko makes her comeback in a high-anticipated match between Sapphire West and Topaz South, watched by Emerald North's Bow Fighter Chammei Jin — known as "Emerald Angel" — and her cousin Jempin from the stands. 
-The chapter offers an extensive look at how Kassen matches work in practice: the Block-pushing scoring system, head-start advantages, mech-horse usage, the Arena's Petal shading structures, and the breakdown of first-half and second-half formats including Team Matches and Representative Matches. 
-Keiko positions herself aggressively at the front line in T1, signaling a central breakthrough strategy, but holds back her full strength in anticipation of her Singles Match against Abilio later. In the Shoot-off (R1), Topaz wins 3–2, partially erasing Sapphire's early lead. After the first half, Sapphire trails 2–7, largely because Abilio and Nelio's combined pushing power overwhelms the near-side. Keiko, however, signals that her restraint is deliberate — she is conserving energy for the second half, where the real contest awaits.
+Keiko makes her comeback in a high-anticipated match between Sapphire West and Topaz South, watched by Emerald North’s Bow Fighter Chammei Jin — known as “Emerald Angel” — and her cousin Jempin from the stands. 
+The chapter offers an extensive look at how Kassen matches work in practice: the Block-pushing scoring system, head-start advantages, mech-horse usage, the Arena’s Petal shading structures, and the breakdown of first-half and second-half formats including Team Matches and Representative Matches. 
+Keiko positions herself aggressively at the front line in T1, signaling a central breakthrough strategy, but holds back her full strength in anticipation of her Singles Match against Abilio later. In the Shoot-off (R1), Topaz wins 3–2, partially erasing Sapphire’s early lead. After the first half, Sapphire trails 2–7, largely because Abilio and Nelio’s combined pushing power overwhelms the near-side. Keiko, however, signals that her restraint is deliberate — she is conserving energy for the second half, where the real contest awaits.
 </details>
 
 ### Scene 1.7.1: 
@@ -273,12 +273,12 @@ Jempinは戦況分析をChammeiに求めた. 
 
 ### Overview (Spoiler-Free)
 
-The second half of the Sapphire West vs. Topaz South match arrives, and with it the moment everyone has been waiting for: Keiko's Singles Match against Abilio, the fearsome "Flash Lightning." Before that showdown, Keiko pulls off a daring and unconventional move in Team Match T3 that turns the tide of the game. The chapter builds to the climactic one-on-one duel between two of Kassen's finest Spear Fighters, with Keiko carrying a secret disadvantage.
+The second half of the Sapphire West vs. Topaz South match arrives, and with it the moment everyone has been waiting for: Keiko’s Singles Match against Abilio, the fearsome “Flash Lightning.” Before that showdown, Keiko pulls off a daring and unconventional move in Team Match T3 that turns the tide of the game. The chapter builds to the climactic one-on-one duel between two of Kassen’s finest Spear Fighters, with Keiko carrying a secret disadvantage.
 
 <details>
 <summary>Detailed Summary</summary>
-In Team Match T3, Keiko launches a surprise solo offensive — abandoning her spear and charging into Topaz's lines armed only with a dagger. Using acrobatic evasion and psychological misdirection, she dismantles Topaz's far-side formation, allowing her squad to break through. Sapphire reverses the scoreline to 9–7. Chammei, watching from the stands, is visibly unsettled by Keiko's growing strength ahead of their own upcoming match. 
-In the Singles Match (R2), Keiko faces Abilio while concealing a partially healed left wrist — the real reason she avoided her spear in T3. She fights defensively for two minutes, absorbing two hits while waiting for Abilio's stamina to fade. When his guard slips, she strikes with a sudden sword lunge to his Front Torso. In the final seconds, she baits Abilio into overextending, then sweeps his spear from his hands with her Four Star Spear — winning by weapon disarmament. It is her first Singles Match victory over Abilio. However, the win leaves her quietly uncertain: Abilio had seemed weaker than usual, and she cannot be sure whether she truly outfought him or simply caught him at his worst.
+In Team Match T3, Keiko launches a surprise solo offensive — abandoning her spear and charging into Topaz’s lines armed only with a dagger. Using acrobatic evasion and psychological misdirection, she dismantles Topaz’s far-side formation, allowing her squad to break through. Sapphire reverses the scoreline to 9–7. Chammei, watching from the stands, is visibly unsettled by Keiko’s growing strength ahead of their own upcoming match. 
+In the Singles Match (R2), Keiko faces Abilio while concealing a partially healed left wrist — the real reason she avoided her spear in T3. She fights defensively for two minutes, absorbing two hits while waiting for Abilio’s stamina to fade. When his guard slips, she strikes with a sudden sword lunge to his Front Torso. In the final seconds, she baits Abilio into overextending, then sweeps his spear from his hands with her Four Star Spear — winning by weapon disarmament. It is her first Singles Match victory over Abilio. However, the win leaves her quietly uncertain: Abilio had seemed weaker than usual, and she cannot be sure whether she truly outfought him or simply caught him at his worst.
 </details>
 
 ### Scene 1.8.1: 
@@ -491,16 +491,16 @@ Keikoは, 先輩の励ましを受けてほぼ反射的に, “ありがとう�
 
 ---
 <a id="chapter1.9"></a>
-## Chapter 1.9: Keiko's Regret
+## Chapter 1.9: Keiko’s Regret
 
 ### Overview (Spoiler-Free)
 
-Keiko visits her brother Kagero's Workshop Nemophila to pick up her repaired Four Star Spear, and the two siblings share a quiet conversation. The chapter looks back at how Keiko and Chammei first met and became close friends, revealing the warmth and humor behind both characters. A piece of unexpected news from the Kassen world leaves Keiko with complicated feelings about her recent victory.
+Keiko visits her brother Kagero’s Workshop Nemophila to pick up her repaired Four Star Spear, and the two siblings share a quiet conversation. The chapter looks back at how Keiko and Chammei first met and became close friends, revealing the warmth and humor behind both characters. A piece of unexpected news from the Kassen world leaves Keiko with complicated feelings about her recent victory.
 
 <details>
 <summary>Detailed Summary</summary>
-Three days after her victory over Abilio, Keiko visits Kagero's Workshop Nemophila to collect her repaired Four Star Spear, which was damaged during the decisive blow of the Singles Match. Their conversation reveals that Keiko, despite winning, has been subdued ever since the match: the day after, Abilio held a press conference announcing his sudden retirement due to acute myeloid leukemia. In his final remarks, he called Keiko the strongest Fighter in all of Kassen — a generous tribute that made her deeply regret her own post-match interview comments, in which she had implied his performance was below his usual standard. 
-The chapter then flashes back to recount how Keiko and Chammei first met: Chammei approached Keiko after a match to ask to become "battle friends," delivering her heartfelt request in halting Moto-native words that left Keiko barely able to maintain her composure. The two have been close ever since, with each quietly admiring the other's strengths. The chapter closes with Keiko leaving Nemophila, Four Star Spear in hand, her spirits slowly recovering as she looks ahead to the upcoming match against Emerald North and Chammei.
+Three days after her victory over Abilio, Keiko visits Kagero’s Workshop Nemophila to collect her repaired Four Star Spear, which was damaged during the decisive blow of the Singles Match. Their conversation reveals that Keiko, despite winning, has been subdued ever since the match: the day after, Abilio held a press conference announcing his sudden retirement due to acute myeloid leukemia. In his final remarks, he called Keiko the strongest Fighter in all of Kassen — a generous tribute that made her deeply regret her own post-match interview comments, in which she had implied his performance was below his usual standard. 
+The chapter then flashes back to recount how Keiko and Chammei first met: Chammei approached Keiko after a match to ask to become “battle friends,” delivering her heartfelt request in halting Moto-native words that left Keiko barely able to maintain her composure. The two have been close ever since, with each quietly admiring the other’s strengths. The chapter closes with Keiko leaving Nemophila, Four Star Spear in hand, her spirits slowly recovering as she looks ahead to the upcoming match against Emerald North and Chammei.
 </details>
 
 ### Scene 1.9.1: 

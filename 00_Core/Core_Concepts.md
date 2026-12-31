@@ -13,7 +13,7 @@ redirect_from:
   - /05_AAD/AAD05_HumanValue.html
   - /05_AAD/AAD06_ExistentialRisk.html
 ---
-# Core Concepts of **"Experi-City Hanasaka"**
+# Core Concepts of **“Experi-City Hanasaka”**
 
 **For comprehensive setting details**: 
 
@@ -44,7 +44,7 @@ The supreme creed and legal framework from which all principles, systems, and go
 
 ## Philosophy
 
-**Philosophy (Short)**: The founding moral creed of Experi-City, declaring every person's right to a life free from poverty, violence, and unjust rule.
+**Philosophy (Short)**: The founding moral creed of Experi-City, declaring every person’s right to a life free from poverty, violence, and unjust rule.
 
 The supreme guiding creed proclaimed by the League of Experimental Cities, upon which all principles, systems, and governance of Experi-City are founded. It declares that all people have the right to coexist in peace and pursue happiness in a society free from poverty, violence, and unjust rule, and calls upon citizens to practice this conviction daily.
 
@@ -52,7 +52,7 @@ The supreme guiding creed proclaimed by the League of Experimental Cities, upon 
 
 ## Charter
 
-**Charter (Short)**: The supreme legal framework that translates the Philosophy's ideals into binding obligations for all subjects.
+**Charter (Short)**: The supreme legal framework that translates the Philosophy’s ideals into binding obligations for all subjects.
 
 The highest legal norm of the Experimental Cities, established by the League of Experimental Cities to give concrete legal form to the Philosophy. Its provisions are equally binding upon human citizens, organizations, and the Governing Intelligence. All principles, systems, and ordinances of Experi-City must conform to the Charter.
 
@@ -68,7 +68,7 @@ Core terms that define the worldview of Experi-City.
 
 **Experi-City (Short)**: A city based on continuous social experimentation guided by a shared philosophy.
 
-A shorthand for "Experimental City," referring to a city designed and operated based on the Philosophy of continuous social experimentation. Its systems evolve through practice, reflection, and adaptation.
+A shorthand for “Experimental City,” referring to a city designed and operated based on the Philosophy of continuous social experimentation. Its systems evolve through practice, reflection, and adaptation.
 
 → See: [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 
@@ -142,7 +142,7 @@ Experimental Cities reduce survival-based competition through UBI, automation, h
 
 **Lifelong Learning (Short):** With survival guaranteed, work and learning can mix throughout life, and learning has no finish line.
 
-In societies where people must earn a living, life tends to split into childhood for study and adulthood for work, and learning often stops around age twenty. Experimental Cities regard an educated citizenry as essential to the community's survival and development. Because UBI removes the need to choose between studying and surviving, citizens may enter Institutions of Higher Education (IHE) at any age, pause, and return. There is no graduation after compulsory education, so learning becomes part of each citizen's life story rather than a lifelong title.
+In societies where people must earn a living, life tends to split into childhood for study and adulthood for work, and learning often stops around age twenty. Experimental Cities regard an educated citizenry as essential to the community’s survival and development. Because UBI removes the need to choose between studying and surviving, citizens may enter Institutions of Higher Education (IHE) at any age, pause, and return. There is no graduation after compulsory education, so learning becomes part of each citizen’s life story rather than a lifelong title.
 
 → See: [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 
@@ -260,7 +260,7 @@ Judgment Delegation frees citizens from risks, complex rules, and too many daily
 
 **Continuous Representation (Short)**: Citizens are represented all the time, not only at periodic elections.
 
-Without a parliament, Politis continuously gathers citizens' feedback and turns it into ordinances that citizens vote on directly. This aims to reduce misinformation, emotional politics, and unequal influence, and to let the system adjust quickly to people's real lives.
+Without a parliament, Politis continuously gathers citizens’ feedback and turns it into ordinances that citizens vote on directly. This aims to reduce misinformation, emotional politics, and unequal influence, and to let the system adjust quickly to people’s real lives.
 
 ---
 
@@ -276,7 +276,7 @@ As AI takes over fast, data-heavy decisions, human roles move from deciding to d
 
 **Safety through Alignment (Short)**: AI is safest when it stays closely connected to the people it serves.
 
-Experi-City does not assume all AI is safe; hostile and criminal AI systems exist. Flora's strength comes from its bond with citizens, who trust it, take part in it, and help it respond to problems. Risk is reduced not by stopping AI or isolating it, but by aligning AI with human society.
+Experi-City does not assume all AI is safe; hostile and criminal AI systems exist. Flora’s strength comes from its bond with citizens, who trust it, take part in it, and help it respond to problems. Risk is reduced not by stopping AI or isolating it, but by aligning AI with human society.
 
 → See: [**An AI That Pursues Human Happiness**-**Is the Safest and Most Powerful AI**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A01_AI-NH.html)
 
@@ -296,9 +296,9 @@ Operational systems that implement the principles of Experi-City.
 
 ## SCA (Smart Community Architecture)
 
-**SCA (Short)**: The design philosophy and architecture through which the Charter's principles are implemented via technology.
+**SCA (Short)**: The design philosophy and architecture through which the Charter’s principles are implemented via technology.
 
-The foundational design philosophy and system architecture of Experi-City, derived from the Philosophy and Charter of the Experimental Cities. It serves as the blueprint that governs how the city's information systems — including Flora and the PSP — are developed and operated, ensuring that the city's core values are embedded in its technological infrastructure.
+The foundational design philosophy and system architecture of Experi-City, derived from the Philosophy and Charter of the Experimental Cities. It serves as the blueprint that governs how the city’s information systems — including Flora and the PSP — are developed and operated, ensuring that the city’s core values are embedded in its technological infrastructure.
 
 ---
 
@@ -368,7 +368,7 @@ A fictional currency management system operating within the Governing Intelligen
 
 **IHE (Short)**: Low-cost schools open to citizens of any age after compulsory education, with no graduation.
 
-After nine years of free compulsory education, the Experimental Cities draw no line between "high school" and "university." All post-compulsory schools are called Institutions of Higher Education, often shortened to "IHE" by citizens. Most teach practical, work-relevant skills for fees payable from UBI. Some set entry conditions to confirm that applicants can follow advanced courses. Comprehensive universities exist but are rare. Citizens never "graduate"; they "have studied at" an IHE.
+After nine years of free compulsory education, the Experimental Cities draw no line between “high school” and “university.” All post-compulsory schools are called Institutions of Higher Education, often shortened to “IHE” by citizens. Most teach practical, work-relevant skills for fees payable from UBI. Some set entry conditions to confirm that applicants can follow advanced courses. Comprehensive universities exist but are rare. Citizens never “graduate”; they “have studied at” an IHE.
 
 → See: [**Experimental Cities — Education and Lifelong Learning**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 

@@ -19,7 +19,7 @@ redirect_from:
 
 ### Definition 
 
-**23** cities established around the globe as centers for conducting various social experiments aimed at creating a safe and happy living environment for everyone. These cities were formed by carving out portions of territories from several existing nations at the time. However, they were completely independent cities, both administratively and judicially, beyond the reach of the constitutions and laws of the countries that ceded the land. In everyday conversation, they are often abbreviated as "**Experi-City**" or "**Experi-Cities**."
+**23** cities established around the globe as centers for conducting various social experiments aimed at creating a safe and happy living environment for everyone. These cities were formed by carving out portions of territories from several existing nations at the time. However, they were completely independent cities, both administratively and judicially, beyond the reach of the constitutions and laws of the countries that ceded the land. In everyday conversation, they are often abbreviated as “**Experi-City**” or “**Experi-Cities**.”
 [**Hanasaka**](./HanasakaCity.md), **Kochipina,** and **Nadiapolis** featured in this story are the Experimental Cities.
 
 ---
@@ -31,35 +31,35 @@ The **League of Experimental Cities** is an international organization governing
 
 ## Conceptual framework for the governance and management of Experimental Cities
 
-## 1. **"Philosophy"**
+## 1. **“Philosophy”**
 
-The founding moral creed proclaimed by the League of Experimental Cities, declaring every person's right to a life free from poverty, violence, and unjust rule. It is formally known as the **"Philosophy of the Experimental Cities."**
+The founding moral creed proclaimed by the League of Experimental Cities, declaring every person’s right to a life free from poverty, violence, and unjust rule. It is formally known as the **“Philosophy of the Experimental Cities.”**
 
 The text of the “Philosophy of the Experimental Cities” established by the League of Experimental Cities is as follows.
 
-"**We understand that all people have the right to coexist in peace and pursue happiness in a society free from poverty, violence, and unjust rule. To realize this, we, as citizens of the Experimental Cities, solemnly pledge on our honor to practice what we can daily and contribute to our planet and society.**"
+“**We understand that all people have the right to coexist in peace and pursue happiness in a society free from poverty, violence, and unjust rule. To realize this, we, as citizens of the Experimental Cities, solemnly pledge on our honor to practice what we can daily and contribute to our planet and society.**”
 
-## 2. **"Charter"**
+## 2. **“Charter”**
 
-The supreme legal framework established by the League of Experimental Cities, translating the Philosophy's founding ideals into binding obligations enforceable upon citizens, organizations, and the Governing Intelligence alike. It is formally known as the [**"Charter of the Experimental Cities."**](./Charter.md)
+The supreme legal framework established by the League of Experimental Cities, translating the Philosophy’s founding ideals into binding obligations enforceable upon citizens, organizations, and the Governing Intelligence alike. It is formally known as the [**“Charter of the Experimental Cities.”**](./Charter.md)
 
 The provisions of the “Charter of the Experimental Cities” established by the League of Experimental Cities are set forth [here](./Charter.md).
 
-## 3. **"SCA"** (Smart Community Architecture)
+## 3. **“SCA”** (Smart Community Architecture)
 
-This is the **fundamental design philosophy** and basic architecture used to manage Experimental Cities. It serves as the framework through which the cities' core philosophies are implemented via technology. In other words, the SCA embodies the principles of the “Philosophy of the Experimental Cities” and the “Charter of Experimental Cities” as the core design and operational philosophy underpinning each city’s information systems; similarly, the AI "Flora" was developed and is operated based on the SCA.
+This is the **fundamental design philosophy** and basic architecture used to manage Experimental Cities. It serves as the framework through which the cities’ core philosophies are implemented via technology. In other words, the SCA embodies the principles of the “Philosophy of the Experimental Cities” and the “Charter of Experimental Cities” as the core design and operational philosophy underpinning each city’s information systems; similarly, the AI “Flora” was developed and is operated based on the SCA.
 
-## 4. **"PSP"** (Public Service Platform)
+## 4. **“PSP”** (Public Service Platform)
 
-The **common information system infrastructure** that provides essential daily services to citizens. It integrates the city's administrative, legislative, and judicial functions into a unified complex. In other words, the PSP embodies the “SCA (Smart Community Architecture)” concept as a common platform for operating the information systems deployed in each city, enabling them to function not only within their own cities but also in coordination with other cities; Politis, Temis, and all other systems are operated on the PSP.
+The **common information system infrastructure** that provides essential daily services to citizens. It integrates the city’s administrative, legislative, and judicial functions into a unified complex. In other words, the PSP embodies the “SCA (Smart Community Architecture)” concept as a common platform for operating the information systems deployed in each city, enabling them to function not only within their own cities but also in coordination with other cities; Politis, Temis, and all other systems are operated on the PSP.
 
 ---
 <a id="GI"></a>
 # Governing Intelligence
 
-"**Governing Intelligence**" includes [the super-intelligence **Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html) and all systems under her command. Together, they manage laws, administration, and judiciary in Experimental Cities. This network protects citizens and ensures their happiness by handling policy and justice.
+“**Governing Intelligence**” includes [the super-intelligence **Flora**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html) and all systems under her command. Together, they manage laws, administration, and judiciary in Experimental Cities. This network protects citizens and ensures their happiness by handling policy and justice.
 
-The main city systems under Flora's direction are:
+The main city systems under Flora’s direction are:
 
 - **Politis:** policy-making and legislation
 - **Temis:** judicial decisions
@@ -107,36 +107,36 @@ Because Experimental Cities place a strong emphasis on self-sufficiency in food,
 
 Since Experimental Cities prohibit the serving or trading of meat from quadrupeds and birds, or any products derived from or prepared using such meat, all meat must be plant-based or cultured. 
 
-→ See: [**Restrictions on Citizen's Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
+→ See: [**Restrictions on Citizen’s Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
 
 ## **6. Restrictions on Car Ownership and Driving**
 
 - In Experimental Cities, private car ownership is generally prohibited. 
 - In Experimental Cities, manual driving by humans is strictly prohibited; control over vehicle movement is maintained by the traffic control system “Vulcan.” 
 
-→ See: [**Restrictions on Citizen's Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
+→ See: [**Restrictions on Citizen’s Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
 
 ## **7. E.E. (Establishment Era)**
 
-"**E.E.**" is an abbreviation for “Establishment Era,” the standard used for counting years in the Experiment Cities, including Hanasaka City. The first year that Hanasaka City and several other Experiment Cities were initially established is designated as the 1st year, written as "1 E.E."
+“**E.E.**” is an abbreviation for “Establishment Era,” the standard used for counting years in the Experiment Cities, including Hanasaka City. The first year that Hanasaka City and several other Experiment Cities were initially established is designated as the 1st year, written as “1 E.E.”
 
-- **Past Chronology:** The year immediately preceding **1 E.E.** is designated as **"0 E.E."**, and the year before that as **"-1 E.E."**. As the timeline moves further into the past, the negative integers increase (e.g., -2, -3, and so on).
+- **Past Chronology:** The year immediately preceding **1 E.E.** is designated as **“0 E.E.”**, and the year before that as **“-1 E.E.”**. As the timeline moves further into the past, the negative integers increase (e.g., -2, -3, and so on).
 
-- **Correspondence with the Gregorian Calendar:** The specific Gregorian year (A.D.) that coincides with **1 E.E.** (the year the first ten Experimental Cities were founded) is **not explicitly defined** within the narrative. This relationship is intentionally left to the reader's imagination.
+- **Correspondence with the Gregorian Calendar:** The specific Gregorian year (A.D.) that coincides with **1 E.E.** (the year the first ten Experimental Cities were founded) is **not explicitly defined** within the narrative. This relationship is intentionally left to the reader’s imagination.
 
 ## **8. The Principle of Renunciation of Origins**
 
 People seeking citizenship within the League of Experimental Cities must renounce their former nationality and titles of nobility or privileged status, abandon their original family names, and choose new surnames.
 
-The principle aims to prevent inherited status and past political or social divisions from determining a person's place in the community.
+The principle aims to prevent inherited status and past political or social divisions from determining a person’s place in the community.
 
-This principle is also based on the pragmatic realization that few people would volunteer to be "subjects" for social experiments if their backgrounds remained a barrier; thus, the city makes past status irrelevant to attract enough participants.
+This principle is also based on the pragmatic realization that few people would volunteer to be “subjects” for social experiments if their backgrounds remained a barrier; thus, the city makes past status irrelevant to attract enough participants.
 
 → See: [**Values and Social Participation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html)
 
 ## **9. The Principle of Non-Inquiry into Origins**
 
-Across all 23 Experimental Cities, citizens are generally prohibited from asking about or disclosing another person's origins, except where an unavoidable reason justifies it. The principle protects personal privacy and helps prevent lineage, nationality, and past social status from shaping present relationships.
+Across all 23 Experimental Cities, citizens are generally prohibited from asking about or disclosing another person’s origins, except where an unavoidable reason justifies it. The principle protects personal privacy and helps prevent lineage, nationality, and past social status from shaping present relationships.
 
 In Hanasaka, this principle is expressed in the slogan: “Once you live in Hanasaka, everyone is a Hanafolk.”
 
@@ -164,9 +164,9 @@ In Experimental Cities, minors from outside the city who are in financial distre
 
 ## **13. Education and Lifelong Learning**
 
-- **Compulsory Education:** Nine years' worth of elementary and middle school content is provided free by the city, with free choice of school, and most children finish around fifteen, though some finish earlier or later.
-- **Institutions of Higher Education (IHE):** There is no distinction between "high school" and "university"; all post-compulsory schools are called institutions of higher education, often shortened to "IHE," and citizens may enter them at any age.
-- **No Graduation:** Only elementary and middle schools have graduation, so citizens say they "have studied at" an IHE, never that they "graduated from" it.
+- **Compulsory Education:** Nine years’ worth of elementary and middle school content is provided free by the city, with free choice of school, and most children finish around fifteen, though some finish earlier or later.
+- **Institutions of Higher Education (IHE):** There is no distinction between “high school” and “university”; all post-compulsory schools are called institutions of higher education, often shortened to “IHE,” and citizens may enter them at any age.
+- **No Graduation:** Only elementary and middle schools have graduation, so citizens say they “have studied at” an IHE, never that they “graduated from” it.
 - **Low Fees:** Most IHEs teach work-relevant skills for fees low enough to be paid from the monthly UBI.
 - **Entry Conditions:** Some IHEs, whether universities or specialized schools, use entrance examinations only to confirm that applicants can follow advanced courses.
 - **Other Institutions:** Comprehensive universities exist but are rare, and research institutes and museums cover many fields.
@@ -196,7 +196,7 @@ Under [the Charter of the Experimental Cities](https://nyorogiraffe.github.io/Ex
 
 For Experimental Cities, Flora is arguably their most powerful weapon. Using a unique method, she generates offensive and defensive programs based on the citizens’ “Narrative Happiness,” and through a diverse array of tactics, she has become the strongest warrior in cyberspace.
 
-→ See: [**Flora's Defense and Offense Tactics**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
+→ See: [**Flora’s Defense and Offense Tactics**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Flora.html)
 
 ## Physical Space
 
@@ -224,7 +224,7 @@ In Experimental Cities, the main players in urban defense within the physical sp
 
 (2) Citizenship becomes invalid upon the death of the individual or after three years have elapsed since their survival could no longer be confirmed.
 
-(3) Moneta may issue a warning demanding corrective action to any individual who engages in conduct that is not a crime but is contrary to the Philosophy, the “Charter of Experimental Cities,” or city ordinances. The individual may bring the case to Temis. If the individual fails to correct such conduct within about one month, or repeats it, Temis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence, aiding hostile forces, or gravely injuring another person's dignity, Temis may revoke citizenship without a prior warning. A sentence of imprisonment always ends citizenship.
+(3) Moneta may issue a warning demanding corrective action to any individual who engages in conduct that is not a crime but is contrary to the Philosophy, the “Charter of Experimental Cities,” or city ordinances. The individual may bring the case to Temis. If the individual fails to correct such conduct within about one month, or repeats it, Temis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence, aiding hostile forces, or gravely injuring another person’s dignity, Temis may revoke citizenship without a prior warning. A sentence of imprisonment always ends citizenship.
 
 (4) A person whose citizenship is revoked under (3) must leave the city, or is imprisoned if they endanger others. Both may be imposed. A person who gives up citizenship under (1) may remain in the city as a non-citizen as long as they respect the Philosophy.
 
@@ -262,7 +262,7 @@ Cyber Experimental Cities are essentially “Experimental Cities” in virtual s
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 	- [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
 	- [**Hanasaka City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html)

@@ -15,12 +15,12 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-The morning after Castle Keep's destruction, the Kassen Representative Council convenes in emergency session. The members assess the fallout — from the mayor's suspicious public response to the international reaction — and confront the reality that Hanasaka has been gradually cornered. One voice, above all others, is desperately needed to steady the community. But that voice has fallen silent.
+The morning after Castle Keep’s destruction, the Kassen Representative Council convenes in emergency session. The members assess the fallout — from the mayor’s suspicious public response to the international reaction — and confront the reality that Hanasaka has been gradually cornered. One voice, above all others, is desperately needed to steady the community. But that voice has fallen silent.
 
 <details>
 <summary>Detailed Summary</summary>
-At 10 AM on June 30th, the Kassen Representative Council convenes without Kasga. Castle Keep has burned to its frame and been extinguished after six hours — with no casualties, thanks to Haruki's preemptive evacuation the previous night. 
-Prime Minister Matsudaira of Moto contacts Castle Office directly: he fears Mayor Goblino lacks the capacity to manage the crisis, and asks that someone with genuine moral authority urgently address the city before grief turns to retaliatory violence. Mayor Goblino's own press conference is read as an attempt to position the city as the castle's rightful protector, setting up a renewed push for Castle Park's ownership. Fighters across the community, meanwhile, post heartfelt messages online: grieving the castle, blaming themselves for failing to protect it, and calling for Kasga. 
+At 10 AM on June 30th, the Kassen Representative Council convenes without Kasga. Castle Keep has burned to its frame and been extinguished after six hours — with no casualties, thanks to Haruki’s preemptive evacuation the previous night. 
+Prime Minister Matsudaira of Moto contacts Castle Office directly: he fears Mayor Goblino lacks the capacity to manage the crisis, and asks that someone with genuine moral authority urgently address the city before grief turns to retaliatory violence. Mayor Goblino’s own press conference is read as an attempt to position the city as the castle’s rightful protector, setting up a renewed push for Castle Park’s ownership. Fighters across the community, meanwhile, post heartfelt messages online: grieving the castle, blaming themselves for failing to protect it, and calling for Kasga. 
 The Council recognizes that Kasga alone can speak to that grief and prevent escalation into violence. But Lerhi reports she collapsed that morning upon hearing the news and is resting in a clinic in Guam. The Council turns to Club Manager Aila — and Sapphire West — asking whether Keiko might be the one to reach her.
 </details>
 
@@ -154,17 +154,17 @@ Prishaはそう言って腕を組み, Ailaを見据えて, “どう思われま
 
 ---
 <a id="chapter2.10"></a>
-## Chapter 2.10: Keiko's Persuasion
+## Chapter 2.10: Keiko’s Persuasion
 
 ### Overview (Spoiler-Free)
 
-A terrorist group issues a chilling statement claiming responsibility for the Keep's destruction and threatening Kasga's life. With Hanasaka on edge and Kasga's voice desperately needed to prevent the situation from spiraling, Club Manager Aila turns to a messenger: Keiko. The chapter follows Keiko's attempt to reach Kasga by phone — and the unpredictable direction that conversation takes.
+A terrorist group issues a chilling statement claiming responsibility for the Keep’s destruction and threatening Kasga’s life. With Hanasaka on edge and Kasga’s voice desperately needed to prevent the situation from spiraling, Club Manager Aila turns to a messenger: Keiko. The chapter follows Keiko’s attempt to reach Kasga by phone — and the unpredictable direction that conversation takes.
 
 <details>
 <summary>Detailed Summary</summary>
-A group calling itself the "Hanasaka Citizens Liberation Front" claims responsibility for the Keep's destruction and threatens to publicly behead Kasga before year's end. 
-With Kasga's calming voice urgently needed, Club Manager Aila and Captain Soa summon Keiko and ask her to call Kasga directly — knowing Kasga has opened a private monthly communication channel for her alone. Keiko doubts she can persuade someone far more intelligent than herself, but Soa challenges her directly: what does it mean to be the strongest Fighter? 
-Alone in the room, Keiko calls five times before Kasga answers — only to find her in a deeply fragile state, saying she is a burden to everyone and wants to disappear. Keiko responds not with comfort but with escalating frustration: villains are always in the wrong, and Kasga's role is to protect people with love and courage. When Kasga dismisses this as naive, Keiko shouts at her, calls her a fool, and bursts into tears. The raw emotional outburst breaks through Kasga's despair. She declares she will return to Hanasaka the next day — and speak to everyone as Unifier.
+A group calling itself the “Hanasaka Citizens Liberation Front” claims responsibility for the Keep’s destruction and threatens to publicly behead Kasga before year’s end. 
+With Kasga’s calming voice urgently needed, Club Manager Aila and Captain Soa summon Keiko and ask her to call Kasga directly — knowing Kasga has opened a private monthly communication channel for her alone. Keiko doubts she can persuade someone far more intelligent than herself, but Soa challenges her directly: what does it mean to be the strongest Fighter? 
+Alone in the room, Keiko calls five times before Kasga answers — only to find her in a deeply fragile state, saying she is a burden to everyone and wants to disappear. Keiko responds not with comfort but with escalating frustration: villains are always in the wrong, and Kasga’s role is to protect people with love and courage. When Kasga dismisses this as naive, Keiko shouts at her, calls her a fool, and bursts into tears. The raw emotional outburst breaks through Kasga’s despair. She declares she will return to Hanasaka the next day — and speak to everyone as Unifier.
 </details>
 
 ### Scene 2.10.1: 

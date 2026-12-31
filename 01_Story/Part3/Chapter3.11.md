@@ -10,16 +10,16 @@ tags:
 ---
 # Part 3: The Ninth Autumn
 <a id="chapter3.11"></a>
-## Chapter 3.11: Garnet East's Onslaught
+## Chapter 3.11: Garnet East’s Onslaught
 
 ### Overview (Spoiler-Free)
 
-November 4th brings the final match of the Autumn Kassen Games: Sapphire West versus Garnet East, with the championship — and the right to guard Hanasaka Castle's Main Keep — on the line. For Keiko, the stakes go beyond the title: she has long set her sights on defeating the legendary Captain Don, the fighter widely regarded as Hanasaka's strongest. But Don arrives with his own quiet resolve, and Sapphire must weather a relentless assault to stay in contention.
+November 4th brings the final match of the Autumn Kassen Games: Sapphire West versus Garnet East, with the championship — and the right to guard Hanasaka Castle’s Main Keep — on the line. For Keiko, the stakes go beyond the title: she has long set her sights on defeating the legendary Captain Don, the fighter widely regarded as Hanasaka’s strongest. But Don arrives with his own quiet resolve, and Sapphire must weather a relentless assault to stay in contention.
 
 <details>
 <summary>Detailed Summary</summary>
-The Autumn Games' final match pits Sapphire West against Garnet East, with the winner claiming the championship and the coveted Main Keep Area defense rights. For Keiko, defeating Captain Don is a personal milestone: she sees it as the minimum requirement to be recognized as Kasga's true protector. Don, for his part, has privately resolved to retire once Keiko beats him — a quiet act of respect for her brother Kagero, whom he accidentally injured years ago.
-In the first half, Garnet newcomers Ares and Fei each try to make their mark against Keiko and are dispatched swiftly. Garnet's FAS leaders Harimou, Buaya, and Saza push hard, and Keiko executes a bold counterstrategy to neutralize each in turn — though not without cost. In Team Match T2, Don himself charges the front line, and his devastating power puts Vice-Leader Falcon out of action with a severe strike to the ribs. Despite the blow, Sapphire holds on, and the half ends at 2–2.
+The Autumn Games’ final match pits Sapphire West against Garnet East, with the winner claiming the championship and the coveted Main Keep Area defense rights. For Keiko, defeating Captain Don is a personal milestone: she sees it as the minimum requirement to be recognized as Kasga’s true protector. Don, for his part, has privately resolved to retire once Keiko beats him — a quiet act of respect for her brother Kagero, whom he accidentally injured years ago.
+In the first half, Garnet newcomers Ares and Fei each try to make their mark against Keiko and are dispatched swiftly. Garnet’s FAS leaders Harimou, Buaya, and Saza push hard, and Keiko executes a bold counterstrategy to neutralize each in turn — though not without cost. In Team Match T2, Don himself charges the front line, and his devastating power puts Vice-Leader Falcon out of action with a severe strike to the ribs. Despite the blow, Sapphire holds on, and the half ends at 2–2.
 Throughout the match, Keiko is visibly subdued — Akio, whose presence has always sharpened her performance, is not among the Inspectors on duty, and she quietly notices.
 </details>
 

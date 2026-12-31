@@ -14,13 +14,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-EIS manager Julia convenes a team meeting to discuss the growing threats against Hanasaka and the Kassen community, including a rival league and rising calls to abolish Kassen. Akio and Yugo are then sent to meet Mogla, a police intelligence officer who moonlights as a well-known Kassen analyst, for an informal dinner. Their conversation gradually unravels the political landscape behind the recent incidents — and ends with a startling development tied to Akio's stone-collecting app.
+EIS manager Julia convenes a team meeting to discuss the growing threats against Hanasaka and the Kassen community, including a rival league and rising calls to abolish Kassen. Akio and Yugo are then sent to meet Mogla, a police intelligence officer who moonlights as a well-known Kassen analyst, for an informal dinner. Their conversation gradually unravels the political landscape behind the recent incidents — and ends with a startling development tied to Akio’s stone-collecting app.
 
 <details>
 <summary>Detailed Summary</summary>
 Julia calls an EIS team meeting to address growing threats: illegal lethal versions of Kassen are spreading, abolition calls are rising, and the rival Kassen Liberty League — which permits exoskeletons and lighter restrictions — has become a serious competitor. 
-Julia then arranges for Akio and Yugo to meet Mogla, a police cyber-intelligence officer secretly known to the Kassen community as the respected analyst "Albow." Over dinner, Mogla explains that conspiracy theories targeting Kasga and Castle Office are being exploited by two competing factions — those who want Kasga elevated to mayor, and those who want her neutralized — and that Flora using Kasga as a moral compass is likely a false but politically convenient rumor. More critically, he reveals that Mayor Goblino and Castle Office are now in secret open conflict. Akio, pressed by Mogla's probing questions, articulates a firm conviction: Kasga must be protected, and for that reason, both Kassen and the Philosophy must be defended. 
-The chapter ends with Akio's Stone Souls app delivering its cryptic poem as an emergency alert — prompting Mogla to receive a message designating Akio and his black stone as priority protected persons.
+Julia then arranges for Akio and Yugo to meet Mogla, a police cyber-intelligence officer secretly known to the Kassen community as the respected analyst “Albow.” Over dinner, Mogla explains that conspiracy theories targeting Kasga and Castle Office are being exploited by two competing factions — those who want Kasga elevated to mayor, and those who want her neutralized — and that Flora using Kasga as a moral compass is likely a false but politically convenient rumor. More critically, he reveals that Mayor Goblino and Castle Office are now in secret open conflict. Akio, pressed by Mogla’s probing questions, articulates a firm conviction: Kasga must be protected, and for that reason, both Kassen and the Philosophy must be defended. 
+The chapter ends with Akio’s Stone Souls app delivering its cryptic poem as an emergency alert — prompting Mogla to receive a message designating Akio and his black stone as priority protected persons.
 </details>
 
 ### Scene 1.10.1: 
@@ -313,7 +313,7 @@ Akioは, MoglaがStone Soulsの概要は理解しているように思えたの�
 
 “Castle will fall to dust,
 As spring sun sinks to night. 
-Flower garden's god,
+Flower garden’s god,
 Will have lost all faith. 
 You who hold the black stone,
 Go towards the blue light.”
@@ -336,7 +336,7 @@ YugoがAkioよりも先に正解にたどり着き, Akioもすぐに合点した
 
 そして, “spring sun”が人を指しているのであれば, “sink”とは命が尽きることを意味しているのは明らかだった. 
 
-Moglaは, グラスに残っていたビールを飲み干したうえで, “その次の, ‘Flower garden's god’はHanasakaをつかさどるFloraを指しているんでしょうね.  つまり, 先日, Hanasaka CastleのKeep Areaにある店舗が火事に遭いましたが, それよりももっと大きな, 城の何かが崩れ落ちるぐらいの災いが起きて, そして言いたくはないですが, Kasgaさんが亡くなり, さらにFloraがシステムダウンしてHanasakaの機能が停止して, 市民の信頼を失ってしまう.  まあ, そういうことを言いたいんでしょう.”と読み解いた.  そしてやや目を細め, “文才をひけらかしたい過激なRusty-believersがそうであってほしいと望んで作ったような文章ですけど...”と言って, 鼻で笑った. 
+Moglaは, グラスに残っていたビールを飲み干したうえで, “その次の, ‘Flower garden’s god’はHanasakaをつかさどるFloraを指しているんでしょうね.  つまり, 先日, Hanasaka CastleのKeep Areaにある店舗が火事に遭いましたが, それよりももっと大きな, 城の何かが崩れ落ちるぐらいの災いが起きて, そして言いたくはないですが, Kasgaさんが亡くなり, さらにFloraがシステムダウンしてHanasakaの機能が停止して, 市民の信頼を失ってしまう.  まあ, そういうことを言いたいんでしょう.”と読み解いた.  そしてやや目を細め, “文才をひけらかしたい過激なRusty-believersがそうであってほしいと望んで作ったような文章ですけど...”と言って, 鼻で笑った. 
 
 “確かに, Floraのシステムダウンまで望んでいるとしたら, 市長ではなく, Rusty-believersでしょうね.  やはり, 彼らに対する警戒も解けないですね.”
 

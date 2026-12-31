@@ -15,12 +15,12 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-As November 9th draws closer, the cult organization Awakeners steps up its covert operations inside Hanasaka City. Kagero and Sawae, owners of workshop Nemophila, are lured to a secluded café by Sawae's old friend Kaya, an Awakeners operative. What begins as an emotional conversation gradually turns dangerous, as the couple realizes the meeting may not be what it seems — and the police may already be watching.
+As November 9th draws closer, the cult organization Awakeners steps up its covert operations inside Hanasaka City. Kagero and Sawae, owners of workshop Nemophila, are lured to a secluded café by Sawae’s old friend Kaya, an Awakeners operative. What begins as an emotional conversation gradually turns dangerous, as the couple realizes the meeting may not be what it seems — and the police may already be watching.
 
 <details>
 <summary>Detailed Summary</summary>
-Kagero and Sawae are summoned to a dim back room of a café in Pegasus by Kaya, Sawae's college friend and a two-star Awakeners operative. Kaya rails against Hanasaka's treatment of her arrested husband Lui, then shocks the couple by revealing that Awakeners operatives have already moved to abduct Lui from their home. She demands that Kagero and Sawae leave Hanasaka with her immediately. When they refuse, she threatens to have them forcibly removed.
-Unknown to Kaya, the police have been tailing the group all along, monitoring the room via mech-roaches. Kagero spots one on the ceiling and names it aloud, prompting a police officer to knock on the door moments later. The officer reveals that Awakeners operatives attempting to abduct Lui from the couple's home were intercepted by an unexpected visitor with martial arts skills, leaving Lui safe.
+Kagero and Sawae are summoned to a dim back room of a café in Pegasus by Kaya, Sawae’s college friend and a two-star Awakeners operative. Kaya rails against Hanasaka’s treatment of her arrested husband Lui, then shocks the couple by revealing that Awakeners operatives have already moved to abduct Lui from their home. She demands that Kagero and Sawae leave Hanasaka with her immediately. When they refuse, she threatens to have them forcibly removed.
+Unknown to Kaya, the police have been tailing the group all along, monitoring the room via mech-roaches. Kagero spots one on the ceiling and names it aloud, prompting a police officer to knock on the door moments later. The officer reveals that Awakeners operatives attempting to abduct Lui from the couple’s home were intercepted by an unexpected visitor with martial arts skills, leaving Lui safe.
 The standoff ends when Kaya opens the door and armed officers enter. As Kagero and Sawae are escorted out, a man hidden in a secret basement room beneath the café fires a rocket launcher up into the room above, killing Kaya and two police officers and wounding three civilians.
 </details>
 
@@ -254,9 +254,9 @@ Four days after the Pegasus Incident, EIS Manager Julia visits workshop Nemophil
 
 <details>
 <summary>Detailed Summary</summary>
-Following the Pegasus Incident, Awakeners is provisionally designated a criminal organization and quickly backs down, issuing a public apology. Julia, injured in a confrontation with Awakeners operatives at Kagero's home days earlier, visits Nemophila with Akio as Lerhi's authorized representative. She reveals the true purpose of the special swords: they are not combat weapons but identification flags that allow Hanasaka Castle's defensive combat robots to distinguish allies from enemies. She urges Kagero to deliver at least Keiko's sword before November 7th.
-Kagero confesses he stalled the order because he feared the swords would send Keiko into a lethal battle. Julia reassures him that the robots do the fighting, not the Fighters. Moved, Kagero agrees to deliver Keiko's sword, then makes a startling request: that Akio personally hand it to Keiko, citing data showing her combat win rate in Singles Match jumps from sixty to ninety percent when she receives her weapon directly from him.
-Throughout the meeting, Julia is disturbed by Akio's uncharacteristically flat, unreadable demeanor — and leaves with a growing sense that something is seriously wrong.
+Following the Pegasus Incident, Awakeners is provisionally designated a criminal organization and quickly backs down, issuing a public apology. Julia, injured in a confrontation with Awakeners operatives at Kagero’s home days earlier, visits Nemophila with Akio as Lerhi’s authorized representative. She reveals the true purpose of the special swords: they are not combat weapons but identification flags that allow Hanasaka Castle’s defensive combat robots to distinguish allies from enemies. She urges Kagero to deliver at least Keiko’s sword before November 7th.
+Kagero confesses he stalled the order because he feared the swords would send Keiko into a lethal battle. Julia reassures him that the robots do the fighting, not the Fighters. Moved, Kagero agrees to deliver Keiko’s sword, then makes a startling request: that Akio personally hand it to Keiko, citing data showing her combat win rate in Singles Match jumps from sixty to ninety percent when she receives her weapon directly from him.
+Throughout the meeting, Julia is disturbed by Akio’s uncharacteristically flat, unreadable demeanor — and leaves with a growing sense that something is seriously wrong.
 </details>
 
 ### Scene 3.9.1: 

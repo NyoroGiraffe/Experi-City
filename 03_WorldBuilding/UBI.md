@@ -59,19 +59,19 @@ Rent is based on floor area, at about 4 XC per square meter, and is adjusted by 
 
 ### Experi-Coins (XC)
 
- The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **"XC"** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city's Governing Intelligence through its currency management system, [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta). It serves as the fundamental unit of value for all transactions within the city's borders.
+ The unified electronic currency used across all 23 Experimental Cities is known as **Experi-Coins**, commonly abbreviated and pronounced as **“XC”** (eksi). Unlike traditional national currencies, XC is a closed-loop digital credit system managed entirely by the city’s Governing Intelligence through its currency management system, [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta). It serves as the fundamental unit of value for all transactions within the city’s borders.
 
 ---
 
-### Key Mechanism: "Perishable" Design & Circulation Logic
+### Key Mechanism: “Perishable” Design & Circulation Logic
 
-To prevent the stagnant accumulation of wealth and encourage a healthy economic flow, XC is designed to be **“perishable”** and distributed in virtual **"monthly boxes."** This system is built upon several unique technical and economic rules: 
+To prevent the stagnant accumulation of wealth and encourage a healthy economic flow, XC is designed to be **“perishable”** and distributed in virtual **“monthly boxes.”** This system is built upon several unique technical and economic rules: 
 
 - **The One-Year Expiry:** Each XC unit has a **one-year expiration date**. Any coins remaining in a box after twelve months simply vanish from the digital wallet unless returned to the city.
 
-- **The "First-In, First-Out" (FIFO) Spending Principle:** The city’s dedicated wallet app is programmed to automatically prioritize spending from the **oldest available box**. This ensures that citizens use their soon-to-expire credits first, maximizing the utility of their income. 
+- **The “First-In, First-Out” (FIFO) Spending Principle:** The city’s dedicated wallet app is programmed to automatically prioritize spending from the **oldest available box**. This ensures that citizens use their soon-to-expire credits first, maximizing the utility of their income. 
 
-- **The Return and Re-issuance Mechanism:** Citizens have the option to "return" or "deposit" their excess XC back to the city's treasury. While these coins do not accrue interest, they are not permanently confiscated. **Upon a citizen's request after a designated period**, the city (i. e. the Governing Intelligence) **re-issues** the equivalent amount in a **new monthly box** with a fresh expiration date. This allows for long-term planning without the inflationary pressure of traditional interest, provided the citizen proactively manages their assets. 
+- **The Return and Re-issuance Mechanism:** Citizens have the option to “return” or “deposit” their excess XC back to the city’s treasury. While these coins do not accrue interest, they are not permanently confiscated. **Upon a citizen’s request after a designated period**, the city (i. e. the Governing Intelligence) **re-issues** the equivalent amount in a **new monthly box** with a fresh expiration date. This allows for long-term planning without the inflationary pressure of traditional interest, provided the citizen proactively manages their assets. 
   Civic Bonds serve a different purpose from personal savings. When citizens purchase these bonds, their XC contribution is not returned as money. Instead, they receive agreed non-monetary priority-use or access rights, which may cover services beyond the project being funded. This allows citizens to support large-scale collective projects without creating a permanent store of non-perishable money. Further details are provided in _Property and Wealth_.
 
 - **Non-Bankable Currency:** XC cannot be deposited into traditional commercial banks to accumulate interest, nor can it be used as collateral in the conventional sense. The currency exists solely within the city’s proprietary digital ecosystem, ensuring that money remains a medium of exchange rather than a tool for capital accumulation.
@@ -81,9 +81,9 @@ To prevent the stagnant accumulation of wealth and encourage a healthy economic 
 
 A child is an independent person, not the property of the parents. Every citizen, including every newborn, therefore has a separate XC account. The same is true of **supported adults**: people aged 18 or older who cannot manage daily life alone.
 
-**No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else's money.
+**No other human may operate these accounts, not even a parent.** The account holder may spend from the account, and [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city’s currency management system, does the rest. Citizens trust a system without personal desires more than they trust a person who handles someone else’s money.
 
-- **Payments:** As a rule, a person's own expenses are paid from that person's own account. Moneta pays for what the account holder needs, such as clothing, study materials, tuition for higher education, and their share of the rent, water, and electricity. It never uses the XC for another person's benefit, such as repaying a parent's debt.
+- **Payments:** As a rule, a person’s own expenses are paid from that person’s own account. Moneta pays for what the account holder needs, such as clothing, study materials, tuition for higher education, and their share of the rent, water, and electricity. It never uses the XC for another person’s benefit, such as repaying a parent’s debt.
 - **Children under 8:** Unused XC is not returned for re-issuance. It simply expires after one year.
 - **Children aged 8 or older:** They may return XC for re-issuance by their own choice, under the same rules as adults. Because their own expenses are paid from the same account, large sums rarely build up in practice.
 - **Supported adults:** They may also return XC by their own choice, expressed in any way they can. If a person cannot express a choice, Moneta follows wishes they expressed earlier. Otherwise it returns XC only for a specific future need of that person, and the rest expires.
@@ -93,12 +93,12 @@ A child is an independent person, not the property of the parents. Every citizen
 
 **The Family Support Addition**
 
-Families buy food and other shared goods for the people they live with. Because they cannot use those people's accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of parents with parental authority and supporters who live with them. Those who live apart do not receive the addition, because their living costs do not rise.
+Families buy food and other shared goods for the people they live with. Because they cannot use those people’s accounts, they would otherwise pay out of their own pocket. The city therefore adds to the UBI of parents with parental authority and supporters who live with them. Those who live apart do not receive the addition, because their living costs do not rise.
 
 - **Amount:** As a rule, 200 XC per month, or 20 percent of UBI, for each child or supported adult in the household. Moneta may add more for individual needs, such as special food or intensive care.
 - **How it is shared:** If two parents or supporters live with the person, each receives half unless they agree otherwise. If only one does, that one receives the full amount. If a child lives in two homes by turns, it is divided by the number of days in each. A single parent living with one child receives 1,200 XC in total. Two parents with one child receive 1,100 XC each, and with two children, 1,200 XC each.
-- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at Citizen Cafeterias are free, and Moneta pays the person's share of housing costs from the person's own account.
-- **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people's needs.
+- **What it covers:** Mainly food eaten at home, at about 6 to 7 XC per day. Meals at Citizen Cafeterias are free, and Moneta pays the person’s share of housing costs from the person’s own account.
+- **During a sanction:** A sanction against a family member does not affect the accounts of the people in their care. The addition also continues, but Moneta spends it directly on those people’s needs.
 
 This addition is consistent with Article 2 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html), which permits different treatment only when it is grounded in objective necessity. Every citizen receives the same basic UBI. The addition covers the real cost of caring for someone. It is not a reward for having children, and it does not favor any particular form of family.
 
@@ -130,22 +130,22 @@ Personal savings through the Return and Re-issuance Mechanism help citizens plan
 
 The UBI system is supported by several complementary economic arrangements. Perishable XC encourages the circulation of purchasing power rather than its indefinite accumulation, while public land ownership and low-cost housing reduce the amount of income citizens need for basic living. Local production of essential resources, such as food and energy, further reduces dependence on outside markets and exposure to external price shocks.
 
-Together, these arrangements help control living costs, limit the concentration of wealth, and support the long-term sustainability of UBI. Each serves a different purpose: XC governs the circulation of monetary value, public land ownership helps keep housing affordable, and local production strengthens the city's material and economic resilience.
+Together, these arrangements help control living costs, limit the concentration of wealth, and support the long-term sustainability of UBI. Each serves a different purpose: XC governs the circulation of monetary value, public land ownership helps keep housing affordable, and local production strengthens the city’s material and economic resilience.
 
-However, the circulation of currency alone cannot guarantee economic sustainability. The system ultimately depends on the city's ability to produce and manage the goods, services, energy, and other resources needed to support its citizens.
+However, the circulation of currency alone cannot guarantee economic sustainability. The system ultimately depends on the city’s ability to produce and manage the goods, services, energy, and other resources needed to support its citizens.
 
 ---
 
 ### Safeguarding the Community Philosophy
 
-While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident's actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free Citizen Cafeteria meals, basic medical care, and their home.
+While XC is essential for daily life, it also functions as a tool for maintaining social order. The Experi-Cities are founded as communities for those who share a specific **founding philosophy**. If a resident’s actions or public rhetoric significantly undermine or disparage this philosophy, the Governing Intelligence reserves the right to **freeze their XC accounts** as a sanction. This mechanism is intended to protect the integrity and peace of the community, though critics often argue it functions as a potent method of ideological control. A citizen whose account is frozen keeps access to free Citizen Cafeteria meals, basic medical care, and their home.
 
 → See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)

@@ -15,7 +15,7 @@ In [Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuil
 
 ## Why the Rules Exist
 
-Citizens come from many countries, and the same letters are read differently in different languages. If everyone kept the spelling of their homeland, neighbors could not read each other's names. A fixed link between spelling and sound also helps AI systems process speech and text without guessing.
+Citizens come from many countries, and the same letters are read differently in different languages. If everyone kept the spelling of their homeland, neighbors could not read each other’s names. A fixed link between spelling and sound also helps AI systems process speech and text without guessing.
 
 For this reason, people from countries that already use the alphabet may also have to change their spelling when they become citizens.
 
@@ -83,7 +83,7 @@ Consonants that stand alone are easily missed, especially at the end of a word.
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)

@@ -14,13 +14,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Yugo, Akio's fellow Inspector — for dinner at a restaurant outside the city. Their conversation touches on Keiko's preparations for the coming threat, her brother Kagero's situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
+Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Yugo, Akio’s fellow Inspector — for dinner at a restaurant outside the city. Their conversation touches on Keiko’s preparations for the coming threat, her brother Kagero’s situation, and a meaningful gift from a close friend. Meanwhile, Mogla and his partner are watching from the shadows — and Keiko surprises everyone.
 
 <details>
 <summary>Detailed Summary</summary>
-Lui Cefiro — a Moto police officer studying Hanasaka's law enforcement model and Yugo's older half-brother — invites Keiko to dinner outside the city, hoping to cultivate her trust for intelligence purposes and dissuade her from confronting the coming attackers. 
-The terrorist group has just issued a second statement, vowing to destroy Kasga and the castle within 100 days of August 1st, which means by November 9th. Over dinner, Lui expresses concern about Keiko's plan to obtain a security guard license and fight. Keiko is entirely unperturbed: she is already studying for the qualification and has simply decided the enemy will lose. The chapter also reveals the backstory of Kagero's career-ending accident and how Lui came to advise him on running Workshop Nemophila. Lui gives Keiko a sapphire ring for her upcoming birthday, which she accepts warmly. Keiko shares that her most memorable gift was a calligraphy card from Chammei, inscribed with a line from the Analects — "My way is all along one thread." 
-As the dinner ends, Keiko spots a hidden mech-roach listening device and neutralizes it with a thrown spoon. Mogla and his partner, who had been surveilling Lui and hoping to catch him leaking classified information, watch the whole scene unfold — and come away deeply impressed by Keiko's unshakeable composure and instincts.
+Lui Cefiro — a Moto police officer studying Hanasaka’s law enforcement model and Yugo’s older half-brother — invites Keiko to dinner outside the city, hoping to cultivate her trust for intelligence purposes and dissuade her from confronting the coming attackers. 
+The terrorist group has just issued a second statement, vowing to destroy Kasga and the castle within 100 days of August 1st, which means by November 9th. Over dinner, Lui expresses concern about Keiko’s plan to obtain a security guard license and fight. Keiko is entirely unperturbed: she is already studying for the qualification and has simply decided the enemy will lose. The chapter also reveals the backstory of Kagero’s career-ending accident and how Lui came to advise him on running Workshop Nemophila. Lui gives Keiko a sapphire ring for her upcoming birthday, which she accepts warmly. Keiko shares that her most memorable gift was a calligraphy card from Chammei, inscribed with a line from the Analects — “My way is all along one thread.” 
+As the dinner ends, Keiko spots a hidden mech-roach listening device and neutralizes it with a thrown spoon. Mogla and his partner, who had been surveilling Lui and hoping to catch him leaking classified information, watch the whole scene unfold — and come away deeply impressed by Keiko’s unshakeable composure and instincts.
 </details>
 
 ### Scene 2.13.1: 
@@ -410,7 +410,7 @@ Lemolainは, 今日, すなわち8月4日を特別な日として自らの記憶
 >
 >The following sentence “夫子之道, 忠恕而已矣” is read as “夫子 (ふうし) の道は忠恕 (ちゅうじょ) のみ” (Huushi no Michi wa Chuujo Nomi.) in Japanese.
 >
->“吾道一以之貫” roughly translates to “My way is all along one thread.” in English, and “夫子之道, 忠恕而已矣” translates to “The Master's way is simply to show consideration to others.” However, there are various translations, so if you are interested, please look into them.
+>“吾道一以之貫” roughly translates to “My way is all along one thread.” in English, and “夫子之道, 忠恕而已矣” translates to “The Master’s way is simply to show consideration to others.” However, there are various translations, so if you are interested, please look into them.
 
 ---
 [<- Previous](Chapter2.11-2.12.md) | [-> Next](Chapter2.14-2.15.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

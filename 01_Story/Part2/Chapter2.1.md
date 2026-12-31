@@ -14,12 +14,12 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Part 2 opens with a recap of Part 1's key events. Akio and Yugo share lunch after the Spring Games, and Yugo raises an observation about Keiko's unusually warm behavior toward Akio during the match. Their conversation leads Akio to open up about a painful childhood memory — one that shaped how he sees himself and his connection to Keiko.
+Part 2 opens with a recap of Part 1’s key events. Akio and Yugo share lunch after the Spring Games, and Yugo raises an observation about Keiko’s unusually warm behavior toward Akio during the match. Their conversation leads Akio to open up about a painful childhood memory — one that shaped how he sees himself and his connection to Keiko.
 
 <details>
 <summary>Detailed Summary</summary>
-Part 2 begins with a brief recap of Part 1's key events. 
-Over lunch after the Spring Games, Yugo tells Akio that the moment he found most memorable was Keiko's unusually familiar behavior toward Akio at the weapons counter — and wonders aloud whether she might have feelings for him. Inspectors are strictly prohibited from forming personal relationships with Fighters to ensure Equipment inspections remain impartial. Akio is rattled by Yugo's observation, but eventually shares a secret: he and Keiko were elementary school classmates. In fifth grade, Keiko challenged four boys who had been bullying her close friend. Akio followed in secret and stepped in when she was overwhelmed — only to be beaten badly and reduced to tears while Keiko held hers. The boys then redirected their cruelty at Akio, driving him to withdraw into himself. Keiko transferred schools shortly after, leaving a farewell letter and a photograph, both of which Akio still keeps. He insists she spoke warmly to him at the counter simply out of kindness. Yugo apologizes — but privately believes Keiko remembers exactly what Akio did for her.
+Part 2 begins with a brief recap of Part 1’s key events. 
+Over lunch after the Spring Games, Yugo tells Akio that the moment he found most memorable was Keiko’s unusually familiar behavior toward Akio at the weapons counter — and wonders aloud whether she might have feelings for him. Inspectors are strictly prohibited from forming personal relationships with Fighters to ensure Equipment inspections remain impartial. Akio is rattled by Yugo’s observation, but eventually shares a secret: he and Keiko were elementary school classmates. In fifth grade, Keiko challenged four boys who had been bullying her close friend. Akio followed in secret and stepped in when she was overwhelmed — only to be beaten badly and reduced to tears while Keiko held hers. The boys then redirected their cruelty at Akio, driving him to withdraw into himself. Keiko transferred schools shortly after, leaving a farewell letter and a photograph, both of which Akio still keeps. He insists she spoke warmly to him at the counter simply out of kindness. Yugo apologizes — but privately believes Keiko remembers exactly what Akio did for her.
 </details>
 
 ### Scene 2.1.1: 
