@@ -260,7 +260,7 @@ Akio shares the Black Stone's poem and its countdown to November 9th. Jasca resp
 
 ### Scene 2.15.1: 
 
-8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Hydrangea Stationの近くにある“Citizen Cafeteria” (略して"Citi-Cafe"と呼ばれることが多い) にプラプラ歩いて向かった. 
+8月31日, 在宅で仕事をしていたAkioは, 17時に終業し, Ortensia Stationの近くにある“Citizen Cafeteria” (略して"Citi-Cafe"と呼ばれることが多い) にプラプラ歩いて向かった. 
 
 市民権を有するすべての者に所定の“Experi-Coins”を毎月付与するUniversal Basic Income (UBI) によって, Hanasaka市民は最低限の所得は保障されてはいるが, それが直ちに衣食住に困らず健康的な生活を営めることを意味するかと言えば必ずしもそうではない.  得られた所得で不健康なものばかりを食べる人や, 自分の好きなことばかりにその所得を使って衣食住に十分に回さない人もいるからだ. 
 
@@ -272,7 +272,7 @@ Akio shares the Black Stone's poem and its countdown to November 9th. Jasca resp
 
 Citizen Cafeteriaではアルコール飲料の提供はなく, 市の健康管理システムがその人にとって健康的だと判断した飲食物しか選択できないし, 量も制限されている.  栄養はあるとしても飛び切りおいしいわけでもないし, 市外で生産されたものはほとんど味わえない.  それに宅配サービスもしていない.  従って, Citizen Cafeteriaでは得られないものがほしければ民間の飲食店を, お金 (Experi-Coins) を使って利用することになる. 
 
-AkioがCitizen CafeteriaのHydrangea店の入口から中に入ろうとした時, 後ろから, “おーい, Akioさん.”と声をかけられた.  振り返ると, 昨年までEISに所属し, 今はCastle Officeを離れているJascaが右手を挙げ, Akio本人だと確認できるとなお一層, 明るい笑顔を見せた. 
+AkioがCitizen CafeteriaのOrtensia店の入口から中に入ろうとした時, 後ろから, “おーい, Akioさん.”と声をかけられた.  振り返ると, 昨年までEISに所属し, 今はCastle Officeを離れているJascaが右手を挙げ, Akio本人だと確認できるとなお一層, 明るい笑顔を見せた. 
 
 “Jascaさん, お久しぶりです.  お, お元気ですか?”
 
@@ -400,7 +400,7 @@ JascaもMoglaと同じような反応を示したため, Akioは, この詩に�
 
 JascaはAkioの話を思わず真剣に聞いてしまった.  なぜなら, 彼もStone Soulsのユーザーだったからだ.  彼は趣味で絵を描きながら, ひそかに仕事もしていた.  Police DepartmentのCyber Patrol SectionのMoglaから委託を受けてひそかに様々な調査活動に協力していたのだ.  その依頼主からの勧めでこのアプリを使い始めていたのだが, 彼が集めた石たちが, 良き予言者である黒い石とフレンドになりたいとつぶやいていたことを思い出した. 
 
-*“なるほど..., 今日は何度かHydrangea Stationのほうに散策するようお告げがあったけど, どうやらAkioさんに会ったのは偶然ではないんだな.”*
+*“なるほど..., 今日は何度かOrtensia Stationのほうに散策するようお告げがあったけど, どうやらAkioさんに会ったのは偶然ではないんだな.”*
 
 Jascaは, 自分もユーザーであることを隠して, 普通の人であればAkioの話は滑稽に思えるので, 笑い出して見せた. 
 

@@ -68,7 +68,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
     - **Victoria (West District):** Home base of "Sapphire West," featuring Victoria Park and its statue of Nike.
     - **Verbena (South District):** Home base of "Topaz South," known for extensive athletic training facilities.
     - **Clematis (East District):** A commercial neighborhood celebrated for diverse international cuisines.
-    - **Hydrangea (East District):** A quiet residential district along a scenic canal zone.
+    - **Ortensia (East District):** A quiet residential district along a scenic canal zone.
 - **Hanasaka Castle & Castle Park:** A 1-square-kilometer historic pentagonal fortress at the city center, housing the Castle Office, Kassen Arena, and underground defensive facilities.
 
 #### **5. Economic Structure & Citizen Cafeterias**

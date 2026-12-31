@@ -258,7 +258,7 @@ Flora instructs that Akio himself must hand the sword to Keiko, touch her hand, 
 
 一方, この作戦を遂行するうえで何らかの重要な役割を持っている, 黒い石の持ち主であるAkioは, 護衛の警察官たちとともに, 少し時間をさかのぼった7時20分頃にCastle OfficeのUmber House内のPrincess Tree Hallに到着した.  6時15分にMoglaがJuliaに, これから彼をJuliaたちがいる場所まで連れて行く旨を連絡した後, 1時間以上かかったことになる. 
 
-Castel Parkの南西角の近くにあるPolice Headquartersの西隣にある病院から, Hanasaka CastleのPalaceまで, 地上を普通の大人が歩けば, Outer Moatから内側は上り坂が多いことを考えても, 30分もあれば着くが, 地下通路を使った場合は, 道が細くて暗くいうえに, 高低差もさらにあるため, その1.5倍はかかった. 
+Castle Parkの南西角の近くにあるPolice Headquartersの西隣にある病院から, Hanasaka CastleのPalaceまで, 地上を普通の大人が歩けば, Outer Moatから内側は上り坂が多いことを考えても, 30分もあれば着くが, 地下通路を使った場合は, 道が細くて暗くいうえに, 高低差もさらにあるため, その1.5倍はかかった. 
 
 加えて, 再び虫たちが襲って来ないか, 10人ほどの警察官が慎重に周りを調べながら進んだことと, Akio自身も含めて全員が宇宙飛行士のような全身を覆う防護服を着て移動したため, 通常の半分ぐらいの速さでしか歩けなかったこともあり, 思った以上に時間がかかった. 
 

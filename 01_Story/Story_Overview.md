@@ -264,6 +264,9 @@ Nyoro Giraffe
 **Ver. 1.2.15:** December 31, 2026
 - Some changes to Chapters 1.10 and 2.12.
 
+**Ver. 1.2.16:** December 31, 2026
+- Some changes to Chapters 1.5, 1.7, 2.2, 2.3, 2.8, 2.15, 3.14 and 3.19.
+
 ---
 
 [-> Go to **"Characters"**](../02_Characters/Characters.md)

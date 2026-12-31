@@ -34,7 +34,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 - **Date of Birth:** [October 10, -16 E.E.]
 - **Origin:** ["Moto" (Somewhere not Kansai area)] (“Moto natives”)
 - **Hanasaka Citizenship:** [Yes] 
-- **Residence:** [Hydrangea, the East, Hanasaka City] 
+- **Residence:** [Ortensia, the East, Hanasaka City] 
 - **Occupation:** 
 	- Originally an **Equipment Inspector**. (until Chapter 3.19)
 	- From the middle of Chapter 3.19, he becomes **Monica’s Secretary**. 
@@ -159,7 +159,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 	- Saza: teammate (Garnet East)
 - **Characteristics**: [Supportive/Caretaking]
 
-## Emilo
+## Emilio
 - Emilio, nicknamed "Elegant Lightning," is a Vice-Captain and Spear Fighter for Topaz South. Standing over 180 cm tall, this handsome former actor is the oldest of the "Three Lightning Spears". A charismatic narcissist, Emilio fights with graceful, dance-like precision. He moved to Hanasaka to escape ethnic discrimination in his homeland.
 - **Name:** [Emilio Tunde] 
 - **Alias / Nickname:** [Elegant Lightning] (Tunde brothers (Emilio, Abilio and Nelio) are called **“Three Lightning Spears”**.)
@@ -477,7 +477,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 - **Affiliation**: [Workshop Nemophila]
 - **Relationships**: 
 	- Keiko: younger sister
-	- Sawae Nemophila: wife and colleague
+	- Sawae Nemofila: wife and colleague
 	- Don:
 	  For the first nine years of Kassen, Kagero and Don were the only two individuals to ever earn the prestigious **"Apex Fighter" title**. They engaged in numerous famous matches, and Don still considers Kagero a **"battle friend"**.
 	  In 5 E.E., their competitive relationship took a tragic turn when Kagero suffered a career-ending injury during a match against Don. Don’s mech-horse trampled and kicked Kagero, resulting in **permanent paralysis of his legs**.
@@ -494,7 +494,7 @@ Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](
 - **Affiliation**: [Tokyo police authorities] (Until the Pegasus incident occurred, he had been on temporary assignment to Hanasaka City.)
 - **Relationships**: 
 	- Kaya: 
-	  **Lui Cefiro** is married to **Kaya**, while **Kagero Sacra** is married to **Sawae Nemophila**. The primary link between the two couples is the friendship between **Kaya and Sawae**, who have been close friends since their university days.
+	  **Lui Cefiro** is married to **Kaya**, while **Kagero Sacra** is married to **Sawae Nemofila**. The primary link between the two couples is the friendship between **Kaya and Sawae**, who have been close friends since their university days.
 	- Kagero: 
 	  Because of the connection between their wives, **Lui** acted as a consultant for **Kagero and Sawae**. He provided essential legal and accounting advice to help them manage **"Workshop Nemophila"**.
 	- Keiko: 

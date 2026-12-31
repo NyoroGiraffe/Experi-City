@@ -153,7 +153,7 @@ Northern-endのSapphire Westは, Keikoが, Kassenの規則上, 秒速4メート�
 
 “最初は先頭にいたけど, 少しずつ後退して, いつの間にかcenter-lineより後ろまで下がって味方に囲まれている感じになっているね.”
 
-Jemipinの感想にChammeiも同感だった.
+Jempinの感想にChammeiも同感だった.
 
 “そうね.  もっと強引に突き進むかと思ったけど, Sapphireとしては, Keikoさんが先頭に立って突撃することで味方の士気を上げながら, Keikoさん自身は, 馬上でspearを振り回すぐらいにして, 体力を温存させようとしているんだと思う.  Second-halfにAbilioさんとのSingles Matchが待っているからね.”
 
