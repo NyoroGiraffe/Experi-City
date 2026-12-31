@@ -69,7 +69,7 @@ Each spelling has only one reading. The reverse is not required: one sound may h
 | Double consonants | Held slightly longer | Toppo, Chammei |
 
 - **Letter pairs with *h* other than *ch* and *sh* are not used:** *dh, gh, kh, ph, rh, th, wh, zh*, and the like have no sound assigned to them. The judicial system is therefore written **Temis**, and the last name Nemofila takes **f** instead of *ph*.
-- In a name such as Lerhi, the *r* and the *h* are not a pair. They belong to separate syllables: *ler-hi*.
+- In a name such as Lerhi, the *r* and the *h* are not a pair. They belong to separate syllables: *ler-hi*. A spelling such as *Rhea*, where *rh* stands for one sound, is not used.
 
 ## Consonants Without a Vowel
 
