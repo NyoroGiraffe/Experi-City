@@ -174,6 +174,12 @@ In Experimental Cities, minors from outside the city who are in financial distre
 
 → See: [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 
+## **14. Names Spelled as They Sound**
+
+In Experimental Cities, the names of citizens and places are written in the alphabet and spelled the way they sound. Each spelling has only one reading, so people from any country, and AI systems, can read a name correctly. Citizens may therefore have to change the spelling used in their homeland.
+
+→ See: [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html)
+
 ---
 <a id="defense"></a>
 # Urban Defense

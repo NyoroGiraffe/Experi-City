@@ -114,6 +114,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 - **Nexus Unit & Smart Glasses:** Citizens carry screenless communication devices (Nexus Units) paired with Smart Glasses that project augmented reality (AR) overlays, navigation data, and real-time speech translation.
 - **Micro-Chip ID & AR First-Name Display:** Adult citizens carry hand-implanted micro-chips for identification and health tracking. Smart Glasses project each person's verified first name in AR within 5 meters to foster polite interaction.
+- **Names Spelled as They Sound:** Names of citizens and places follow one spelling system in which each spelling has a single reading (e.g., Pegasus is read *peh-gah-soos*). Words end only in a vowel, w, y, n, or s, and vowel length is not marked. Common nouns stay in ordinary English.
 - **People Without Implants:** Children before the end of puberty, adults with medical conditions, and visitors usually lack implanted chips. They may wear disposable adhesive chips, and mech-animals of various kinds automatically gather near anyone without a Nexus Unit or implanted chips. Anyone can call mech-animals for protection.
 - **Crime Prevention:** Systems predict situations, not people, and never label anyone as dangerous in advance. Interventions proceed in steps: warning both parties, restricting the aggressor, stopping by force (e.g., a mech-bee injecting an anesthetic or a mech-dog firing an anesthetic round), and, for repeated serious trouble, a temporary separate setting with medical support. The same applies to children, with care to avoid needless fear.
 - **Children's Data:** Parents have limited access to their children's data for protection, not ownership. Because Flora relates to each child one-to-one, the city's systems can override a parent's consent or refusal when the child's safety or upbringing requires it.
@@ -155,6 +156,7 @@ The work answers six common fears about AI-led societies (details: [Core Concept
 		- [**Self-Sufficiency and Resource Management**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/SSRM.html)
 		- [**Values and Social Participation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html)
 		- [**Restrictions on Citizens’ Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
+		- [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html)
 		- [**Technologies**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html)
 		- [**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 	- [**Hanasaka City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html)

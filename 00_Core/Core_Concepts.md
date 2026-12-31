@@ -470,7 +470,9 @@ Speech and text are instantly translated via AI, enabling seamless multilingual 
 
 **Standardized Naming (Short)**: Names use a unified alphabet to optimize translation.
 
-Proper nouns are written in a standardized format to reduce translation complexity.
+The names of people and places are spelled the way they sound, and each spelling has only one reading. This lets citizens from any country, and AI systems, read a name correctly.
+
+→ See: [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html)
 
 ---
 
