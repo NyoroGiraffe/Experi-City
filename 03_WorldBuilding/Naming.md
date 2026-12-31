@@ -19,9 +19,11 @@ Citizens come from many countries, and the same letters are read differently in 
 
 For this reason, people from countries that already use the alphabet may also have to change their spelling when they become citizens.
 
-**Example:** The district of **Pegasus** is read *peh-gah-soos*, not in the English way.
+**Example:** A place named **Pegasus** is read *peh-gah-soos*, not in the English way.
 
 ## What the Rules Cover
+
+The names given as examples in the tables on this page all appear in the novel [*Experi-City Hanasaka*](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html). A blank cell means that the novel has no such name yet.
 
 | Names | Treatment | Examples |
 | --- | --- | --- |
@@ -31,7 +33,7 @@ For this reason, people from countries that already use the alphabet may also ha
 | Common nouns, and names made from them | Still written in ordinary English as of 9 E.E. | Fighter, Castle Office, Rose Gate |
 | Abbreviations made from English | Read in the English way | Cypas (*sai-pas*, from Cyber Patrol Section) |
 
-Each spelling has only one reading. The reverse is not required: one sound may have more than one spelling, so a citizen may choose between **K**asga and **C**asto for the same *k* sound.
+Each spelling has only one reading. The reverse is not required: one sound may have more than one spelling, so a citizen may choose either *k* or *c* for the same [k] sound.
 
 ---
 
@@ -42,23 +44,23 @@ Each spelling has only one reading. The reverse is not required: one sound may h
 | a, e, i, o, u | Always [a], [e], [i], [o], [u] | Makena, Polina |
 | Two or more vowels together | Read one by one, in order | Soa (*so-a*), Naoe (*na-o-e*) |
 | y, w before a vowel | [j] as in *yes*, [w] as in *we* | Yugo, Wisteria |
-| y elsewhere | A short, weak *i* | Cyclamen |
-| w at the end of a word | A weak *u* | Albow |
+| y elsewhere | A short, weak *i* | |
+| w at the end of a word | A short, weak *u* | Albow |
 
-- A final **e** is never silent: Sawae is *sa-wa-e*.
-- **Vowel length is neither written nor distinguished.** Polina may be said with a short or a long *i*; both are correct.
+- A final **e** is never silent. A name ending in *-ae*, for example, ends in two separate vowels, *a-e*.
+- **Vowel length is neither written nor distinguished.** The same name may be said with a short or a long vowel; both are correct.
 
 ## Consonants
 
 | Spelling | Sound | Examples |
 | --- | --- | --- |
 | b, d, f, h, k, l, m, n, p, t, v, z | As in English | Banan, Falcon, Kaya |
-| c before e, i, y | [s] | Cefiro, Cyclamen |
+| c before e, i, y | [s] | Cefiro, Alces |
 | c elsewhere | [k] | Casto, Monica |
 | ch | As in *church* | Kochipina |
 | g | Always hard, as in *get* | Kagero, Galeos |
 | j | As in *jam* | Julia, Jempin |
-| q | [kw]; no *u* is needed after it | (qa = *kwa*) |
+| q | [kw]; no *u* is needed after it (*qa* is read *kwa*) | |
 | r before a vowel | A light *r* | Haruki, Rudra |
 | r before a consonant | Soft and weak, with the tip of the tongue curled, like *r* blended with a faint vowel | Lerhi, Marco |
 | s | Always [s], never [z] | Kasga, Ares |
@@ -68,15 +70,15 @@ Each spelling has only one reading. The reverse is not required: one sound may h
 | x | [ks]; may also be written *ks* | |
 | Double consonants | Held slightly longer | Toppo, Chammei |
 
-- **Letter pairs with *h* other than *ch* and *sh* are not used:** *dh, gh, kh, ph, rh, th, wh, zh*, and the like have no sound assigned to them. The judicial system is therefore written **Temis**, and the last name Nemofila takes **f** instead of *ph*.
-- In a name such as Lerhi, the *r* and the *h* are not a pair. They belong to separate syllables: *ler-hi*. A spelling such as *Rhea*, where *rh* stands for one sound, is not used.
+- **Letter pairs with *h* other than *ch* and *sh* are not used:** *dh, gh, kh, ph, rh, th, wh, zh*, and the like have no sound assigned to them. A name that has one of these pairs in its original spelling is written with a single letter instead: **Sophia** becomes **Sofia**, and **Martha** becomes **Marta**.
+- This does not apply when one syllable ends in a consonant and the next begins with *h*. The two letters are then not a pair, and each is read with its own sound.
 
 ## Consonants Without a Vowel
 
 Consonants that stand alone are easily missed, especially at the end of a word.
 
-1. **A word ends only in a vowel, a semivowel (w, y), n, or s.** The composer Chopin, for example, is written **Shopan**.
-2. **Elsewhere, consonants may follow one another**, as in Victoria, Apti, and Andromeda.
+1. **A word ends only in a vowel, a semivowel (w, y), n, or s.** A name that ends in another consonant can take a final vowel: **Robert**, for example, may become **Roberto**.
+2. **Elsewhere, consonants may follow one another**, even three or more in a row.
 3. When the first of two consonants tends to disappear, as in *ct* or *pt*, careful speakers add a very faint vowel after it before moving to the next one.
 
 ---
