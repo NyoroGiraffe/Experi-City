@@ -131,9 +131,9 @@ M2-pointはその最前線の真ん中であり, そこにteamで最も強いFig
 
 “どのteamもsquadは3つあるから, center-lineに向かって, 左側, 真ん中, 右側に分けて配置するんだけど, Sapphireは, Keikoさんが率いるsquadを真ん中に置いているでしょ.  その真ん中にいるFighterたちから見れば, 前方にあるBlockはcenter-circleの外にあるから, 自分たちの正面にはBlockはない. 
 
-"つまり, Keiko-squadはBlockを押すために編成されたんじゃなくて, 突撃して相手を斬りまくって相手の人数を減らすためのsquadといえるの.  Keikoさんの左右にいる, Vice-Leaderたちも突破力があって強いし, その後ろに控えているFighterたちも足の速い者をそろえているでしょうから, これはSapphireが得意とする中央突破型の攻撃的な布陣なのよ.”
+“つまり, Keiko-squadはBlockを押すために編成されたんじゃなくて, 突撃して相手を斬りまくって相手の人数を減らすためのsquadといえるの.  Keikoさんの左右にいる, Vice-Leaderたちも突破力があって強いし, その後ろに控えているFighterたちも足の速い者をそろえているでしょうから, これはSapphireが得意とする中央突破型の攻撃的な布陣なのよ.”
 
-“Topazのほうは, Abilioが“near-side”, Nelioが“far-side”についたね.  両sideから回り込んでSapphireを叩くつもりなんだろう.”
+“Topazのほうは, Abilioが‘near-side’, Nelioが‘far-side’についたね.  両sideから回り込んでSapphireを叩くつもりなんだろう.”
 
 SapphireのKeikoのポジショニングの意味について解説したChammeiに対し, JempinはTopazのThree Lightning Spearsの2人の配置に基づき自分なりの考えを言ってみたが, ChammeiほどKassenについて詳しいわけでもないため, 短いコメントに終わってしまった. 
 
@@ -679,7 +679,7 @@ Keikoは, 自分が知らない世の中のいろんなことを教えてくれ�
 
 “おい, うちを違法業者と一緒にすんなよ.  規格にはちゃんと従ってんで.  せやないと..., Inspectorに怒られるやろが.  そやろ?”
 
-"Inspector"の単語を聞いて思わずドキッとしたKeikoは,明らかに動揺していることが分かる表情になっていたものの, これ以上内心を悟られまいと, 慌ててまた背を向けて, “じゃぁいい.”とだけ言って部屋を出て行った.
+“Inspector”の単語を聞いて思わずドキッとしたKeikoは,明らかに動揺していることが分かる表情になっていたものの, これ以上内心を悟られまいと, 慌ててまた背を向けて, “じゃぁいい.”とだけ言って部屋を出て行った.
 
 ---
 [<- Previous](Chapter1.4-1.6.md) | [-> Next](Chapter1.10.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
