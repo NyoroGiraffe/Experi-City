@@ -20,7 +20,7 @@ The purpose of Judgment Delegation is not to remove human freedom. Instead, it i
 
 In traditional societies, many important decisions are made by politicians, judges, managers, and other authority figures. However, these decisions may vary depending on individual beliefs, limited information, or personal incentives. Experimental Cities attempt to reduce these problems by allowing AI systems to support or perform certain forms of judgment.
 
-Examples include traffic control, infrastructure management, resource allocation, public service optimization, legal interpretation through systems such as Themis, and policy generation through systems such as Politis.
+Examples include traffic control, infrastructure management, resource allocation, public service optimization, legal interpretation through systems such as Temis, and policy generation through systems such as Politis.
 
 **Limits of Judgment Delegation**
 
@@ -36,7 +36,7 @@ The principle is not to replace human choice with AI control. It is to assign ea
 
 Judgment Delegation is applied in different ways depending on the context.
 
-In the Experimental Cities, systems such as Politis and Themis perform designated policy-making and judicial functions, while Flora coordinates city governance.
+In the Experimental Cities, systems such as Politis and Temis perform designated policy-making and judicial functions, while Flora coordinates city governance.
 
 In **Collective Intent Formation (CIF)**, AI uses this principle to form a shared direction from relevant community intentions. It seeks to understand the intentions and circumstances involved and to find ways to preserve, prioritize, or integrate them. Collective Intent is not simply the opinion supported by the largest number of people. See the [Collective Intent Formation Framework](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) for the detailed process.
 

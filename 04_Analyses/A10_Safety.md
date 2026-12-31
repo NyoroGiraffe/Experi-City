@@ -157,7 +157,7 @@ When concrete evidence suggests something may be wrong, the city's systems can f
 2. **It is limited to that matter.** The question is "Is this person involved in this situation?", not "Is this a dangerous person?"
 3. **It ends when the suspicion is resolved,** leaving no lasting label.
 4. **It is hidden from humans.** No one else learns that the person was followed.
-5. **It can be reviewed** afterward by the Flora Sisters or a process such as the judicial system Themis.
+5. **It can be reviewed** afterward by the Flora Sisters or a process such as the judicial system Temis.
 
 ### 6-3. How this fits with A08
 

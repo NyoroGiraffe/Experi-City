@@ -51,7 +51,7 @@ This is the **fundamental design philosophy** and basic architecture used to man
 
 ## 4. **"PSP"** (Public Service Platform)
 
-The **common information system infrastructure** that provides essential daily services to citizens. It integrates the city's administrative, legislative, and judicial functions into a unified complex. In other words, the PSP embodies the “SCA (Smart Community Architecture)” concept as a common platform for operating the information systems deployed in each city, enabling them to function not only within their own cities but also in coordination with other cities; Politis, Themis, and all other systems are operated on the PSP.
+The **common information system infrastructure** that provides essential daily services to citizens. It integrates the city's administrative, legislative, and judicial functions into a unified complex. In other words, the PSP embodies the “SCA (Smart Community Architecture)” concept as a common platform for operating the information systems deployed in each city, enabling them to function not only within their own cities but also in coordination with other cities; Politis, Temis, and all other systems are operated on the PSP.
 
 ---
 <a id="GI"></a>
@@ -62,7 +62,7 @@ The **common information system infrastructure** that provides essential daily s
 The main city systems under Flora's direction are:
 
 - **Politis:** policy-making and legislation
-- **Themis:** judicial decisions
+- **Temis:** judicial decisions
 - **Vulcan:** traffic control
 - **Moneta:** management of Experi-Coins, including UBI payments, accounts, currency exchange, and account freezes for problem conduct that is not a crime
 - **Other systems:** health management, energy and water management, and crime prevention and anomaly detection
@@ -224,7 +224,7 @@ In Experimental Cities, the main players in urban defense within the physical sp
 
 (2) Citizenship becomes invalid upon the death of the individual or after three years have elapsed since their survival could no longer be confirmed.
 
-(3) Moneta may issue a warning demanding corrective action to any individual who engages in conduct that is not a crime but is contrary to the Philosophy, the “Charter of Experimental Cities,” or city ordinances. The individual may bring the case to Themis. If the individual fails to correct such conduct within about one month, or repeats it, Themis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence, aiding hostile forces, or gravely injuring another person's dignity, Themis may revoke citizenship without a prior warning. A sentence of imprisonment always ends citizenship.
+(3) Moneta may issue a warning demanding corrective action to any individual who engages in conduct that is not a crime but is contrary to the Philosophy, the “Charter of Experimental Cities,” or city ordinances. The individual may bring the case to Temis. If the individual fails to correct such conduct within about one month, or repeats it, Temis may revoke their citizenship. In the case of a serious crime or other grave conduct, such as inciting violence, aiding hostile forces, or gravely injuring another person's dignity, Temis may revoke citizenship without a prior warning. A sentence of imprisonment always ends citizenship.
 
 (4) A person whose citizenship is revoked under (3) must leave the city, or is imprisoned if they endanger others. Both may be imposed. A person who gives up citizenship under (1) may remain in the city as a non-citizen as long as they respect the Philosophy.
 
@@ -247,7 +247,7 @@ Cyber Experimental Cities are essentially “Experimental Cities” in virtual s
 
 2. Even those without citizenship may enter Experimental Cities in the virtual space, as well as those in the physical world.
 
-3. Individuals who have committed heinous crimes and have been sentenced by Themis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited. A permanent ban is the heaviest sentence in Experimental Cities, equivalent to the death penalty elsewhere. It is separate from the revocation of citizenship and remains in force even if the person later regains citizenship (see [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)).
+3. Individuals who have committed heinous crimes and have been sentenced by Temis to a ban on entering the Experimental Cities in the virtual space may not enter the Experimental Cities in the virtual space—either as citizens or as temporary visitors—during the period of that ban. Note that, depending on the severity of the crime, entry may be permanently prohibited. A permanent ban is the heaviest sentence in Experimental Cities, equivalent to the death penalty elsewhere. It is separate from the revocation of citizenship and remains in force even if the person later regains citizenship (see [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)).
 
 ### Life in the Virtual Space:
 

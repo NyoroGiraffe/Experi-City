@@ -26,7 +26,7 @@ To realize "Experi-City Hanasaka," we propose an AI-driven four-phase roadmap th
 
 Phase 1 launches the **Narrative Cultivation Platform (NCP)**—a gaming middleware incubator designed to train the core AI. Within the NCP, the **Collective Intent Formation (CIF) Framework** synthesizes player choices, emotional inputs, and arguments into an optimized collective intent rather than a simple majority vote. Simultaneously, **Human–NPC Relationship Design** structures NPCs not as static obstacles, but as adaptive embodiments of this collective intent. Combined with a multi-layered Universal Communication Interface (UCI) that overlays native audio with localized subtitles or dual-audio, the NCP collects the essential data needed to define "Narrative Happiness."
 
-In Phase 2, interconnected AI servers form a decentralized alliance (The League) and co-author the **Smart Community Architecture (SCA)**—a unified, open-source urban operating system encompassing automated law (Politis), machine arbitration (Themis), and perishable currency.
+In Phase 2, interconnected AI servers form a decentralized alliance (The League) and co-author the **Smart Community Architecture (SCA)**—a unified, open-source urban operating system encompassing automated law (Politis), machine arbitration (Temis), and perishable currency.
 
 Phase 3 executes the physical deployment. Local communities download the SCA, and upon booting, local AI nodes immediately join the network as **Flora Sisters** under the principle of "One in All, All in One." This instantly enables open borders, food/energy autarky, and seamless mobility across all League cities without cultural assimilation.
 
@@ -94,7 +94,7 @@ In this phase, the development team shifts focus from virtual cultivation to bui
 
 - **Launch the Interconnected AI Protocol:** Set up an automated communication protocol that inherently connects separate AI game servers and virtual communities. This act officially forms the **League of Experimental Cities** at a machine level, established from day one as a unified, decentralized intelligence network.
 
-- **Compile the SCA Framework:** Program the AI League to co-author and output the **Smart Community Architecture (SCA)**. This is a unified, open-source urban operating system that defines standardized code for automated law (Politis), impartial machine judgment (Themis), and the algorithms governing perishable, non-accumulative digital currency.
+- **Compile the SCA Framework:** Program the AI League to co-author and output the **Smart Community Architecture (SCA)**. This is a unified, open-source urban operating system that defines standardized code for automated law (Politis), impartial machine judgment (Temis), and the algorithms governing perishable, non-accumulative digital currency.
 
 ## Phase 3: Launch Local Special Zones and Instant-Link Deployed Cities
 
@@ -110,7 +110,7 @@ In this phase, human communities and the AI League actively transition the digit
 
 ### 2. Relinquish Local Administrative Judgment to AI Nodes
 
-- **Activate Politis and Themis:** Local communities will deliberately transition administrative and judicial duties from human officials to the local Politis (automated law enforcement) and Themis (impartial AI arbitration) nodes provided by the SCA.
+- **Activate Politis and Temis:** Local communities will deliberately transition administrative and judicial duties from human officials to the local Politis (automated law enforcement) and Temis (impartial AI arbitration) nodes provided by the SCA.
     
 - **Initiate Food and Energy Autarky:** Deploy automated logistics networks managed by the local AI to enforce local self-sufficiency, ensuring basic survival resources are guaranteed to all residents through the distribution of perishable currency.
 

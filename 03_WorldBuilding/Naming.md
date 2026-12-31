@@ -64,13 +64,12 @@ Each spelling has only one reading. The reverse is not required: one sound may h
 | s | Always [s], never [z] | Kasga, Ares |
 | sh | As in *ship* | Shion, Prisha |
 | si | [si], kept distinct from *shi* | Resilin |
-| th | *t* with a puff of breath, as in ancient Greek; a plain *t* is also accepted | Themis |
 | ts | As in *cats* | |
 | x | [ks]; may also be written *ks* | |
 | Double consonants | Held slightly longer | Toppo, Chammei |
 
-- The English *th* sounds, as in *think* and *this*, are not used.
-- *ph* is not used. The sound is written **f**, as in the last name Nemofila.
+- **Letter pairs with *h* other than *ch* and *sh* are not used:** *dh, gh, kh, ph, rh, th, wh, zh*, and the like have no sound assigned to them. The judicial system is therefore written **Temis**, and the last name Nemofila takes **f** instead of *ph*.
+- In a name such as Lerhi, the *r* and the *h* are not a pair. They belong to separate syllables: *ler-hi*.
 
 ## Consonants Without a Vowel
 

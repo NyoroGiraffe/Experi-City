@@ -192,7 +192,7 @@ A rule prohibiting inquiry into or disclosure of personal origins or pasts. It e
 
 **Judgment Delegation (Short)**: Delegating routine decision-making from humans to AI systems.
 
-A structural principle in which everyday judgment is entrusted to AI systems such as Flora, Politis, and Themis. This reduces bias and hierarchical authority, allowing humans to focus on action, participation, and meaningful experience.
+A structural principle in which everyday judgment is entrusted to AI systems such as Flora, Politis, and Temis. This reduces bias and hierarchical authority, allowing humans to focus on action, participation, and meaningful experience.
 
 → See: [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 
@@ -306,7 +306,7 @@ The foundational design philosophy and system architecture of Experi-City, deriv
 
 **PSP (Short)**: The common infrastructure layer that enables coordination and information sharing across all city systems.
 
-The shared infrastructure upon which Politis, Themis, and other citizen-facing systems are built and operated. Unlike Flora, which governs and directs these systems, the PSP functions as the underlying middleware — invisible to citizens in daily life, yet essential for enabling inter-system coordination, data sharing, and integrated city operations. The PSP is designed and operated in accordance with the SCA.
+The shared infrastructure upon which Politis, Temis, and other citizen-facing systems are built and operated. Unlike Flora, which governs and directs these systems, the PSP functions as the underlying middleware — invisible to citizens in daily life, yet essential for enabling inter-system coordination, data sharing, and integrated city operations. The PSP is designed and operated in accordance with the SCA.
 
 ---
 
@@ -324,7 +324,7 @@ A fictional central AI that governs Experi-City within an AI-Governance architec
 
 **Governing Intelligence (Short)**: Flora and all information systems operating under her direction, collectively constituting the governing layer of Experi-City.
 
-The collective term for Flora and all information systems operating under her direction, including Politis, Themis, and other citizen-facing systems. It forms the invisible core of the City Office, handling the vast majority of its analytical and decision-making functions, and is equally bound by the Charter alongside human citizens and organizations.
+The collective term for Flora and all information systems operating under her direction, including Politis, Temis, and other citizen-facing systems. It forms the invisible core of the City Office, handling the vast majority of its analytical and decision-making functions, and is equally bound by the Charter alongside human citizens and organizations.
 
 → See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
@@ -346,9 +346,9 @@ A fictional policy-generation system operating within the Governing Intelligence
 
 ---
 
-## Themis
+## Temis
 
-**Themis (Short)**: An AI judicial system that delivers unbiased final decisions.
+**Temis (Short)**: An AI judicial system that delivers unbiased final decisions.
 
 A fictional judicial system operating within the Governing Intelligence, delivering final and binding judgments without human judges. It ensures consistency and removes human bias in legal decisions.
 
@@ -358,7 +358,7 @@ A fictional judicial system operating within the Governing Intelligence, deliver
 
 **Moneta (Short)**: The system that manages Experi-Coins.
 
-A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. It also judges problem conduct that is not a crime and freezes accounts, and a person who disagrees may turn to Themis. Flora directs it from above but does not run it directly.
+A fictional currency management system operating within the Governing Intelligence. It pays UBI, manages accounts and expiry, and exchanges foreign currency. It also judges problem conduct that is not a crime and freezes accounts, and a person who disagrees may turn to Temis. Flora directs it from above but does not run it directly.
 
 → See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta)
 
