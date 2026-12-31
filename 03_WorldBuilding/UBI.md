@@ -89,7 +89,7 @@ A child is an independent person, not the property of the parents. Every citizen
 - **Supported adults:** They may also return XC by their own choice, expressed in any way they can. If a person cannot express a choice, Moneta follows wishes they expressed earlier. Otherwise it returns XC only for a specific future need of that person, and the rest expires.
 - **Cancellation:** Moneta may stop or cancel spending that harms the account holder. It checks single purchases of 100 XC or more before they are completed. Daily necessities and smaller purchases are not canceled, but Moneta may set a spending limit if they keep adding up to harm.
 - **Shops:** A shop is told only that a payment did not go through, not the reason. If Moneta cancels a completed purchase, the item is returned as it is, the XC goes back to its original monthly box, and the city covers the loss of a shop that acted honestly.
-- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Themis. The person, the city, or family members and others concerned may apply for support for an adult. Themis then decides whether it is needed, and only for the tasks the person cannot manage.
+- **Being heard:** Moneta listens to the account holder, including a child, and family members may make requests. Anyone affected may bring the case to Temis. The person, the city, or family members and others concerned may apply for support for an adult. Temis then decides whether it is needed, and only for the tasks the person cannot manage.
 
 **The Family Support Addition**
 

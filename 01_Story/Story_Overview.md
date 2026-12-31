@@ -262,7 +262,8 @@ Nyoro Giraffe
 - Some changes to Chapters 1.1, 1.2, 1.5-1.9, 1.11-1.13, 2.1-2.4, 2.7, 2.12, 2.13, 2.15, 2.16, 3.4, 3.5, 3.7-3.16, 3.19 and 3.21-3.23.
 
 **Ver. 1.2.15:** December 31, 2026
-- Some changes to Chapters 1.10 and 2.12.
+- Some changes to Chapters 1.5, 1.7, 1.10, 2.2, 2.3, 2.8, 2.12, 2.15, 3.1, 3.8, 3.9, 3.14 and 3.19.
+- Renamed the district Hydrangea to Ortensia and the judicial system Themis to Temis, following the new [Naming and Spelling Rules](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html).
 
 ---
 

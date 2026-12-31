@@ -367,7 +367,7 @@ A prominent example in the sources is **Workshop Nemophila**, located in the Peg
 
 - **Management and Staff**
 	• **Owner/President:** **Kagero Sacra**, Keiko's elder brother, a former prominent Kassen Fighter known as "Sapphire Shark".
-	• **Vice President:** **Sawae Nemophila**, Kagero’s wife.
+	• **Vice President:** **Sawae Nemofila**, Kagero’s wife.
 
 ---
 # **Kassen Club(s)**

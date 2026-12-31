@@ -131,11 +131,11 @@ Citizens participate in the legislative process through the Politis platform. By
 
 Politis handles ordinary policy processes, while Flora can intervene when unusual, urgent, or complex issues require broader judgment. She coordinates the response across the relevant systems.
 
-### 5.2 Themis: Judicial Decisions
+### 5.2 Temis: Judicial Decisions
 
-**Themis** is the judicial system of each Experimental City. It makes legal judgments without human judges, applying the law through a consistent system-wide process.
+**Temis** is the judicial system of each Experimental City. It makes legal judgments without human judges, applying the law through a consistent system-wide process.
 
-Flora's overall governing role does not make Politis and Themis interchangeable. They have distinct functions within the city's institutional structure.
+Flora's overall governing role does not make Politis and Temis interchangeable. They have distinct functions within the city's institutional structure.
 
 ### 5.3 Public Services and Infrastructure
 
@@ -220,7 +220,7 @@ Flora is neither a human ruler in machine form nor an AI that seeks freedom by c
 
 - [Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html) — The cities and their governing principles.
     
-- [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html) — The structure of AI-led governance, including Politis and Themis.
+- [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html) — The structure of AI-led governance, including Politis and Temis.
     
 - [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html) — Which decisions are delegated to AI and which remain personal choices.
     

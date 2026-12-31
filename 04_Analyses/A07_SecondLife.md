@@ -93,7 +93,7 @@ This technology offers real comfort, but it also carries real risks that citizen
 
 ## Section 8 — A Punishment Reserved for the Worst: Exile from the Second Life
 
-Where someone commits a truly brutal crime against another citizen, the judicial system, Themis, may bar them from the Cyber Experimental City — as a citizen, and even as a visitor — for a fixed period, or in the most severe cases, permanently. This punishment was designed deliberately as an alternative to physical execution.
+Where someone commits a truly brutal crime against another citizen, the judicial system, Temis, may bar them from the Cyber Experimental City — as a citizen, and even as a visitor — for a fixed period, or in the most severe cases, permanently. This punishment was designed deliberately as an alternative to physical execution.
 
 It has real advantages over a death sentence. It never ends a physical life, so Flora is never placed in the position of the one who decides that a story must stop entirely — the very restraint that makes her power trustworthy in the first place. And because a living person continues generating the same everyday data as any other citizen for as long as they remain alive, a wrongful conviction can still be corrected: a retrial can restore what was taken, using data that was quietly accumulating all along. Where a death sentence forecloses the future permanently, this punishment leaves a door open for as long as the person is alive to walk back through it.
 
@@ -125,7 +125,7 @@ And for anyone reading this who feels, today, that their own life has not gone t
 ---
 ## Key Concepts 
 
-Cyber Experimental City, Layer 2, Human-System Interface, Narrative Happiness, digital continuation, personal identity, self-determination, grief, legacy, hope, experience machine, generational renewal, exile, Themis, Flora, Experi-City, Nyoro Giraffe
+Cyber Experimental City, Layer 2, Human-System Interface, Narrative Happiness, digital continuation, personal identity, self-determination, grief, legacy, hope, experience machine, generational renewal, exile, Temis, Flora, Experi-City, Nyoro Giraffe
 
 ---
 

@@ -27,7 +27,7 @@ The Governing Intelligence consists of Flora and the information systems operati
 - **Politis (Legislative System):**  
     Translates citizen needs and intentions into executable rules and system updates.
     
-- **Themis (Judicial System):**  
+- **Temis (Judicial System):**  
     Makes consistent and bias-free judgments based on system-wide data.
     
 - **Moneta (Currency Management System):**  
@@ -94,15 +94,15 @@ Flora then utilizes her specialized internal deliberation logic (differentiating
 
 → Related Information: [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
-## **2. Themis**
+## **2. Temis**
 
 **The AI-Driven Judicial System**
 
-**Themis** is the specialized judicial system of each Experimental City that operates entirely without human judges. It serves as the final arbiter of law, ensuring a safe and fair environment through technology rather than human discretion.
+**Temis** is the specialized judicial system of each Experimental City that operates entirely without human judges. It serves as the final arbiter of law, ensuring a safe and fair environment through technology rather than human discretion.
 
 **1. Automated Verdicts**
 
-The system is designed to review the arguments and evidence presented by opposing parties. Based on this input, Themis issues final, binding judgments that the citizens of Experimental Cities trust for their absolute impartiality and consistency.
+The system is designed to review the arguments and evidence presented by opposing parties. Based on this input, Temis issues final, binding judgments that the citizens of Experimental Cities trust for their absolute impartiality and consistency.
 
 **2. Rejection of Human-Led Appeals**
 
@@ -114,11 +114,11 @@ The foundation of this trust in AI over humans stems from a deep-seated skeptici
 
 **4. Finality and Social Trust**
 
-Because of this rejection of human authority, the decisions delivered by **Themis** are regarded as the only acceptable form of justice. Its verdicts are treated as definitive and final judgments, providing a level of psychological security that a human-led court could not achieve.
+Because of this rejection of human authority, the decisions delivered by **Temis** are regarded as the only acceptable form of justice. Its verdicts are treated as definitive and final judgments, providing a level of psychological security that a human-led court could not achieve.
 
 **5. Revocation, Imprisonment, and Expulsion**
 
-Themis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct and on the accounts of children and supported adults. Non-citizens also have the right to be heard in these cases.
+Temis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct and on the accounts of children and supported adults. Non-citizens also have the right to be heard in these cases.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
@@ -133,9 +133,9 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 - **UBI:** Pays the monthly UBI into each citizen's account.
 - **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
-- **Accounts of children and supported adults:** Makes payments and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Themis.
+- **Accounts of children and supported adults:** Makes payments and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Temis.
 - **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
-- **Problem conduct and account freezes:** Judges whether conduct that is not a crime goes against the Philosophy, issues a warning, and freezes the account for a reform period of about one month. A person who disagrees may bring the case to Themis. Moneta also carries out freezes ordered by Themis. It judges specific acts and does not score people.
+- **Problem conduct and account freezes:** Judges whether conduct that is not a crime goes against the Philosophy, issues a warning, and freezes the account for a reform period of about one month. A person who disagrees may bring the case to Temis. Moneta also carries out freezes ordered by Temis. It judges specific acts and does not score people.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 

@@ -58,7 +58,7 @@ The same system evaluates work after hiring. Evaluations are based on measured d
 
 The system also decides pay, transfers, and dismissals. Citizens believe that people should not have to hurt their own coworkers, and see no reason for humans to override decisions based on measured data and transparent, fair rules. Before such decisions take effect, people are guaranteed a chance to be heard: to defend themselves against dismissal or pay cuts, and to state their wishes about transfers or pay increases, which may involve dangerous or hard work. The system may reconsider and change its conclusion, but the system decides; a person who cannot accept the decision may leave, with UBI protecting their livelihood.
 
-Because field managers also do the work themselves and are respected for their skill rather than their authority, they do not hire, evaluate, or dismiss their colleagues. Citizens generally prefer such decisions to be made by a system without personal desires rather than by other humans, in the same way they accept the rulings of Themis.
+Because field managers also do the work themselves and are respected for their skill rather than their authority, they do not hire, evaluate, or dismiss their colleagues. Citizens generally prefer such decisions to be made by a system without personal desires rather than by other humans, in the same way they accept the rulings of Temis.
 
 → See: [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html)
 

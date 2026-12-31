@@ -55,7 +55,7 @@ An [**Experimental City**](./ExperimentalCities.md) established by an island nat
    
    - **Clematis (in East District):** A district famous for offering diverse cuisines from all over the world.
    
-   - **Hydrangea (in East District):** A residential area where Akio lives, known for its canal zone.
+   - **Ortensia (in East District):** A residential area where Akio lives, known for its canal zone.
 
 # **3. Castle Park** (Hanasaka Castle Park)
 
@@ -83,7 +83,7 @@ Located just east of the castle's Outer Moat, this stadium is the primary venue 
 
 **2. Castle Park North Station and Transportation**
 
-**Castle Park North Station** is a standard underground station located just outside the north gate of the park. Unlike major hubs like Andromeda or Fortuna, it serves as a local access point for the **Pale-pink Line**. Traveling **east** on the Pale-pink Line for approximately **15 minutes** leads to **Hydrangea Station**, which is the nearest station to the apartment where Akio Dias resides.
+**Castle Park North Station** is a standard underground station located just outside the north gate of the park. Unlike major hubs like Andromeda or Fortuna, it serves as a local access point for the **Pale-pink Line**. Traveling **east** on the Pale-pink Line for approximately **15 minutes** leads to **Ortensia Station**, which is the nearest station to the apartment where Akio Dias resides.
 
 **3. Minerva River**
 
@@ -124,7 +124,7 @@ The memorial park serves as the final resting place for **Haruna Laliguras**, th
 
 - **2 E.E.**: *Kassen rules are updated to include "Block pushing" for scoring points.*
 
-- **4 E.E. (January 1):** **Leo** is inaugurated as the **second Mayor**.
+- **4 E.E. (January 1):** **Leon** is inaugurated as the **second Mayor**.
 
 - **4 E.E. (Spring):** ***Keiko Sacra** **joins Sapphire West** after training in the Alliance clubs.*
 
@@ -136,7 +136,7 @@ The memorial park serves as the final resting place for **Haruna Laliguras**, th
 
 ### **The Turning Point (6 E.E. – 8 E.E.)**
 
-- **6 E.E. (September 6):** **Mayor Leo is assassinated**.
+- **6 E.E. (September 6):** **Mayor Leon is assassinated**.
 
 - **6 E.E. (September 30):** **Goblino** is inaugurated as the **third Mayor**.
 
@@ -207,7 +207,7 @@ The administrative body of Hanasaka City, encompassing the Governing Intelligenc
 ## **Mayors:**
 
 - 1 E.E. - 3 E.E. : Mayor Galeos
-- 4 E.E. - 7 E.E. (September):  Mayor Leo
+- 4 E.E. - 7 E.E. (September):  Mayor Leon
 - 7 E.E. (September) - 9 E.E. (October): Mayor Goblino
 
 ## **Organizations:**

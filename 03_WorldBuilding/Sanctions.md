@@ -34,7 +34,7 @@ In most cases, a person whose only offense is speech faces nothing heavier than 
 - **Extreme contempt** that seriously injures another person's dignity.
 - **Exposing someone's origins** that they wished to keep private. Article 4 of the [**Charter**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html) forbids this whether the claim is fact or speculation. Many citizens joined the city to be free of their past, and an exposure cannot be undone.
 
-Constructive criticism of the city, Flora, or the Philosophy is never sanctioned, however severe it is. Only Themis can decide that words were grave enough for imprisonment.
+Constructive criticism of the city, Flora, or the Philosophy is never sanctioned, however severe it is. Only Temis can decide that words were grave enough for imprisonment.
 
 ## 2. Types of Sanctions
 
@@ -48,7 +48,7 @@ Constructive criticism of the city, Flora, or the Philosophy is never sanctioned
 
 **Fines are rarely used.** Most people hold only money that expires, so a fine would mean little. The closest equivalent is the account freeze.
 
-**Assigned community service** differs from the voluntary service that citizens are encouraged to do. It is imposed by Themis for crimes, must be safe and never humiliating, and leaves time for work or study. It lasts at least one month, and Themis sets the length according to the gravity of the act. Themis may also freeze the person's account. It sets the two periods separately, so they may differ in length. When the periods end, the person lives in the city as before. Refusing it without good reason is treated as failing to reform.
+**Assigned community service** differs from the voluntary service that citizens are encouraged to do. It is imposed by Temis for crimes, must be safe and never humiliating, and leaves time for work or study. It lasts at least one month, and Temis sets the length according to the gravity of the act. Temis may also freeze the person's account. It sets the two periods separately, so they may differ in length. When the periods end, the person lives in the city as before. Refusing it without good reason is treated as failing to reform.
 
 **Imprisonment ends citizenship.** A citizen sentenced to imprisonment loses citizenship at that moment and is then confined. The food and clothing provided there are not UBI. They are the minimum that any such facility must provide.
 
@@ -59,7 +59,7 @@ Constructive criticism of the city, Flora, or the Philosophy is never sanctioned
 1. **Ordinary citizens** receive UBI, free basic medical care, and free compulsory education. They pay for higher education from their UBI.
 2. **Citizens in a reform period** have about one month to change their conduct. Their UBI is frozen, but medical care and compulsory education remain free, and higher-education tuition may be paid after the freeze ends, so that they can continue studying. Citizens assigned community service for a minor crime keep their citizenship, and the same protections apply if their account is frozen.
 3. **Citizens who do not reform, or who repeat the conduct,** lose their citizenship and must leave the city. Those who endanger others are imprisoned, with or without later expulsion.
-4. **Citizens who commit a serious offense** lose their citizenship without a reform period and are imprisoned, expelled, or both. For a heinous crime, Themis may separately impose the loss of the second life (Section 9).
+4. **Citizens who commit a serious offense** lose their citizenship without a reform period and are imprisoned, expelled, or both. For a heinous crime, Temis may separately impose the loss of the second life (Section 9).
 
 ## 4. Non-Citizens
 
@@ -80,10 +80,10 @@ Article 9 of the Charter allows physical intervention in the body only with free
 
 ## 6. Who Decides
 
-- **Problem conduct that is not a crime** is judged by [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the system that manages Experi-Coins, because the judgment leads directly to an account freeze. Moneta issues the warning and sets the reform period. A person who disagrees may bring the case to Themis.
-- **Crimes** are judged by the judicial system Themis. Assigned community service, revocation, imprisonment, expulsion, and bans from the Cyber Experimental City are decided only by Themis, including when a person fails to reform.
+- **Problem conduct that is not a crime** is judged by [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the system that manages Experi-Coins, because the judgment leads directly to an account freeze. Moneta issues the warning and sets the reform period. A person who disagrees may bring the case to Temis.
+- **Crimes** are judged by the judicial system Temis. Assigned community service, revocation, imprisonment, expulsion, and bans from the Cyber Experimental City are decided only by Temis, including when a person fails to reform.
 - **Flora** guides both systems from above but does not handle individual cases or accounts herself.
-- **The right to object** and the right to be heard by Themis also apply to non-citizens in these cases.
+- **The right to object** and the right to be heard by Temis also apply to non-citizens in these cases.
 
 Moneta judges specific acts, not people. It keeps no score of a person's character, loyalty, or danger. (See [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html).)
 
@@ -105,14 +105,14 @@ Critics outside call this system a cold way of removing people who disagree. The
 
 ## 9. Loss of the Second Life: A Separate Sentence
 
-The cities do not use the death penalty. The heaviest sentence, equivalent to it, is the permanent loss of the right to live in the [**Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html#CEC), where citizens may continue to live after death. Themis imposes it only for heinous crimes. For less extreme cases, Themis may instead ban a person for a fixed period. During a ban, the person may not enter the virtual city even as a visitor.
+The cities do not use the death penalty. The heaviest sentence, equivalent to it, is the permanent loss of the right to live in the [**Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html#CEC), where citizens may continue to live after death. Temis imposes it only for heinous crimes. For less extreme cases, Temis may instead ban a person for a fixed period. During a ban, the person may not enter the virtual city even as a visitor.
 
 **This sentence is separate from expulsion.** Expulsion concerns whether a person may live in the city. This sentence concerns whether a person may have a second life. It is normally imposed together with imprisonment, expulsion, or both, but each is decided and ends on its own terms.
 
 - **Expulsion does not include this sentence.** An expelled person may still visit the virtual city as a non-citizen. Like any other non-citizen, they cannot live there after death, but this changes if they regain citizenship.
 - **Regaining citizenship does not cancel this sentence.** Even if the person reforms, renews the pledge, and becomes a citizen again, the final sentence stands exactly as it was given.
 
-Only a retrial that finds an error in the judgment itself can change or cancel it, as with any sentence given by Themis. Because no life has been taken, such an error can still be corrected.
+Only a retrial that finds an error in the judgment itself can change or cancel it, as with any sentence given by Temis. Because no life has been taken, such an error can still be corrected.
 
 → See: [**A Second Life: Living On in the Cyber Experimental City**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A07_SecondLife.html) (Section 8)
 

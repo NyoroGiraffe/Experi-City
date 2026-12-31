@@ -122,7 +122,7 @@ Citizens of the Experimental Cities see this as right for two reasons.
 - **People should not have to hurt their own coworkers.** Dismissing someone, or cutting their pay, wounds a person one works beside. Citizens believe such wounds should not be inflicted by colleagues. Asking a field manager to do it would damage the trust their work depends on. The system, which has no personal relationships to protect and no grudges to settle, carries this burden instead, consistent with Flora's role as a *Burden Bearer*, an AI that accepts responsibility for difficult decisions.
 - **Human intervention adds nothing but bias.** These decisions rest on measured data and transparent, fair rules. Citizens see no reason for a human to step in and adjust them. A human who overrides a fair, rule-based decision brings back the very favoritism, prejudice, and self-interest the system was meant to remove.
 
-Citizens feel the same way about the judicial system Themis: being judged by another imperfect human feels unacceptable, while the judgment of a system without personal desires feels natural.
+Citizens feel the same way about the judicial system Temis: being judged by another imperfect human feels unacceptable, while the judgment of a system without personal desires feels natural.
 
 ### 5-2. The right to be heard
 
