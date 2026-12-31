@@ -153,7 +153,7 @@ Half-timeが終わり, northern-endにはSapphire West, southern-endにはGarnet
 
 電力の使用制限についての緊急通知が流れた時は曇り空でも明るかったが, それからほんの10分程度しか経っていないのに, Arena上空の雲はその厚みを増し, 今にも雨が降りそうになっていた.  Fieldの上に立つFighterたちにとってはやや暗いと感じるものの, プレイをするのに支障はなさそうであった. 
 
-問題は雨が降ってきたときである.  通常であればArenaのPetalが天頂に向けてせり出してfieldを完全に覆ってしまうので, Fighterたちは雨に濡れずに戦えるが, 電力の使用を制限し照明の明るさを落としている状態でPetalを閉じてしまうわけにはいかず, 雨水を浴びながら戦うことをどこまで許容するかCasstle Officeとしては悩むところであった. 
+問題は雨が降ってきたときである.  通常であればArenaのPetalが天頂に向けてせり出してfieldを完全に覆ってしまうので, Fighterたちは雨に濡れずに戦えるが, 電力の使用を制限し照明の明るさを落としている状態でPetalを閉じてしまうわけにはいかず, 雨水を浴びながら戦うことをどこまで許容するかCastle Officeとしては悩むところであった. 
 
 Second-halfの最初のTeam Match (T3) は, Garnet 2対Sapphire 2のスコアで開始された. 
 
@@ -298,7 +298,7 @@ After the match, as Keiko is stretchered off and treated for multiple injuries, 
 
 “Representative Match 2.  Garnet East, Captain Don.  そしてSapphire West, Leader Keiko.  Mech-horseなし.  使用するWeapons, spearとsword.”
 
-Kassenの"Apex Fighter"の称号を持つ者と, その称号を受け継ごうと挑戦する者がcenter-circleの中で対峙するのを前にして, umpireのmech-giraffeが高らかに両者の名前と対戦方法を告知した.  制限時間は5分.  このAutumn Gamesで最も注目すべき時間がいよいよ始まる. 
+Kassenの“Apex Fighter”の称号を持つ者と, その称号を受け継ごうと挑戦する者がcenter-circleの中で対峙するのを前にして, umpireのmech-giraffeが高らかに両者の名前と対戦方法を告知した.  制限時間は5分.  このAutumn Gamesで最も注目すべき時間がいよいよ始まる. 
 
 Second-halfの最初のTeam Match (T3) とその後におこなわれる予定のSingles Match (R2) の間のインターミッションに入った時から, それほど強くはないが, 雨がパラパラと降り出した. 
 
@@ -320,7 +320,7 @@ Kageroは, “Nemophila”の店内で従業員のみんなと一緒に, 壁に�
 
 Captain Soaは, half-time中にFalconが2人のInspectorと話をしているところにKeikoもいたのをloungeから見えていた.  そしてT3では, Keikoの表情から硬さが取れて, 不気味さを誘う笑みを見せるようになったのも認識していた.  それゆえ, フフッとほくそ笑んだ.  ついにKeikoがDonを倒す瞬間がやってくる予感がしたのだ. 
 
-*“いける.  Keikoさん.  勝利の女神'Nike'はあなたにほほ笑む.”*
+*“いける.  Keikoさん.  勝利の女神‘Nike’はあなたにほほ笑む.”*
 
 *“Keiちゃん.  私に最強のFighterだと認めてもらうために戦う必要なんてほんとはないのよ.  私にとっては, Keiちゃんはすでに最強なのよ.  絶対一生私を守るって言ってくれたでしょ.  その優しさで十分.  だから今日は, Keiちゃん自身のために戦ってほしい.”*
 
