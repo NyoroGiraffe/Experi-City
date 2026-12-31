@@ -16,7 +16,7 @@ It is in response to this long chronicle of human suffering that the League of E
 
 To govern these cities with fidelity to that Philosophy, and to bind all who dwell and operate within them — human citizens, human organizations, and the Governing Intelligence alike — to its enduring principles, the League hereby establishes this Charter as the supreme law of the Experimental Cities.
 
-For the purposes of this Charter, **"the Governing Intelligence"** refers collectively to Flora — the artificial super-intelligence governing each member city — and all information systems operating under her direction.
+For the purposes of this Charter, **“the Governing Intelligence”** refers collectively to Flora — the artificial super-intelligence governing each member city — and all information systems operating under her direction.
 
 ---
 
@@ -60,13 +60,13 @@ For the purposes of this Charter, **"the Governing Intelligence"** refers collec
 
 ---
 
-### Chapter IV — Obligations of the Governing Intelligence and Citizens' Rights of Objection
+### Chapter IV — Obligations of the Governing Intelligence and Citizens’ Rights of Objection
 
-**Article 15 (Obligations of the Governing Intelligence toward Citizens and Citizens' Right to Object)** The Governing Intelligence shall not take any action or render any measure that infringes upon the dignity, safety, or fundamental rights of any citizen. Any citizen who determines that an action or measure taken by the Governing Intelligence has injured their dignity or violated their rights under this Charter shall have the right to lodge a formal objection through the prescribed procedures. The Governing Intelligence shall respond to any such objection sincerely, impartially, and without undue delay.
+**Article 15 (Obligations of the Governing Intelligence toward Citizens and Citizens’ Right to Object)** The Governing Intelligence shall not take any action or render any measure that infringes upon the dignity, safety, or fundamental rights of any citizen. Any citizen who determines that an action or measure taken by the Governing Intelligence has injured their dignity or violated their rights under this Charter shall have the right to lodge a formal objection through the prescribed procedures. The Governing Intelligence shall respond to any such objection sincerely, impartially, and without undue delay.
 
 **Article 16 (Guarantee of Machine-Administered Justice)** All citizens shall have the right to be adjudicated fairly by the machine-administered judicial system free from human bias. No human citizen, organization, or element of the Governing Intelligence shall manipulate such a system or engage in any conduct that compromises its impartiality.
 
-**Article 17 (Machine-Led Democratic Policy-Making)** The formulation of policy in each member city shall be carried out through a machine-led democratic process that faithfully reflects the will of citizens. No human citizen, organization, or element of the Governing Intelligence shall manipulate such a process or obstruct the free expression of citizens' will.
+**Article 17 (Machine-Led Democratic Policy-Making)** The formulation of policy in each member city shall be carried out through a machine-led democratic process that faithfully reflects the will of citizens. No human citizen, organization, or element of the Governing Intelligence shall manipulate such a process or obstruct the free expression of citizens’ will.
 
 ---
 
@@ -98,9 +98,9 @@ The Governing Intelligence of each member city shall bear the obligation to take
 
 ---
 
-## "Philosophy" (the Philosophy of the Experimental Cities)
+## “Philosophy” (the Philosophy of the Experimental Cities)
 
-"**We understand that all people have the right to coexist in peace and pursue happiness in a society free from poverty, violence, and unjust rule. To realize this, we, as citizens of the Experimental Cities, solemnly pledge on our honor to practice what we can daily and contribute to our planet and society.**"
+“**We understand that all people have the right to coexist in peace and pursue happiness in a society free from poverty, violence, and unjust rule. To realize this, we, as citizens of the Experimental Cities, solemnly pledge on our honor to practice what we can daily and contribute to our planet and society.**”
 
 
 ---

@@ -15,12 +15,12 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Akio and his police escorts set out through a secret underground passage beneath Hanasaka Castle, guided by Castle Building Section's Polina. Their destination is a hidden base where Julia and the EIS team have been preparing for the November 9th operation. But the route has been compromised, and the group faces a deadly threat before they can reach safety. Meanwhile, the eight selected Fighters gather for emergency combat training — and receive a crucial piece of equipment.
+Akio and his police escorts set out through a secret underground passage beneath Hanasaka Castle, guided by Castle Building Section’s Polina. Their destination is a hidden base where Julia and the EIS team have been preparing for the November 9th operation. But the route has been compromised, and the group faces a deadly threat before they can reach safety. Meanwhile, the eight selected Fighters gather for emergency combat training — and receive a crucial piece of equipment.
 
 <details>
 <summary>Detailed Summary</summary>
-Akio, Polina, and three police bodyguards travel through the castle's secret underground passages toward Princess Tree Hall — a vast domed chamber deep beneath the Palace, serving as Castle Office's operations base. En route, they are ambushed by a swarm of approximately thirty lethal mech-bees. Altan and two Castle Guardians, Ika and Jaco, hold the passage door closed to protect the others, while battling the swarm with their own deployed mech-bees. Inside, a second swarm of twenty appears. All eight people are stung multiple times before the black stone — Flora's embedded proxy — summons a thousand friendly mech-bees and defeats the enemy swarm. Everyone is hospitalized; Jaco dies from his wounds.
-Meanwhile, the eight selected Fighters train at Hanasaka Arena. Director Prisha visits them to distribute the Shining Swords — identification devices that allow the Keep Area's combat robots to distinguish allies from enemies. She explains that if the Fighters need to enter Keep Area to rescue Kasga, the sword must remain within one meter of their body at all times. The revelation that they can take refuge inside Keep Area if overwhelmed by mech-animals brings the team a measure of relief.
+Akio, Polina, and three police bodyguards travel through the castle’s secret underground passages toward Princess Tree Hall — a vast domed chamber deep beneath the Palace, serving as Castle Office’s operations base. En route, they are ambushed by a swarm of approximately thirty lethal mech-bees. Altan and two Castle Guardians, Ika and Jaco, hold the passage door closed to protect the others, while battling the swarm with their own deployed mech-bees. Inside, a second swarm of twenty appears. All eight people are stung multiple times before the black stone — Flora’s embedded proxy — summons a thousand friendly mech-bees and defeats the enemy swarm. Everyone is hospitalized; Jaco dies from his wounds.
+Meanwhile, the eight selected Fighters train at Hanasaka Arena. Director Prisha visits them to distribute the Shining Swords — identification devices that allow the Keep Area’s combat robots to distinguish allies from enemies. She explains that if the Fighters need to enter Keep Area to rescue Kasga, the sword must remain within one meter of their body at all times. The revelation that they can take refuge inside Keep Area if overwhelmed by mech-animals brings the team a measure of relief.
 </details>
 
 ### Scene 3.16.1: 
@@ -105,7 +105,7 @@ Altanは急いで, シェルターのほうに入る半円形の通路の扉を�
 
 だが, ここで救世主が登場した.  Akioが手に握っていた, Floraの分身である, 現物の“New Moon in the Dark”は, Akioの位置をリアルタイムで正確に把握し, Altanよりも早く異変を察するや, Castle Park内に配備されているmech-beeの一部を呼び寄せていたのだ.  その数, 1000機. 
 
-“Flower garden's god”が飼うハチの大群は, 保護対象の人間7体の表面に隙間がないほど群がって覆い, これ以上, 敵方のハチに刺されないよう防御するとともに, 襲ってくるハチに体当たりをして落としていった.  戦いは圧勝であり, 1分ほどで敵のmech-beeは全滅した. 
+“Flower garden’s god”が飼うハチの大群は, 保護対象の人間7体の表面に隙間がないほど群がって覆い, これ以上, 敵方のハチに刺されないよう防御するとともに, 襲ってくるハチに体当たりをして落としていった.  戦いは圧勝であり, 1分ほどで敵のmech-beeは全滅した. 
 
 5分後に, 救援に駆けつけた警察官や救急隊員, それに医療支援用のmech-dogたちがその場で8人の応急手当てをし, 全員, Akioが先ほどまでいた病院に運ばれた. 
 
@@ -316,7 +316,7 @@ November 9th arrives. The city is under emergency declaration, streets are nearl
 <details>
 <summary>Detailed Summary</summary>
 At 6:01 a.m., Flora announces to all citizens that combat will begin at 7 a.m. with 99% certainty. The city is under full emergency declaration: streets deserted, public transport reduced, and Castle Park sealed. At 6:10, the eight Fighters depart Hanasaka Arena on mech-horses toward Rose Bridge. Director Haruki meets them there and recruits Chammei on the spot as a temporary police officer, to shoot down enemy mech-animals from the Rose Gate watchtower. He quietly admits his deeper reason for being there: to watch over his daughter, Kasga in the Palace.
-In Princess Tree Hall, Julia races to complete a final undisclosed test of the special Shining Sword intended for Keiko, which requires Akio and the black stone to perform a ritual. Director Lerhi explains that Flora's Combined Combat Power (CCP) stands at 623 against Stone Cold's estimated 500 — Flora is expected to win — but the ritual serves a decisive purpose: destroying Stone Souls' entire infrastructure.
+In Princess Tree Hall, Julia races to complete a final undisclosed test of the special Shining Sword intended for Keiko, which requires Akio and the black stone to perform a ritual. Director Lerhi explains that Flora’s Combined Combat Power (CCP) stands at 623 against Stone Cold’s estimated 500 — Flora is expected to win — but the ritual serves a decisive purpose: destroying Stone Souls’ entire infrastructure.
 Just before 7:00, Kasga addresses the world from the Palace in full Unifier regalia, her voice steady even as she admits her fear.
 </details>
 

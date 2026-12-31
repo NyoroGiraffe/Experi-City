@@ -19,7 +19,7 @@ With intelligence suggesting an attack on Hanasaka Castle is coming, Castle Offi
 
 <details>
 <summary>Detailed Summary</summary>
-Castle Office has received intelligence suggesting a physical attack on Hanasaka Castle may come in June or July, but countermeasures are limited. On June 29th, a mysterious letter signed "Flora" arrives on Haruki's desk, warning that a major disaster will strike the Main Keep Area within 48 hours. Haruki summons remaining staff to the shielded underground room and orders the castle grounds cleared of visitors by 9 PM. Akio and Matilda are assigned to the Back Garden. 
+Castle Office has received intelligence suggesting a physical attack on Hanasaka Castle may come in June or July, but countermeasures are limited. On June 29th, a mysterious letter signed “Flora” arrives on Haruki’s desk, warning that a major disaster will strike the Main Keep Area within 48 hours. Haruki summons remaining staff to the shielded underground room and orders the castle grounds cleared of visitors by 9 PM. Akio and Matilda are assigned to the Back Garden. 
 Between their two rounds of clearing visitors, the two share a meal outside the moat. Over pizza, Matilda shares her backstory: raised in a drought-prone country, she lost her home to wildfire and drifted through years of depression and purposelessness — joining a reforestation group briefly out of a crush, quitting when he left — until a chance viewing of Kasga at a Kassen ceremony, and a short-stay program in Hanasaka, gave her a reason to rebuild. Hanasaka, she concludes, is a stronghold for people seeking a second chance — and Akio quietly recognizes himself in her words.
 </details>
 
@@ -65,7 +65,7 @@ Harukiの視界に見えているその封筒はフタが糊付けされてお�
 
 Castle will fall to dust,
 As spring sun sinks to night. 
-Flower garden's god,
+Flower garden’s god,
 Will have lost all faith. 
 
 第一の危機が迫っています.  この一両日中にHanasaka Castleに大きな災難が起こります. 
@@ -281,13 +281,13 @@ Matildaはそうしたことをかいつまんで説明したうえで, “私�
 
 ### Overview (Spoiler-Free)
 
-As the night deepens and the castle grounds stand emptied of visitors, Akio returns unexpectedly to keep watch alongside Polina and the CBS team. During the quiet hours of the overnight vigil, Polina shares the remarkable story of how she came to Hanasaka — and why Kasga changed her life. The watch is peaceful, until it suddenly isn't.
+As the night deepens and the castle grounds stand emptied of visitors, Akio returns unexpectedly to keep watch alongside Polina and the CBS team. During the quiet hours of the overnight vigil, Polina shares the remarkable story of how she came to Hanasaka — and why Kasga changed her life. The watch is peaceful, until it suddenly isn’t.
 
 <details>
 <summary>Detailed Summary</summary>
-After heading home, Akio is struck by a premonition — echoing the dream Stone Souls once generated — and notices that "New Moon in the Dark" has been entirely erased from the app. Acting on instinct, he rides back to join Polina's overnight watch. 
-While waiting in the Western section, Polina shares her story: born in a war-torn country, she followed her father into construction work until a military strike destroyed her town's beloved bridge. She later saw Kasga perform online and realized that a name on one of the donor plaques that survived in the wreckage was Kasga's former name. When she wrote to thank her, Kasga replied personally and invited Polina to Hanasaka to help restore the castle, covering all travel costs. 
-Akio and Polina sit together quietly — until just before 1 AM, when an enemy drone strikes Castle Keep's eastern face in a blinding explosion. Nine more follow in rapid succession, hitting all four sides. Hanasaka's iconic tower burns and collapses entirely. Polina cries out helplessly as it falls. Akio watches her face lit by the flames and recognizes the scene from his prophetic dream, and recalls a line from the Black Stone's poem: "Castle will fall to dust."
+After heading home, Akio is struck by a premonition — echoing the dream Stone Souls once generated — and notices that “New Moon in the Dark” has been entirely erased from the app. Acting on instinct, he rides back to join Polina’s overnight watch. 
+While waiting in the Western section, Polina shares her story: born in a war-torn country, she followed her father into construction work until a military strike destroyed her town’s beloved bridge. She later saw Kasga perform online and realized that a name on one of the donor plaques that survived in the wreckage was Kasga’s former name. When she wrote to thank her, Kasga replied personally and invited Polina to Hanasaka to help restore the castle, covering all travel costs. 
+Akio and Polina sit together quietly — until just before 1 AM, when an enemy drone strikes Castle Keep’s eastern face in a blinding explosion. Nine more follow in rapid succession, hitting all four sides. Hanasaka’s iconic tower burns and collapses entirely. Polina cries out helplessly as it falls. Akio watches her face lit by the flames and recognizes the scene from his prophetic dream, and recalls a line from the Black Stone’s poem: “Castle will fall to dust.”
 </details>
 
 ### Scene 2.8.1: 

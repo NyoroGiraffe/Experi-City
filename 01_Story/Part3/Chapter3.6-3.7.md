@@ -15,13 +15,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Kasga secretly leaves her hiding place to visit her late sister Haruna's grave near Tokyo, accompanied by Haruppi Office president Naoe. The trip serves a deeper purpose than remembrance: Castle Office Director Prisha has asked Kasga to bring her ceremonial sword, the Haru-Sword, to the site for a mysterious upgrade. At the grave, Kasga also confronts her private fears about the coming battle, and reflects on what Hanasaka truly means to her.
+Kasga secretly leaves her hiding place to visit her late sister Haruna’s grave near Tokyo, accompanied by Haruppi Office president Naoe. The trip serves a deeper purpose than remembrance: Castle Office Director Prisha has asked Kasga to bring her ceremonial sword, the Haru-Sword, to the site for a mysterious upgrade. At the grave, Kasga also confronts her private fears about the coming battle, and reflects on what Hanasaka truly means to her.
 
 <details>
 <summary>Detailed Summary</summary>
-Kasga secretly leaves her shelter beneath Hanasaka Castle to visit Haruna's grave near Tokyo. The trip has a covert purpose: Director Prisha has asked her to bring the Haru-Sword to the grave site, where a location-locked program created by Haruna herself can finally be downloaded. The sword, far more than a ceremonial weapon, is a key component in Hanasaka's castle defense system.
+Kasga secretly leaves her shelter beneath Hanasaka Castle to visit Haruna’s grave near Tokyo. The trip has a covert purpose: Director Prisha has asked her to bring the Haru-Sword to the grave site, where a location-locked program created by Haruna herself can finally be downloaded. The sword, far more than a ceremonial weapon, is a key component in Hanasaka’s castle defense system.
 Kasga speaks privately to the grave, admitting her fear about the coming attack and her occasional regret at having taken on the Unifier role. She draws courage from her bond with Keiko and resolves to see the battle through.
-When Kasga activates the Haru-Sword with a voice command, a glowing orb appears above the tree — an AI construct built from Haruna's own data, speaking in her voice. Shocked to hear her sister's voice, Kasga drops the Haru-Sword. The digital Haruna confirms that the enemy will come, but assures Kasga she will survive, hinting that Flora has a winning scenario in place. The encounter leaves everyone present — including Directors Monica and Prisha observing remotely — overwhelmed with emotion.
+When Kasga activates the Haru-Sword with a voice command, a glowing orb appears above the tree — an AI construct built from Haruna’s own data, speaking in her voice. Shocked to hear her sister’s voice, Kasga drops the Haru-Sword. The digital Haruna confirms that the enemy will come, but assures Kasga she will survive, hinting that Flora has a winning scenario in place. The encounter leaves everyone present — including Directors Monica and Prisha observing remotely — overwhelmed with emotion.
 </details>
 
 ### Scene 3.6.1: 
@@ -460,16 +460,16 @@ Naoeが, そっとKasgaのそばに来て, 片ひざを地面につけてKasga�
 
 ---
 <a id="chapter3.7"></a>
-## Chapter 3.7: Haruki's Backroom Deal
+## Chapter 3.7: Haruki’s Backroom Deal
 
 ### Overview (Spoiler-Free)
 
-Behind the scenes, Director Haruki has been quietly working to neutralize the enemy's weapons before the November 9th attack. This chapter reveals a covert arrangement he set in motion months earlier, as well as a new development involving EIS Section Manager Julia. The chapter also sheds light on Haruki's mysterious character and his willingness to operate in the shadowy margins between Castle Office and the criminal underworld.
+Behind the scenes, Director Haruki has been quietly working to neutralize the enemy’s weapons before the November 9th attack. This chapter reveals a covert arrangement he set in motion months earlier, as well as a new development involving EIS Section Manager Julia. The chapter also sheds light on Haruki’s mysterious character and his willingness to operate in the shadowy margins between Castle Office and the criminal underworld.
 
 <details>
 <summary>Detailed Summary</summary>
-Workshop Nemophila, run by Kassen Fighter Keiko's brother Kagero and his wife Sawae, has refused to deliver a set of special swords — "Shining Swords" — commissioned by Castle Office for the eight Fighters defending the castle on November 9th. Influenced by arrested Rusty-believer sympathizer Lui, and targeted by the cult organization Awakeners, they have quietly turned against Castle Office. Director Haruki authorizes Julia, the manager of EIS, to conduct a forced inspection, primarily to address the couple's growing radicalization rather than out of operational need, since replacement swords are already in hand.
-This chapter then reveals what Haruki has been doing since May: in a secret early-morning meeting in Tokyo, he struck a deal with Mukade, a criminal arms-rental operator and enemy of Awakeners, persuading him to supply the attacking forces with sabotaged weapons — firearms that would lock automatically inside Hanasaka City on November 9th. Haruki leveraged Mukade's personal vendetta against Awakeners, and delivered on his promises: Mukade's rival Nezman was arrested, and the Awakeners' leader died under suspicious circumstances. The enemy's weapons are now rigged to fail. 
+Workshop Nemophila, run by Kassen Fighter Keiko’s brother Kagero and his wife Sawae, has refused to deliver a set of special swords — “Shining Swords” — commissioned by Castle Office for the eight Fighters defending the castle on November 9th. Influenced by arrested Rusty-believer sympathizer Lui, and targeted by the cult organization Awakeners, they have quietly turned against Castle Office. Director Haruki authorizes Julia, the manager of EIS, to conduct a forced inspection, primarily to address the couple’s growing radicalization rather than out of operational need, since replacement swords are already in hand.
+This chapter then reveals what Haruki has been doing since May: in a secret early-morning meeting in Tokyo, he struck a deal with Mukade, a criminal arms-rental operator and enemy of Awakeners, persuading him to supply the attacking forces with sabotaged weapons — firearms that would lock automatically inside Hanasaka City on November 9th. Haruki leveraged Mukade’s personal vendetta against Awakeners, and delivered on his promises: Mukade’s rival Nezman was arrested, and the Awakeners’ leader died under suspicious circumstances. The enemy’s weapons are now rigged to fail. 
 </details>
 
 ### Scene 3.7.1: 

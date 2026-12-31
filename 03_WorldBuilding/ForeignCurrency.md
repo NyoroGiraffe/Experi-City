@@ -18,7 +18,7 @@ Inside the Experimental Cities, every monetary transaction is made in Experi-Coi
 
 Everyone in an Experimental City, citizen or not, pays in XC. Foreign currency cannot be used directly, even electronically, and physical cash is prohibited. Without XC, a visitor cannot ride a train or buy a loaf of bread.
 
-UBI payments, XC accounts, and currency exchange are managed by [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city's currency management system. Flora guides Moneta and the other city systems from above, but does not run these accounts herself.
+UBI payments, XC accounts, and currency exchange are managed by [**Moneta**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#moneta), the city’s currency management system. Flora guides Moneta and the other city systems from above, but does not run these accounts herself.
 
 | Money | Use inside the city | Expiry |
 |---|---|---|
@@ -35,32 +35,32 @@ UBI payments, XC accounts, and currency exchange are managed by [**Moneta**](htt
 
 ## 3. The Fixed Exchange Rate
 
-The League of Experimental Cities sets one fixed rate for all 23 cities. XC is fixed against the average of several major currencies rather than a single one, so that no one country's economy determines its value. The League changes the rate only in exceptional circumstances.
+The League of Experimental Cities sets one fixed rate for all 23 cities. XC is fixed against the average of several major currencies rather than a single one, so that no one country’s economy determines its value. The League changes the rate only in exceptional circumstances.
 
 ## 4. Paying the Outside World
 
 A citizen who exchanges XC does not receive foreign currency itself. The citizen receives a right to have the city pay an outside party, such as a shop, hotel, or school, on their behalf.
 
-- **It expires.** The right keeps the expiry date of the original XC. Exchanging money back and forth cannot extend its life. When the right expires, the foreign currency remains in the city's reserves.
+- **It expires.** The right keeps the expiry date of the original XC. Exchanging money back and forth cannot extend its life. When the right expires, the foreign currency remains in the city’s reserves.
 - **It is limited.** The amount each person may exchange is capped to protect the reserves needed for medicines, nuclear fuel, and other essential imports. The city does not judge the purpose, because almost any purpose can be claimed.
-- **It is for payment only.** It cannot be sent to the citizen's own outside account, where the city could no longer make it expire. A capped exception applies to people who are leaving the city for good.
+- **It is for payment only.** It cannot be sent to the citizen’s own outside account, where the city could no longer make it expire. A capped exception applies to people who are leaving the city for good.
 
-The League holds the foreign-currency reserves jointly. They come from visitors' exchanges, events, and sales of products and services to the outside world.
+The League holds the foreign-currency reserves jointly. They come from visitors’ exchanges, events, and sales of products and services to the outside world.
 
 ## 5. XC Beyond the City Limits
 
 People and companies outside may hold XC in order to trade with the Experimental Cities. Several rules apply:
 
 - Their XC exists only in accounts managed by the cities, and expires after one year unless returned and re-issued.
-- Re-issuance is limited according to their volume of trade, so that no one can hoard XC and buy up the cities' supplies.
+- Re-issuance is limited according to their volume of trade, so that no one can hoard XC and buy up the cities’ supplies.
 - Outside holders cannot exchange XC back into foreign currency.
 - Two outside parties cannot pay each other in XC.
 
 An outside party may still trade with another through someone inside the city. The cities tacitly allow this, since both transactions may supply goods that people need.
 
-**Which currency is used reflects bargaining power.** When the cities badly need something and the seller has no use for XC, they pay in foreign currency. When the seller also wants the cities' products or technology, it may accept XC. As more partners do so, the cities need less foreign currency and become less exposed to outside economies.
+**Which currency is used reflects bargaining power.** When the cities badly need something and the seller has no use for XC, they pay in foreign currency. When the seller also wants the cities’ products or technology, it may accept XC. As more partners do so, the cities need less foreign currency and become less exposed to outside economies.
 
-The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to Moneta, and accounts can be frozen, so companies that depend on XC must live by the cities' rules. Because Flora stands above Moneta, these governments feel that her rule is reaching across their borders.
+The cities do not seek to replace other currencies, but they accept that the use of XC is slowly spreading. Some governments see this as a threat. Transactions in XC are visible to Moneta, and accounts can be frozen, so companies that depend on XC must live by the cities’ rules. Because Flora stands above Moneta, these governments feel that her rule is reaching across their borders.
 
 ## 6. Medical Care for Non-Citizens
 
@@ -79,7 +79,7 @@ A person may give up citizenship of their own free will and, as long as they res
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)

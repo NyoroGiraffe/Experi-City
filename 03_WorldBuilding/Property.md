@@ -16,7 +16,7 @@ In Experimental Cities, wealth is measured less by ownership and more by reliabl
 
 Land is considered a public good. Citizens and organizations may use land for homes, farms, shops, or factories, but they rarely own it permanently.
 
-For example, a family may live in the same house for many years, and a bakery may operate on the same site for decades. However, if the city needs the land for a new railway or urban improvement project, the users may be asked to relocate under the city's mobility policies. In return, they receive support such as moving assistance and additional [UBI](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) benefits.
+For example, a family may live in the same house for many years, and a bakery may operate on the same site for decades. However, if the city needs the land for a new railway or urban improvement project, the users may be asked to relocate under the city’s mobility policies. In return, they receive support such as moving assistance and additional [UBI](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) benefits.
 
 This system allows people to enjoy stability while preventing land speculation and large-scale land monopolies.
 
@@ -32,7 +32,7 @@ Large public projects are sometimes funded through Civic Bonds, which allow citi
 
 Knowledge, inventions, designs, stories, and artistic works are treated as resources that should benefit society rather than remain under permanent exclusive control.
 
-Creators are respected and may receive compensation for their work. Their contributions should be properly credited, and presenting another person's work as one's own is not acceptable. However, creating a work does not grant an unlimited right to exclude others from accessing or using it. Experimental Cities do not recognize exclusive intellectual property rights that allow individuals or organizations to permanently monopolize socially needed knowledge, inventions, or creative works.
+Creators are respected and may receive compensation for their work. Their contributions should be properly credited, and presenting another person’s work as one’s own is not acceptable. However, creating a work does not grant an unlimited right to exclude others from accessing or using it. Experimental Cities do not recognize exclusive intellectual property rights that allow individuals or organizations to permanently monopolize socially needed knowledge, inventions, or creative works.
 
 This does not mean that copying or modifying works in violation of established rules is freely permitted. Creators and other affected parties may demand that such misconduct stop. These rights help deter dishonest conduct and protect the integrity of creative activity without granting an unlimited monopoly over the work itself.
 
@@ -49,8 +49,8 @@ The aim is to recognize creators, encourage innovation and investment, deter mis
 To incentivize the transition to public land without disrupting current lives or businesses, the Experimental City Hanasaka offers a unique conversion program: 
 * **Right of Continuous Use:** If a citizen currently uses privately owned land for their **residence or business**, they may surrender the ownership title to the city for free. In exchange, the city (i. e. the Governing Intelligence) grants them the right to **continue using that same land rent-free** as a leaseholder. 
 * However, in the case of apartment buildings, the former owner is limited to using only the portion necessary for their own living, while the city directly leases the remaining portions to other citizens. Although the rent set by the city is determined based on the size and comfort of the residence, it is very low and can be easily paid with [the Experi-Coins (XC) provided through the UBI.](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html)
-* **The "22-Day Mobility" Clause:** This rent-free arrangement is contingent on a legal commitment: if the city requests the land for urban optimization, the citizen must agree to **vacate the premises or terminate the business operations within 22 days**. 
-* **Premium Rewards for Flexibility:** Those who sign this agreement receive **double the standard UBI (Experi-Coins)** for one year following the city's relocation request. Additionally, the city compensates **80% of all moving expenses**, transforming a potential displacement into a highly rewarding transition. 
+* **The “22-Day Mobility” Clause:** This rent-free arrangement is contingent on a legal commitment: if the city requests the land for urban optimization, the citizen must agree to **vacate the premises or terminate the business operations within 22 days**. 
+* **Premium Rewards for Flexibility:** Those who sign this agreement receive **double the standard UBI (Experi-Coins)** for one year following the city’s relocation request. Additionally, the city compensates **80% of all moving expenses**, transforming a potential displacement into a highly rewarding transition. 
 * **Enhanced Incentive for Peripheral Zones:** In strategic areas near the city borders, a more aggressive policy applies. Citizens who agree to relocate within **15 days** can have their **double UBI period extended to five years**, facilitating the rapid expansion of the Green Field Zone.
 
 ### 2. Taxation and Asset Regulation 
@@ -62,7 +62,7 @@ To ensure resource circulation, high taxes are imposed on high-value private rea
 
 Experimental Cities use Civic Bonds to help fund large-scale infrastructure projects and expensive equipment that require resources beyond ordinary public budgets.
 
-- **Contribution in XC:** Citizens and eligible outside contributors may purchase Civic Bonds under the city's established rules. Outside contributors first exchange foreign currency for XC at the League's fixed rate.
+- **Contribution in XC:** Citizens and eligible outside contributors may purchase Civic Bonds under the city’s established rules. Outside contributors first exchange foreign currency for XC at the League’s fixed rate.
     
 - **No monetary repayment:** The city does not return the original contribution in XC or other money, and Civic Bonds pay no interest or dividends. This prevents the bonds from becoming a means of preserving and accumulating non-perishable money outside the Return and Re-issuance Mechanism.
     
@@ -72,11 +72,11 @@ Experimental Cities use Civic Bonds to help fund large-scale infrastructure proj
     
 - **Public interest remains protected:** The city must balance benefits for contributors with the needs of the wider community. Civic Bonds must not become a way to monopolize essential resources or obtain unrestricted control over other citizens.
 
-Civic Bonds transform contributions of XC into recognized rights of access and priority, rather than claims to future monetary repayment. Their purpose is to encourage people to support projects that benefit the community while preserving the city's principle that wealth should not accumulate indefinitely as a stock of non-perishable money.
+Civic Bonds transform contributions of XC into recognized rights of access and priority, rather than claims to future monetary repayment. Their purpose is to encourage people to support projects that benefit the community while preserving the city’s principle that wealth should not accumulate indefinitely as a stock of non-perishable money.
 
 The value of a contribution is therefore recognized through practical benefits, not through the return of the original XC. This allows Experimental Cities to support collective investment without creating a loophole in the perishable-currency system.
 
-**Personal and non-transferable benefits:** The rights to priority use or access belong exclusively to the individual contributor. They cannot be sold, transferred, or inherited. Purchasing a Civic Bond expresses the contributor's own decision to support society, and the resulting benefits recognize that person's contribution. These rights end when the holder dies and do not become assets that can be passed on to heirs.
+**Personal and non-transferable benefits:** The rights to priority use or access belong exclusively to the individual contributor. They cannot be sold, transferred, or inherited. Purchasing a Civic Bond expresses the contributor’s own decision to support society, and the resulting benefits recognize that person’s contribution. These rights end when the holder dies and do not become assets that can be passed on to heirs.
 
 ### 4. Inheritance and Individual Rights
 
@@ -84,13 +84,13 @@ Experimental Cities distinguish between inheriting economic advantages and passi
 
 **Monetary Wealth and Economic Rights**
 
-Experi-Coins and other monetary claims cannot be inherited. UBI provides basic living security independently of family wealth, so people do not need to inherit money to secure their future. Personal economic privileges, including rights that exist only because of an individual's contribution or status, do not automatically pass to heirs.
+Experi-Coins and other monetary claims cannot be inherited. UBI provides basic living security independently of family wealth, so people do not need to inherit money to secure their future. Personal economic privileges, including rights that exist only because of an individual’s contribution or status, do not automatically pass to heirs.
 
 **Housing and Property Use**
 
-Rights to use public housing and other shared facilities belong to individuals, not to households as a single legal unit. Each resident has an independent right to use their home under the applicable rules. If one household member dies, the other residents retain their own existing use rights; they do not need to inherit the deceased person's rights.
+Rights to use public housing and other shared facilities belong to individuals, not to households as a single legal unit. Each resident has an independent right to use their home under the applicable rules. If one household member dies, the other residents retain their own existing use rights; they do not need to inherit the deceased person’s rights.
 
-Private ownership of land and buildings is exceptional in Experimental Cities and subject to heavy taxation. When an owner dies, ownership is not inherited but passes to the city. People who lived with the deceased may receive independent rights to continue using the home, allowing them to remain there without inheriting ownership. The city does not automatically extend the deceased owner's exceptional choice to own property to their heirs.
+Private ownership of land and buildings is exceptional in Experimental Cities and subject to heavy taxation. When an owner dies, ownership is not inherited but passes to the city. People who lived with the deceased may receive independent rights to continue using the home, allowing them to remain there without inheriting ownership. The city does not automatically extend the deceased owner’s exceptional choice to own property to their heirs.
 
 **Cultural and Personal Continuity**
 
@@ -100,7 +100,7 @@ The principle is that people may continue what matters to them, but family backg
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)

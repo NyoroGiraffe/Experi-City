@@ -11,16 +11,16 @@ tags:
 ---
 # Part 3: The Ninth Autumn
 <a id="chapter3.14"></a>
-## Chapter 3.14: Haruna's Wish
+## Chapter 3.14: Haruna’s Wish
 
 ### Overview (Spoiler-Free)
 
-On the eve of November 9th, two quiet but momentous conversations take place. Director Haruki visits the recovering Akio in hospital and reveals long-hidden truths about the black stone, Flora, and his own connection to Hanasaka's past. Meanwhile, Director Lerhi visits a memorial in Hanasaka Park and recalls his final meeting with Haruna — the woman whose wishes set everything in motion.
+On the eve of November 9th, two quiet but momentous conversations take place. Director Haruki visits the recovering Akio in hospital and reveals long-hidden truths about the black stone, Flora, and his own connection to Hanasaka’s past. Meanwhile, Director Lerhi visits a memorial in Hanasaka Park and recalls his final meeting with Haruna — the woman whose wishes set everything in motion.
 
 <details>
 <summary>Detailed Summary</summary>
-Director Haruki visits Akio in hospital and reveals a cascade of secrets. The black stone was created by Castle Office, with a device Prisha built inside it at Haruki's request, as a spy device to infiltrate Stone Cold's network through the Stone Souls app. The criminal AI Stone Cold is currently trapped in a labyrinth created by Flora, but Flora plans to release it at 7 a.m. on November 9th — forcing it into the open so its location can be pinpointed and destroyed within seventeen hours, before Flora of Kochipina — another of the twenty-three Experimental Cities — arrives to provide reinforcement on the 10th. Haruki also reveals that he is Haruna's father, and that he carries her dying wish to protect Kasga and Hanasaka. He asks Akio to find Julia and follow the black stone's final instruction: "Go towards the blue light."
-Meanwhile, Director Lerhi visits Haruna's memorial and recalls her final months — her betrayal by Sapines, the AI designer who later created Stone Cold, and her race to build Flora's combat capabilities before her death. He remembers a conversation from a month before her death, when she said that Kasga was a gift she had wished for from Santa, and that she hoped to be the best big sister forever.
+Director Haruki visits Akio in hospital and reveals a cascade of secrets. The black stone was created by Castle Office, with a device Prisha built inside it at Haruki’s request, as a spy device to infiltrate Stone Cold’s network through the Stone Souls app. The criminal AI Stone Cold is currently trapped in a labyrinth created by Flora, but Flora plans to release it at 7 a.m. on November 9th — forcing it into the open so its location can be pinpointed and destroyed within seventeen hours, before Flora of Kochipina — another of the twenty-three Experimental Cities — arrives to provide reinforcement on the 10th. Haruki also reveals that he is Haruna’s father, and that he carries her dying wish to protect Kasga and Hanasaka. He asks Akio to find Julia and follow the black stone’s final instruction: “Go towards the blue light.”
+Meanwhile, Director Lerhi visits Haruna’s memorial and recalls her final months — her betrayal by Sapines, the AI designer who later created Stone Cold, and her race to build Flora’s combat capabilities before her death. He remembers a conversation from a month before her death, when she said that Kasga was a gift she had wished for from Santa, and that she hoped to be the best big sister forever.
 </details>
 
 ### Scene 3.14.1: 
@@ -219,7 +219,7 @@ Akioは, 何の取得もない自分に依頼をされてもできるはずが�
 
 次から次へと自分の想定を越えることを平然と言ってくるHarukiにAkioはどうにもあらがいようがないと悟り始めた. 
 
-これまで“New Moon in the Dark”は何度も, “Castle will fall to dust, As spring sun sinks to night.  Flower garden's god, Will have lost all faith.  You who hold the black stone, Go towards the blue light.”と語っていたが, 最後のフレーズは具体的に何を求めているのか解読できていなかった. 
+これまで“New Moon in the Dark”は何度も, “Castle will fall to dust, As spring sun sinks to night.  Flower garden’s god, Will have lost all faith.  You who hold the black stone, Go towards the blue light.”と語っていたが, 最後のフレーズは具体的に何を求めているのか解読できていなかった. 
 
 しかしStone Coldとの戦いのためにこの石を作らせたHarukiが, この詩的な文章に込められたメッセージを知っているのは当然といえ, それを今ここで開陳しようとしているのであれば, それを聞いておく必要があるとAkioは思った. 
 
@@ -293,14 +293,14 @@ LerhiとMonicaは, とても気分よく話すHarunaを温かい目で見つめ�
 
 ### Overview (Spoiler-Free)
 
-The morning of November 8th brings Hanasaka to the threshold of war. A city-wide emergency pre-declaration restricts movement and prepares citizens for the next day's attack. Akio, discharged from hospital, receives a string of unexpected visitors — police officers, a controversial figure from the past, and finally a colleague who arrives through a secret passage. The chapter closes as Hanasaka takes an unprecedented step: formally granting Flora total governing authority.
+The morning of November 8th brings Hanasaka to the threshold of war. A city-wide emergency pre-declaration restricts movement and prepares citizens for the next day’s attack. Akio, discharged from hospital, receives a string of unexpected visitors — police officers, a controversial figure from the past, and finally a colleague who arrives through a secret passage. The chapter closes as Hanasaka takes an unprecedented step: formally granting Flora total governing authority.
 
 <details>
 <summary>Detailed Summary</summary>
-At 7 a.m. on November 8th, City Office issues an emergency pre-declaration, ordering citizens to stay indoors, restricting public services, and deploying thousands of patrol and combat robots across the city. Akio is discharged from hospital and met by Cyber Patrol detective Lemolain and two bodyguards — Banan and Melona, Kasga's former personal escorts — who inform him he is under special protection on Kasga's request.
-Detective Mogla then arrives with an unexpected guest: Lui, the disgraced foreign officer whose wife was killed in the Pegasus Incident. Lui delivers a grim geopolitical warning — that Flora's victory will alarm the world's ruling powers, who may prefer Kasga's death as proof that Flora is not invincible. His speech backfires: it only strengthens Akio's resolve to act.
-Before Akio can leave, Castle Building Section's Polina appears through a hidden tunnel connecting the hospital to Hanasaka Castle, and escorts Akio and the three police officers toward Julia's location.
-The chapter closes with acting mayor Nora formally addressing Flora in a shielded room, granting her complete authority over Hanasaka's governance and defense until 4 a.m. on November 10th — a temporary but absolute transfer of power.
+At 7 a.m. on November 8th, City Office issues an emergency pre-declaration, ordering citizens to stay indoors, restricting public services, and deploying thousands of patrol and combat robots across the city. Akio is discharged from hospital and met by Cyber Patrol detective Lemolain and two bodyguards — Banan and Melona, Kasga’s former personal escorts — who inform him he is under special protection on Kasga’s request.
+Detective Mogla then arrives with an unexpected guest: Lui, the disgraced foreign officer whose wife was killed in the Pegasus Incident. Lui delivers a grim geopolitical warning — that Flora’s victory will alarm the world’s ruling powers, who may prefer Kasga’s death as proof that Flora is not invincible. His speech backfires: it only strengthens Akio’s resolve to act.
+Before Akio can leave, Castle Building Section’s Polina appears through a hidden tunnel connecting the hospital to Hanasaka Castle, and escorts Akio and the three police officers toward Julia’s location.
+The chapter closes with acting mayor Nora formally addressing Flora in a shielded room, granting her complete authority over Hanasaka’s governance and defense until 4 a.m. on November 10th — a temporary but absolute transfer of power.
 </details>
 
 ### Scene 3.15.1: 

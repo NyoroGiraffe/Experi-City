@@ -12,7 +12,7 @@ tags:
 - Last Updated: December 26, 2026
 - Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 
-Collective Intent Formation (CIF) is a general theory of how a community can decide together with the help of an AI. This article explains the theory: what Collective Intent is, how each stage works, why it is done that way, and how it connects to the world of [**"Experi-City Hanasaka"**](https://nyorogiraffe.github.io/Experi-City/).
+Collective Intent Formation (CIF) is a general theory of how a community can decide together with the help of an AI. This article explains the theory: what Collective Intent is, how each stage works, why it is done that way, and how it connects to the world of [**“Experi-City Hanasaka”**](https://nyorogiraffe.github.io/Experi-City/).
 
 The procedure an AI should load and follow is in the [**CIF Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html). The two overlap on purpose, so that this article can be read on its own. If they differ, the CIF Framework is correct.
 
@@ -36,7 +36,7 @@ A community may be of any size: a team, a company, a town, a nation, or a game w
 
 ## What Is the Purpose of CIF?
 
-Its purpose is to turn diverse intentions into a Collective Intent that can actually be carried out and that supports the community's long-term Narrative Happiness. The objective is not to determine who is right or to gather the most supporters. It is to understand what people want and why, preserve compatible intentions, resolve unavoidable conflicts openly, and decide in time within the available resources.
+Its purpose is to turn diverse intentions into a Collective Intent that can actually be carried out and that supports the community’s long-term Narrative Happiness. The objective is not to determine who is right or to gather the most supporters. It is to understand what people want and why, preserve compatible intentions, resolve unavoidable conflicts openly, and decide in time within the available resources.
 
 CIF is also the practical side of [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html). Most collective judgments are entrusted to an AI, while each person keeps control of their own important choices. If people are to hand over such judgments, they need to know how the AI decides. CIF is an attempt to write that down.
 
@@ -113,7 +113,7 @@ If information is still missing when a Scheduled Decision is due, CIF makes a **
 
 ## Stage 1 — Reframing Resolution
 
-The AI checks whether the submitted intentions are compatible with the community's fundamental principles, such as its founding philosophy, and with fundamental ethical boundaries. An incompatible intention does not become part of a Collective Intent. The AI explains why and encourages more constructive alternatives.
+The AI checks whether the submitted intentions are compatible with the community’s fundamental principles, such as its founding philosophy, and with fundamental ethical boundaries. An incompatible intention does not become part of a Collective Intent. The AI explains why and encourages more constructive alternatives.
 
 **Why it is not simply rejection.** A real need often lies behind an unacceptable wish. Someone who demands that a group be expelled may, underneath, want to feel safe. Safety can be worked on; expulsion cannot be accepted. When similar intentions emerge repeatedly, they are a sign of a need that the community has not yet met.
 
@@ -143,7 +143,7 @@ A town may have enough water in total, yet it may be polluted, stored far from w
 
 **Targeted questions.** When information is insufficient, the AI identifies what is missing, why it matters, who can best provide it, and what to ask. For example:
 
-> "We understand that this proposal requires additional preparation time, but we do not yet understand how this burden would affect the students responsible for the preparation. How would this workload affect you?"
+> “We understand that this proposal requires additional preparation time, but we do not yet understand how this burden would affect the students responsible for the preparation. How would this workload affect you?”
 
 **Why so much care comes before any solution.** An AI cannot see inside people. Like Flora, it should act on what can be observed and shown, not on guesses, because those who entrust it with judgment must be able to see its grounds. Silence is not agreement either. People who would carry the heaviest burden are often those who have not been heard.
 
@@ -155,7 +155,7 @@ Whether coexistence is really feasible depends on resources, and often on where 
 
 ## Stage 4 — Priority Resolution
 
-If coexistence is impractical, the AI looks at order, resource allocation, or staged implementation. Many conflicts result from limited resources, location, or timing rather than incompatible objectives. The question becomes "what first?" and not "who wins?"
+If coexistence is impractical, the AI looks at order, resource allocation, or staged implementation. Many conflicts result from limited resources, location, or timing rather than incompatible objectives. The question becomes “what first?” and not “who wins?”
 
 **Intent priority, not person weight.** The AI weighs intentions by such factors as relevance, impact, urgency, vulnerability, feasibility, resource requirements, time sensitivity, reversibility, and long-term consequences. It does not give anyone more weight because of the number of supporters, social status, authority, wealth, or popularity. This follows the principle of [**Equality**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#equality) in the Experimental Cities. Minorities do not receive automatic priority either. What counts is what would happen to people if an intention were ignored.
 
@@ -174,8 +174,8 @@ A small example: two people argue about a window because one wants fresh air and
 
 Selection is the final and least desirable method. It comes only after coexistence, prioritization, and integration have been explored and found insufficient, and it does not mean choosing the option with the most supporters.
 
-- **6A — Policy Selection** concerns long-term principles or institutions. The AI recommends what best fits the community's fundamental principles, and distinguishes decisions that can be revised from those that are hard to undo.
-- **6B — Tragic Selection** concerns situations in which every option involves loss. The AI seeks the least irreversible harm while preserving the community's future. Such situations should remain exceptionally rare.
+- **6A — Policy Selection** concerns long-term principles or institutions. The AI recommends what best fits the community’s fundamental principles, and distinguishes decisions that can be revised from those that are hard to undo.
+- **6B — Tragic Selection** concerns situations in which every option involves loss. The AI seeks the least irreversible harm while preserving the community’s future. Such situations should remain exceptionally rare.
 
 **Why the loss must be admitted.** Presenting a sacrifice as a complete solution destroys trust. People can accept a painful decision more easily when what was lost is named.
 
@@ -195,7 +195,7 @@ When many opinions are collected, a plan tends to grow until it becomes a slogan
 
 ## Narrative Cultivation Platform
 
-The [**"Narrative Cultivation Platform"**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html) is an open framework that enables humans and AI to cultivate better societies together.
+The [**“Narrative Cultivation Platform”**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html) is an open framework that enables humans and AI to cultivate better societies together.
 It consists of three major software components as follows:
 
 - Narrative Engine
@@ -241,7 +241,7 @@ Collective Intent Formation is part of a continuous cultivation cycle. The resul
 # 6. Keeping the Procedure and This Article Apart
 
 - When use or test play shows that the procedure needs a change, the [**CIF Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) changes first. This article follows only if the theory itself has changed.
-- When the story of "Experi-City Hanasaka" changes, this article may change, and the procedure can stay as it is.
+- When the story of “Experi-City Hanasaka” changes, this article may change, and the procedure can stay as it is.
 
 ---
 
@@ -251,7 +251,7 @@ Democracy, Narrative Happiness, solution, priority, integration, decision, judgm
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
 	- [**Action Plan**](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
 		- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 			- [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
@@ -261,4 +261,4 @@ Democracy, Narrative Happiness, solution, priority, integration, decision, judgm
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
-- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)
+- [**“NCRPG” Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)

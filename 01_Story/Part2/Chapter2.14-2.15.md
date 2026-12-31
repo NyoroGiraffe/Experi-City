@@ -15,13 +15,13 @@ tags:
 
 ### Overview (Spoiler-Free)
 
-Julia meets privately with Yugo to address concerns about his half-brother Lui's presence in Hanasaka. Their conversation opens up into something more personal — both share glimpses of painful pasts that shaped who they are today. The chapter also revisits a moment from Castle Office's New Year party, where Yugo asked Kasga a question that has stayed with him ever since.
+Julia meets privately with Yugo to address concerns about his half-brother Lui’s presence in Hanasaka. Their conversation opens up into something more personal — both share glimpses of painful pasts that shaped who they are today. The chapter also revisits a moment from Castle Office’s New Year party, where Yugo asked Kasga a question that has stayed with him ever since.
 
 <details>
 <summary>Detailed Summary</summary>
-Julia meets Yugo privately to ask whether he has been leaking information to his half-brother Lui, suspected of Pro-Mayor sympathies. Yugo denies it, and Julia accepts his answer — his discomfort around Lui already told her enough. The conversation drifts into personal territory: Julia briefly mentions her own brother nearly had her killed through false accusations; Yugo reveals that Lui physically abused him as a child for refusing to obey him. After multiple runaway attempts, Yugo transferred to a boarding school and eventually found in Hanasaka's Philosophy the worldview he had always believed in — with Kasga and Haruna seeming like heroic figures from his beloved books. 
+Julia meets Yugo privately to ask whether he has been leaking information to his half-brother Lui, suspected of Pro-Mayor sympathies. Yugo denies it, and Julia accepts his answer — his discomfort around Lui already told her enough. The conversation drifts into personal territory: Julia briefly mentions her own brother nearly had her killed through false accusations; Yugo reveals that Lui physically abused him as a child for refusing to obey him. After multiple runaway attempts, Yugo transferred to a boarding school and eventually found in Hanasaka’s Philosophy the worldview he had always believed in — with Kasga and Haruna seeming like heroic figures from his beloved books. 
 A flashback recalls a New Year party where Kasga visited the EIS team and Yugo asked her how to eliminate violence from the world. Kasga replied that a violence-free society may only exist after humanity itself is gone — unless the experiment continues. 
-Julia also notes with quiet concern that Stone Souls is run by an entity called "Stone World" — possibly connected to a dangerous AI known as Stone Cold.
+Julia also notes with quiet concern that Stone Souls is run by an entity called “Stone World” — possibly connected to a dangerous AI known as Stone Cold.
 </details>
 
 ### Scene 2.14.1: 
@@ -249,13 +249,13 @@ Juliaはそう言っていなしたが, 妙に気になった. 
 
 ### Overview (Spoiler-Free)
 
-Akio runs into his former colleague Jasca at a Citizen Cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio's unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
+Akio runs into his former colleague Jasca at a Citizen Cafeteria and the two share a meal. Jasca — now a freelance artist with a hidden second life — draws out Akio’s unspoken worries about the direction Hanasaka is heading and offers a series of sharp, unsettling observations about who might really be behind the events of the past months. The chapter deepens the mystery of the Black Stone and the poem it carries.
 
 <details>
 <summary>Detailed Summary</summary>
-Akio unexpectedly meets Jasca — a former Inspector now pursuing digital painting — at a Citizen Cafeteria. Jasca is also secretly working as an external investigator for Mogla's Cyber Patrol Section. 
-Over dinner, Jasca draws out Akio's unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrest of a Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
-Akio shares the Black Stone's poem and its countdown to November 9th. Jasca responds seriously: Flora has likely already trapped the enemy AI in a labyrinth and intends to destroy it on that date. He suggests Akio, as the holder of the Black Stone, may be one of the conditions needed to trigger Flora's decisive move. His Nexus Unit silently receives an alert designating Akio and New Moon in the Dark as protected subjects.
+Akio unexpectedly meets Jasca — a former Inspector now pursuing digital painting — at a Citizen Cafeteria. Jasca is also secretly working as an external investigator for Mogla’s Cyber Patrol Section. 
+Over dinner, Jasca draws out Akio’s unspoken worry: that the new Grand Prix format may pull Fighters into real combat, with life-altering psychological consequences for those who kill or are killed. Jasca also raises a provocative theory — that the Hanasaka Citizens Liberation Front may not be a real organization but a fabricated threat, with the timely arrest of a Vaminas executive and the death of the Awakener leader possibly forming a scripted sequence. 
+Akio shares the Black Stone’s poem and its countdown to November 9th. Jasca responds seriously: Flora has likely already trapped the enemy AI in a labyrinth and intends to destroy it on that date. He suggests Akio, as the holder of the Black Stone, may be one of the conditions needed to trigger Flora’s decisive move. His Nexus Unit silently receives an alert designating Akio and New Moon in the Dark as protected subjects.
 </details>
 
 ### Scene 2.15.1: 
@@ -387,7 +387,7 @@ Akioは, “Stone Souls”という石集めのアプリを使っていること
 
 “Castle will fall to dust,
 As spring sun sinks to night. 
-Flower garden's god,
+Flower garden’s god,
 Will have lost all faith. 
 You who hold the black stone,
 Go towards the blue light.”

@@ -26,11 +26,11 @@ Local production and consumption serve three main purposes:
 
 - **Supply security:** Local production reduces dependence on external suppliers and helps maintain access to essential goods during disruptions.
     
-- **Economic stability:** Producing more goods within the city reduces the outflow of money to external suppliers. This limits the risk that rising import prices will drain the city's external purchasing power and make essential imports unaffordable.
+- **Economic stability:** Producing more goods within the city reduces the outflow of money to external suppliers. This limits the risk that rising import prices will drain the city’s external purchasing power and make essential imports unaffordable.
     
 - **Lower transportation costs:** Producing goods near where they are consumed reduces the distance and cost of transporting them, as well as the energy used for transportation.
 
-These goals support the city's Universal Basic Income (UBI) system. UBI provides citizens with purchasing power, but money alone cannot guarantee access to essential goods if the city cannot obtain them. Local production and reliable external supply arrangements help ensure that basic living security is supported by the actual availability of food, energy, materials, and other necessities.
+These goals support the city’s Universal Basic Income (UBI) system. UBI provides citizens with purchasing power, but money alone cannot guarantee access to essential goods if the city cannot obtain them. Local production and reliable external supply arrangements help ensure that basic living security is supported by the actual availability of food, energy, materials, and other necessities.
 
 Experimental Cities follow four principles:
 
@@ -46,7 +46,7 @@ Self-sufficiency does not mean complete isolation from the outside world. The ci
 
 Flora coordinates resource production, distribution, and consumption to help maintain this balance.
 
-Experimental Cities combine local resource production with flexible urban planning. Because land use and residential locations can be adjusted to meet the city's needs, Flora can coordinate farmland, energy facilities, industrial plants, and other essential infrastructure as parts of one integrated system.
+Experimental Cities combine local resource production with flexible urban planning. Because land use and residential locations can be adjusted to meet the city’s needs, Flora can coordinate farmland, energy facilities, industrial plants, and other essential infrastructure as parts of one integrated system.
 
 ## 2. Food Production and Land Use
 
@@ -66,13 +66,13 @@ This restriction supports food self-sufficiency. Raising animals for meat requir
 
 Seafood can be produced through systems such as aquaponics, which combines fish farming with plant cultivation. Fish waste supplies nutrients for plants, allowing food production and water treatment to support each other.
 
-For the detailed rules governing the serving and trading of meat, see _Restrictions on Citizens' Daily Lives_.
+For the detailed rules governing the serving and trading of meat, see _Restrictions on Citizens’ Daily Lives_.
 
 ### 2.3 Balancing Food and Material Production
 
 The priority given to food does not mean that every plant must be grown for eating. Plants and algae also provide fibers, oils, chemical feedstocks, and other materials that would otherwise require imports.
 
-However, material production must not undermine the city's ability to feed its population. The cities therefore favor plant residues, vegetation collected from public spaces, algae grown without farmland, and other resources that do not directly compete with food crops.
+However, material production must not undermine the city’s ability to feed its population. The cities therefore favor plant residues, vegetation collected from public spaces, algae grown without farmland, and other resources that do not directly compete with food crops.
 
 Dedicated cultivation of materials is permitted where it can be supported without placing essential food production at risk.
 
@@ -108,7 +108,7 @@ Food scraps, cooking residues, human waste, and other suitable organic materials
 
 Recovered nitrogen, phosphorus, and potassium can be returned to agricultural systems where safe and practical. Biological nitrogen fixation and nutrient recovery reduce dependence on externally supplied synthetic fertilizers.
 
-Organic waste also provides feedstock for biogas production. This makes waste recovery part of the city's material and energy systems rather than treating all discarded material as useless.
+Organic waste also provides feedstock for biogas production. This makes waste recovery part of the city’s material and energy systems rather than treating all discarded material as useless.
 
 ### 3.4 Formic Acid and Synthetic Materials
 
@@ -142,11 +142,11 @@ Because fuel supplies depend on external processing and transport, the city must
 
 Flora continuously monitors reactor conditions and makes important operating information, including radiation levels and reactor status, visible to citizens.
 
-Smaller independent power systems provide additional protection for critical infrastructure, including medical facilities, water treatment, food production, and Flora's core systems.
+Smaller independent power systems provide additional protection for critical infrastructure, including medical facilities, water treatment, food production, and Flora’s core systems.
 
 **Nuclear Power and Social Acceptance**
 
-A major advantage of Experimental Cities is the absence of local opposition movements against nuclear power plant siting. Residents understand that their city was deliberately designed for social experimentation. Even if a nuclear power plant is located next to their homes, they do not protest against its location. This makes it possible to consider nuclear facilities as part of the city's overall energy and urban design plans without facing the same local siting opposition common in ordinary cities.
+A major advantage of Experimental Cities is the absence of local opposition movements against nuclear power plant siting. Residents understand that their city was deliberately designed for social experimentation. Even if a nuclear power plant is located next to their homes, they do not protest against its location. This makes it possible to consider nuclear facilities as part of the city’s overall energy and urban design plans without facing the same local siting opposition common in ordinary cities.
 
 This social acceptance does not eliminate the need for technical safety measures, continuous monitoring, or emergency planning. Flora must still manage nuclear facilities responsibly and protect residents from potential hazards.
 
@@ -158,7 +158,7 @@ When electricity is needed, a catalytic process releases hydrogen from the store
 
 The carbon dioxide produced during energy use can be captured and returned to the artificial photosynthesis process, reducing net carbon emissions when the system is properly operated.
 
-Formic acid also serves as a feedstock for material production, linking the city's energy and chemical industries.
+Formic acid also serves as a feedstock for material production, linking the city’s energy and chemical industries.
 
 ### 4.4 Biogas and Small-Scale Energy Systems
 
@@ -182,7 +182,7 @@ Each individual and facility has an annual usage limit for water and electricity
 
 Water recovery and reuse help reduce demand for new supplies wherever practical. Water treatment supports household needs, agriculture, industrial processes, and public services.
 
-The specific annual limits and water treatment methods have not been fixed as universal values. They may depend on the city's available resources, infrastructure, population, and operational needs.
+The specific annual limits and water treatment methods have not been fixed as universal values. They may depend on the city’s available resources, infrastructure, population, and operational needs.
 
 The purpose of these controls is to keep consumption within available resources while maintaining a reasonable quality of life and protecting essential services.
 
@@ -244,7 +244,7 @@ Local production cannot replace every resource that a modern city needs. Some sp
 
 Experimental Cities manage these dependencies through selective external trade, advance planning, and strategic reserves. Important supplies are stored when practical, and the city seeks to avoid relying on a single outside supplier for resources essential to public safety or daily life.
 
-Reducing imports also helps protect the city's external purchasing power. When international prices rise, a city that depends heavily on imported food, fuel, and materials may need to spend much more of its external funds to secure the same supplies. If those funds become insufficient, essential goods may become unavailable regardless of how much domestic purchasing power UBI provides. For this reason, the League holds foreign-currency reserves jointly, and the amount of XC that citizens may exchange for outside payments is limited (see [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)).
+Reducing imports also helps protect the city’s external purchasing power. When international prices rise, a city that depends heavily on imported food, fuel, and materials may need to spend much more of its external funds to secure the same supplies. If those funds become insufficient, essential goods may become unavailable regardless of how much domestic purchasing power UBI provides. For this reason, the League holds foreign-currency reserves jointly, and the amount of XC that citizens may exchange for outside payments is limited (see [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)).
 
 Local production and consumption reduce this risk. They also reduce transportation costs and the energy required to move goods over long distances.
 
@@ -254,7 +254,7 @@ Through local production, careful consumption, recycling, and planned reserves, 
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)

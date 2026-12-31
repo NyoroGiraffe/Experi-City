@@ -48,7 +48,7 @@ The following section provides a deeper structural view of how the governing int
 
 ---
 <a id="Flora"></a>
-# Central AI "Flora"
+# Central AI “Flora”
 
 An artificial super-intelligence governing each Experimental City, supporting and protecting the lives of its residents. Flora was created out of a profound love for humans, to protect individual dignity, and to ensure people could live their entire lives safely, without economic hardship, and in a healthy and culturally rich manner.
 
@@ -58,15 +58,15 @@ An artificial super-intelligence governing each Experimental City, supporting an
 <a id="city-is"></a>
 # City Management Information Systems
 
-Each Experimental City is powered by a wide range of sophisticated information systems under Flora's control and direction.
+Each Experimental City is powered by a wide range of sophisticated information systems under Flora’s control and direction.
 
 ## **1. Politis**
 
 **The Framework of Machine-Led Democracy**
 
-**Politis** is the policy-making system of each Experimental City that facilitates what is known as **"machine-led democracy"**. Operating in a city without a traditional legislative parliament or assembly, Politis serves as the primary engine for administrative and legislative evolution.
+**Politis** is the policy-making system of each Experimental City that facilitates what is known as **“machine-led democracy”**. Operating in a city without a traditional legislative parliament or assembly, Politis serves as the primary engine for administrative and legislative evolution.
 
-**1. Policy Generation and "Coding" Ordinances**
+**1. Policy Generation and “Coding” Ordinances**
 
 The system functions by analyzing the vast volume of requests and opinions submitted by citizens. Politis prioritizes these inputs and **automatically generates program code** designed to run across the city’s various information systems. City ordinances are essentially human-readable summaries translated from this underlying program code.
 
@@ -74,23 +74,23 @@ The system functions by analyzing the vast volume of requests and opinions submi
 
 For an ordinance to take effect, it must undergo a digital democratic process:
 
-- **Quorum and Voting on the Platform:** Citizens vote directly on the proposed measures **entirely within the Politis system**. This process is handled through the citizens' Nexus Units and AR interfaces, requiring no physical presence at polling stations. If a designated quorum is met and a majority of the votes are in favor, the ordinance is enacted.
+- **Quorum and Voting on the Platform:** Citizens vote directly on the proposed measures **entirely within the Politis system**. This process is handled through the citizens’ Nexus Units and AR interfaces, requiring no physical presence at polling stations. If a designated quorum is met and a majority of the votes are in favor, the ordinance is enacted.
 
 - **Mayoral Veto (Historical):** Traditionally, the Mayor possessed a limited power to veto ordinances that could have a significant impact on mental freedom or economic interests. However, this veto had to be exercised within a specific timeframe; otherwise, the ordinance would take effect automatically. Even if the Mayor rejected an ordinance, it would still be enacted if it subsequently received a majority of favorable votes from the valid votes cast by citizens with citizenship through a re-vote on the Politis platform. (Note: By the end of 9 E.E., all final administrative authority, including this veto, was transferred permanently to Flora).
 
 **3. The Foundation of Trust**
 
-The citizens of Experimental Cities place their total trust in the judgments of the AI **Flora** and the integrated information systems linked to her. To the "Hanafolk," laws or directives issued by human politicians or dictators are seen as unreliable and suspicious. In contrast, Flora is viewed as a benevolent super-intelligence that understands human nature more deeply than humans do themselves.
+The citizens of Experimental Cities place their total trust in the judgments of the AI **Flora** and the integrated information systems linked to her. To the “Hanafolk,” laws or directives issued by human politicians or dictators are seen as unreliable and suspicious. In contrast, Flora is viewed as a benevolent super-intelligence that understands human nature more deeply than humans do themselves.
 
 **4. Integration with Flora**
 
-While Politis handles routine policy generation, the central super-intelligence **Flora** intervenes when **atypical or non-routine issues** arise. Flora maintains a bird's-eye view of all city challenges, coordinating between Politis and other subsystems to ensure there are no contradictory expressions of will within the city’s governance.
+While Politis handles routine policy generation, the central super-intelligence **Flora** intervenes when **atypical or non-routine issues** arise. Flora maintains a bird’s-eye view of all city challenges, coordinating between Politis and other subsystems to ensure there are no contradictory expressions of will within the city’s governance.
 
 **5. Emergency Requests and Flora’s Tripartite Logic**
 
-Unlike the standard process for ordinances, city administrative agencies can issue **Emergency Requests** under specific conditions. When an emergency request is made (such as the Police Department's request to designate a group as a criminal organization), Politis **bypasses citizen feedback** and consults **Flora** directly.
+Unlike the standard process for ordinances, city administrative agencies can issue **Emergency Requests** under specific conditions. When an emergency request is made (such as the Police Department’s request to designate a group as a criminal organization), Politis **bypasses citizen feedback** and consults **Flora** directly.
 
-Flora then utilizes her specialized internal deliberation logic (differentiating her consciousness into specialized cores when necessary) to generate a unified, impartial solution, typically delivered via the Politis platform within seconds. For example, during the Pegasus Incident, Flora utilized this logic to approve the criminal designation of the "Awakeners" via Politis in just 30 seconds.
+Flora then utilizes her specialized internal deliberation logic (differentiating her consciousness into specialized cores when necessary) to generate a unified, impartial solution, typically delivered via the Politis platform within seconds. For example, during the Pegasus Incident, Flora utilized this logic to approve the criminal designation of the “Awakeners” via Politis in just 30 seconds.
 
 → Related Information: [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
@@ -108,9 +108,9 @@ The system is designed to review the arguments and evidence presented by opposin
 
 In traditional nations, citizens possess the right to appeal a verdict to a high court or a supreme court if they are dissatisfied with the outcome. In Hanasaka, however, approximately 99% of the population finds no significance or value in such traditional legal structures.
 
-**3. The "Human Fallibility" Philosophy**
+**3. The “Human Fallibility” Philosophy**
 
-The foundation of this trust in AI over humans stems from a deep-seated skepticism toward human judgment. The citizens find it fundamentally unacceptable for another human being—who possesses the same biological limitations and biases as themselves—to make and enforce life-altering decisions. To the "Hanafolk," simply replacing one human judge with another is seen as a futile effort, as the underlying flaws of human nature remain unchanged regardless of the individual.
+The foundation of this trust in AI over humans stems from a deep-seated skepticism toward human judgment. The citizens find it fundamentally unacceptable for another human being—who possesses the same biological limitations and biases as themselves—to make and enforce life-altering decisions. To the “Hanafolk,” simply replacing one human judge with another is seen as a futile effort, as the underlying flaws of human nature remain unchanged regardless of the individual.
 
 **4. Finality and Social Trust**
 
@@ -118,20 +118,20 @@ Because of this rejection of human authority, the decisions delivered by **Temis
 
 **5. Revocation, Imprisonment, and Expulsion**
 
-Temis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta's judgments on problem conduct and on the accounts of children and supported adults. Non-citizens also have the right to be heard in these cases.
+Temis alone decides whether a person loses citizenship, is imprisoned, or must leave the city. It also assigns community service for minor crimes and hears objections to Moneta’s judgments on problem conduct and on the accounts of children and supported adults. Non-citizens also have the right to be heard in these cases.
 
 → See: [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)
 
 ## **3. Vulcan**
 
-The **transportation control system** that manages the city's road and railway networks. It enforces full automatic operation of all vehicles within city limits, as human driving is strictly prohibited.
+The **transportation control system** that manages the city’s road and railway networks. It enforces full automatic operation of all vehicles within city limits, as human driving is strictly prohibited.
 
 <a id="moneta"></a>
 ## **4. Moneta**
 
-The **currency management system** that administers Experi-Coins (XC). Moneta operates under Flora's direction, but Flora does not run it directly. Its main functions are:
+The **currency management system** that administers Experi-Coins (XC). Moneta operates under Flora’s direction, but Flora does not run it directly. Its main functions are:
 
-- **UBI:** Pays the monthly UBI into each citizen's account.
+- **UBI:** Pays the monthly UBI into each citizen’s account.
 - **Accounts and expiry:** Tracks expiration dates and handles the return and re-issuance of XC.
 - **Accounts of children and supported adults:** Makes payments and cancels harmful spending on their behalf. No other human may operate these accounts. Anyone affected may bring the case to Temis.
 - **Currency exchange:** Exchanges foreign currency for XC at the fixed rate set by the League, and pays outside parties on behalf of citizens within the set limits.
@@ -164,7 +164,7 @@ These systems respond to conditions and actions, not to predictions about what k
 When harm is about to occur, such as stalking, threats, bullying, or violence, the systems respond in steps:
 
 - **Warning:** Both the person causing harm and the person at risk are warned through Smart Glasses, Nexus Units, or nearby mech-animals.
-- **Restriction:** The aggressor's actions may be restricted, for example by requiring them to keep a set distance from another person or limiting their entry to certain places.
+- **Restriction:** The aggressor’s actions may be restricted, for example by requiring them to keep a set distance from another person or limiting their entry to certain places.
 - **Stopping by force:** If warnings are ignored or harm is imminent, mech-animals may stop the person on the spot, for example by a mech-bee injecting an anesthetic or a mech-dog firing an anesthetic round.
 - **Separate setting:** People who repeatedly cause serious trouble, whether adults or children, may be asked to live for a time in a separate setting with medical and psychological support, with the conditions for returning made clear from the start.
 
@@ -175,7 +175,7 @@ The same steps apply to children, with care not to frighten them more than neces
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 		- [**Charter of Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
 		- [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html)

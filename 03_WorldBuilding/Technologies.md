@@ -24,12 +24,12 @@ This story features a variety of objects and items created with advanced technol
 
 ## **1. Nexus Unit**:
 
-An information terminal carried by almost everyone, used to communicate with various city systems and exchange information. It is often referred to simply as "**Nexus**." 
+An information terminal carried by almost everyone, used to communicate with various city systems and exchange information. It is often referred to simply as “**Nexus**.” 
 
 The terminal has no screen; instead, it links with smart glasses and is operated through an augmented reality view displayed in front of the user’s eyes.
 Citizens of the [Experimental Cities](./ExperimentalCities.md) use Nexus Units provided by the city, and the use of any units not authorized by the city is prohibited.
 
-During [Kassen](./Kassen.md) matches, specialized Nexus Units are used to track and record a Fighter's **Hit Points (HP)**.
+During [Kassen](./Kassen.md) matches, specialized Nexus Units are used to track and record a Fighter’s **Hit Points (HP)**.
 
 → [Related Information: Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 
@@ -41,7 +41,7 @@ During [Kassen](./Kassen.md) matches, specialized Nexus Units are used to track 
 
 **1. Smart Glasses**
 
-A near-universal device worn by everyone except young children, regardless of their visual acuity. They overlay a wide range of information onto the real world via an **AR view**. The devices often include bone conduction audio components for communication. They are often simply referred to as "Glasses." 
+A near-universal device worn by everyone except young children, regardless of their visual acuity. They overlay a wide range of information onto the real world via an **AR view**. The devices often include bone conduction audio components for communication. They are often simply referred to as “Glasses.” 
 
 → [Related Information: Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 
@@ -57,7 +57,7 @@ A small device attached to the tip of the nose that extends it by about two cent
 
 **1. Foot Enhancers (Enhancer Shoes)** 
 
-Specialized footwear used by Kassen Fighters, designed like split-toe socks to significantly increase jumping power. While they expand a Fighter's dynamic range, they can also place significant strain on the knees and hips upon landing.
+Specialized footwear used by Kassen Fighters, designed like split-toe socks to significantly increase jumping power. While they expand a Fighter’s dynamic range, they can also place significant strain on the knees and hips upon landing.
 
 **2. Leg Enhancer** 
 
@@ -89,11 +89,11 @@ Identification and management chips embedded in the base of the thumb and index 
 
 ## **5. Nano-machines**:
 
- **Nano-machines** are microscopic internal devices that humans take into their bodies to **mechanically adjust and reinforce physical and mental functions**. Unlike "Enhancers" which are worn externally, nano-machines operate from within to manage a person’s well-being and performance.
+ **Nano-machines** are microscopic internal devices that humans take into their bodies to **mechanically adjust and reinforce physical and mental functions**. Unlike “Enhancers” which are worn externally, nano-machines operate from within to manage a person’s well-being and performance.
 
 **Examples of Proper Use (Legitimate)**
 
-• **Medical and Mental Care:** In a regulated society, they are used to **balance neurotransmitters** in the brain to treat mental health conditions or to adjust bodily settings for both "typical" and "atypical" individuals.
+• **Medical and Mental Care:** In a regulated society, they are used to **balance neurotransmitters** in the brain to treat mental health conditions or to adjust bodily settings for both “typical” and “atypical” individuals.
 
 • **Informed Clinical Treatment:** Legitimate use requires **full explanation by a doctor and the explicit consent** of the individual. They can be used to monitor health or counteract the effects of harmful substances.
 
@@ -101,9 +101,9 @@ Identification and management chips embedded in the base of the thumb and index 
 
 • **Non-consensual Injection:** Taking or injecting nano-machines into someone’s body without their consent is a **major crime**.
 
-• **Biological Sabotage:** Hostile forces have attempted to use "bad" nano-machines to **incapacitate key individuals**, such as Kassen Fighters, by inducing extreme lethargy, altering their personality, or even causing death.
+• **Biological Sabotage:** Hostile forces have attempted to use “bad” nano-machines to **incapacitate key individuals**, such as Kassen Fighters, by inducing extreme lethargy, altering their personality, or even causing death.
 
-• **Deceptive Delivery:** Malicious nano-machines can be **disguised in everyday products**, such as bottled mineral water, to bypass a person's vigilance and infiltrate their system.
+• **Deceptive Delivery:** Malicious nano-machines can be **disguised in everyday products**, such as bottled mineral water, to bypass a person’s vigilance and infiltrate their system.
 
 • **Stealth and Self-Destruction:** Advanced malicious versions can **disguise themselves as normal cells** to avoid detection by medical systems or trigger self-destructive behavior in the host.
 

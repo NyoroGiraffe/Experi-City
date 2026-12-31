@@ -12,16 +12,16 @@ tags:
 ---
 # Part 1: The Ninth Spring
 <a id="chapter1.4"></a>
-## Chapter 1.4: Kasga's Concern
+## Chapter 1.4: Kasga’s Concern
 
 ### Overview (Spoiler-Free)
 
-Kasga Wisteria, the beloved Unifier of the Kassen community, travels to Hanasaka to visit her close friend Keiko in the hospital. Before their reunion, the chapter reveals the warm history behind their friendship and introduces Kasga's background as a renowned singer. Kasga has recently received a mysterious letter signed by "Flora," warning her of coming danger and making two unusual requests — and their meeting leaves her quietly troubled.
+Kasga Wisteria, the beloved Unifier of the Kassen community, travels to Hanasaka to visit her close friend Keiko in the hospital. Before their reunion, the chapter reveals the warm history behind their friendship and introduces Kasga’s background as a renowned singer. Kasga has recently received a mysterious letter signed by “Flora,” warning her of coming danger and making two unusual requests — and their meeting leaves her quietly troubled.
 
 <details>
 <summary>Detailed Summary</summary>
-Kasga Wisteria, a celebrated singer and the Unifier of the Kassen community, travels to Hanasaka in disguise to visit Keiko in the hospital. The chapter traces the origins of their close friendship five years earlier, when Kasga personally reached out to the then-rookie Fighter, and how their bond deepened over time — including a moment when Keiko abandoned a Kassen match to rush to Kasga's side during a family crisis. 
-The day before her visit, Kasga received a mysterious anonymous letter claiming to be from "Flora," warning her that Hanasaka faces a serious threat, urging her to keep generating meaningful stories as Unifier, and asking her to support anyone in her life who meets four specific conditions — including being willing to protect her at the cost of their own life. During her hospital visit, Kasga and Keiko share warm, playful conversation, but Kasga is inwardly unsettled: she realizes that Keiko already fulfills three of the four conditions described in the letter, and suspects the fourth is only a matter of time. She leaves the hospital quietly worried about what lies ahead.
+Kasga Wisteria, a celebrated singer and the Unifier of the Kassen community, travels to Hanasaka in disguise to visit Keiko in the hospital. The chapter traces the origins of their close friendship five years earlier, when Kasga personally reached out to the then-rookie Fighter, and how their bond deepened over time — including a moment when Keiko abandoned a Kassen match to rush to Kasga’s side during a family crisis. 
+The day before her visit, Kasga received a mysterious anonymous letter claiming to be from “Flora,” warning her that Hanasaka faces a serious threat, urging her to keep generating meaningful stories as Unifier, and asking her to support anyone in her life who meets four specific conditions — including being willing to protect her at the cost of their own life. During her hospital visit, Kasga and Keiko share warm, playful conversation, but Kasga is inwardly unsettled: she realizes that Keiko already fulfills three of the four conditions described in the letter, and suspects the fourth is only a matter of time. She leaves the hospital quietly worried about what lies ahead.
 </details>
 
 ### Scene 1.4.1: 
@@ -332,7 +332,7 @@ KeikoはKasgaを指差し, 意地悪くニヤリとして見せた. 
 
 ---
 <a id="chapter1.5"></a>
-## Chapter 1.5: The Center of Flora's Coordinates
+## Chapter 1.5: The Center of Flora’s Coordinates
 
 ### Overview (Spoiler-Free)
 
@@ -340,9 +340,9 @@ As the Spring Games begin, the chapter introduces the structure and rules of Kas
 
 <details>
 <summary>Detailed Summary</summary>
-The Spring Games open at Hanasaka Arena, and the chapter provides a detailed explanation of Kassen's structure: the four clubs, the two-round league format (with a final if each round has a different winner), the roles of Captains and Squad Leaders, and the Hit Point system that determines when a Fighter is defeated. Inspectors are subject to a strict rule prohibiting any personal relationship with Fighters or others in the Kassen community, in order to ensure the integrity and impartiality of Equipment checks. 
-During a break, Akio lingers in front of Keiko's vertical flag, quietly acknowledging she was once his elementary school classmate and that being near her during Equipment checks causes him a distress he cannot fully explain. 
-Meanwhile, Akio, Yugo, and colleague Polina discuss two alarming developments: arson attacks on Castle grounds and the homes of four star Fighters, and a public statement issued in Kasga's name that may be inadvertently casting Rusty-believers as the culprits. Polina also raises a rumor — that Flora may be quietly deprioritizing citizens whose behavior diverges from Kasga's values, effectively using her as a moral compass. The chapter ends with Sapphire West announcing Keiko's return for the next match against Topaz South.
+The Spring Games open at Hanasaka Arena, and the chapter provides a detailed explanation of Kassen’s structure: the four clubs, the two-round league format (with a final if each round has a different winner), the roles of Captains and Squad Leaders, and the Hit Point system that determines when a Fighter is defeated. Inspectors are subject to a strict rule prohibiting any personal relationship with Fighters or others in the Kassen community, in order to ensure the integrity and impartiality of Equipment checks. 
+During a break, Akio lingers in front of Keiko’s vertical flag, quietly acknowledging she was once his elementary school classmate and that being near her during Equipment checks causes him a distress he cannot fully explain. 
+Meanwhile, Akio, Yugo, and colleague Polina discuss two alarming developments: arson attacks on Castle grounds and the homes of four star Fighters, and a public statement issued in Kasga’s name that may be inadvertently casting Rusty-believers as the culprits. Polina also raises a rumor — that Flora may be quietly deprioritizing citizens whose behavior diverges from Kasga’s values, effectively using her as a moral compass. The chapter ends with Sapphire West announcing Keiko’s return for the next match against Topaz South.
 </details>
 
 ### Scene 1.5.1: 
@@ -551,13 +551,13 @@ Sapphire West”
 
 ### Overview (Spoiler-Free)
 
-This chapter introduces the Three Lightning Spears — Emilio, Abilio, and Nelio Tunde — three brothers from Topaz South who are among Kassen's most formidable Fighters. With an important match against Sapphire West approaching, both Keiko and Nelio are sizing each other up from afar. The chapter also provides a detailed explanation of how Kassen matches are structured, including the different match formats and Fighter roles.
+This chapter introduces the Three Lightning Spears — Emilio, Abilio, and Nelio Tunde — three brothers from Topaz South who are among Kassen’s most formidable Fighters. With an important match against Sapphire West approaching, both Keiko and Nelio are sizing each other up from afar. The chapter also provides a detailed explanation of how Kassen matches are structured, including the different match formats and Fighter roles.
 
 <details>
 <summary>Detailed Summary</summary>
-The chapter introduces the Tunde brothers of Topaz South: Emilio ("Elegant Lightning"), a former actor and popular Vice-Captain; Abilio ("Flash Lightning"), the most powerful Fighter on the team; and Nelio ("Dancing Lightning"), a nimble Squad Leader and Keiko's fellow Douki Peer. With the upcoming match against Sapphire West drawing near, Emilio unexpectedly leaves the city for undisclosed reasons, leaving Nelio uneasy about the team's readiness. 
-The chapter details Kassen's match structure — Team Matches and Representative Matches(Singles Matches and Shoot-offs) — and explains how Representative Matches are woven into the flow of a full game. 
-Topaz South makes an unusual request for Keiko to appear in the Singles Match, knowing Abilio will face her. Keiko accepts without hesitation, determined to finally overcome Abilio, who has beaten her in every previous Singles Match. Abilio is equally eager for the contest. However, Nelio privately worries that Abilio's recently poor complexion may signal something wrong — and that a sharp, well-prepared Keiko may this time have the edge.
+The chapter introduces the Tunde brothers of Topaz South: Emilio (“Elegant Lightning”), a former actor and popular Vice-Captain; Abilio (“Flash Lightning”), the most powerful Fighter on the team; and Nelio (“Dancing Lightning”), a nimble Squad Leader and Keiko’s fellow Douki Peer. With the upcoming match against Sapphire West drawing near, Emilio unexpectedly leaves the city for undisclosed reasons, leaving Nelio uneasy about the team’s readiness. 
+The chapter details Kassen’s match structure — Team Matches and Representative Matches(Singles Matches and Shoot-offs) — and explains how Representative Matches are woven into the flow of a full game. 
+Topaz South makes an unusual request for Keiko to appear in the Singles Match, knowing Abilio will face her. Keiko accepts without hesitation, determined to finally overcome Abilio, who has beaten her in every previous Singles Match. Abilio is equally eager for the contest. However, Nelio privately worries that Abilio’s recently poor complexion may signal something wrong — and that a sharp, well-prepared Keiko may this time have the edge.
 </details>
 
 ### Scene 1.6.1: 

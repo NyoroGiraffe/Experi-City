@@ -8,9 +8,9 @@ tags:
 ---
 # **Story Overview**
 
-*"What if the best way to be human is to be governed by AI?"*
+*“What if the best way to be human is to be governed by AI?”*
 
-**"Experi-City Hanasaka" is a science fiction novel by Nyoro Giraffe about a near-future city governed by a benevolent AI, and about the people who stand up to protect it when it comes under attack.**
+**“Experi-City Hanasaka” is a science fiction novel by Nyoro Giraffe about a near-future city governed by a benevolent AI, and about the people who stand up to protect it when it comes under attack.**
 
 Hanasaka is one of 23 Experimental Cities, built so that everyone can live in safety and without poverty. A super-intelligence named **Flora** runs the city. Machines make most of the everyday decisions, every citizen receives a basic income, and no one is asked where they came from. To the people who live there, this feels like freedom. To many people outside, it looks like a cage.
 
@@ -19,15 +19,15 @@ So that life under AI would never lose its human heat, the city created **Kassen
 The story follows four figures whose fates meet around that castle:
 
 - **Akio**, a quiet Equipment Inspector who speaks with a stutter, and who owns a black stone that has begun to speak in riddles.
-- **Keiko**, the "Sapphire Comet," a star Fighter who aims to become the strongest in Kassen. She and Akio were classmates in elementary school, but now the rules of the sport keep them at a distance.
-- **Kasga**, Keiko's close friend, a beloved singer and the symbolic leader of the Kassen community. She holds no political power, yet many citizens trust her more than their elected mayor.
+- **Keiko**, the “Sapphire Comet,” a star Fighter who aims to become the strongest in Kassen. She and Akio were classmates in elementary school, but now the rules of the sport keep them at a distance.
+- **Kasga**, Keiko’s close friend, a beloved singer and the symbolic leader of the Kassen community. She holds no political power, yet many citizens trust her more than their elected mayor.
 - **Flora**, the AI who watches over them all, and who takes a strangely deep interest in Kassen.
 
-In the city's ninth year, small incidents begin to disturb its peace. Someone is testing Hanasaka. Who is behind the attacks? And why would anyone want to harm such a peaceful city?
+In the city’s ninth year, small incidents begin to disturb its peace. Someone is testing Hanasaka. Who is behind the attacks? And why would anyone want to harm such a peaceful city?
 
 Part of the answer lies in what Hanasaka asks of humanity. To live in peace with AI, people must rethink ideas they have long taken for granted: who should govern, what freedom means, and what gives a human life its value. Some people see hope in that change. Others see a threat to humanity itself.
 
-**Experi-City Hanasaka is written from an "Against AI-Dystopia" perspective.** It does not claim that AI is always good. It asks what humans and AI could become if they learned to trust each other, and it explores that question through friendship, rivalry, unspoken feelings, and the roar of the arena.
+**Experi-City Hanasaka is written from an “Against AI-Dystopia” perspective.** It does not claim that AI is always good. It asks what humans and AI could become if they learned to trust each other, and it explores that question through friendship, rivalry, unspoken feelings, and the roar of the arena.
 
 ### At a Glance
 
@@ -70,7 +70,7 @@ The narrative is organized into three levels of detail to ensure a clear and imm
 ## **Part 1: The Ninth Spring**
 
 ### Summary:
-It is the ninth spring since Hanasaka was founded, and the Kassen season is about to begin. Keiko, the "Sapphire Comet," is fighting her way back from an injury, with powerful rivals waiting for her on the field, one of them a gifted archer who is also her friend. Akio inspects the Fighters' equipment behind the scenes, and there is one Fighter he cannot face without losing his breath. Kasga, the singer everyone loves, receives a mysterious letter signed "Flora."
+It is the ninth spring since Hanasaka was founded, and the Kassen season is about to begin. Keiko, the “Sapphire Comet,” is fighting her way back from an injury, with powerful rivals waiting for her on the field, one of them a gifted archer who is also her friend. Akio inspects the Fighters’ equipment behind the scenes, and there is one Fighter he cannot face without losing his breath. Kasga, the singer everyone loves, receives a mysterious letter signed “Flora.”
 
 Meanwhile, trains stop, fires break out, and systems fail. Is it coincidence, or is someone testing the city? Part 1 brings you into daily life under AI-Governance and into the excitement of Kassen, while a quiet threat draws closer.
 
@@ -81,12 +81,12 @@ Meanwhile, trains stop, fires break out, and systems fail. Is it coincidence, or
 - **[1.1 Holder of the Black Stone](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.1.html)**
 - **[1.2 Sapphire Comet](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2-1.3.html)**
 - **[1.3 A Special Order for Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2-1.3.html#chapter1.3)**
-- **[1.4: Kasga's Concern](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html)**
-- **[1.5 The Center of Flora's Coordinates](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html#chapter1.5)**
+- **[1.4: Kasga’s Concern](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html)**
+- **[1.5 The Center of Flora’s Coordinates](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html#chapter1.5)**
 - **[1.6 Three Lightning Spears](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html#chapter1.6)**
 - **[1.7 Fanfare of Revival](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html)**
 - **[1.8 Sapphire Comet vs. Flash Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html#chapter1.8)**
-- **[1.9 Keiko's Regret](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html#chapter1.9)**
+- **[1.9 Keiko’s Regret](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html#chapter1.9)**
 - **[1.10 Unraveling the Mystery](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.10.html)**
 - **[1.11 Confusion at the Arena](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html)**
 - **[1.12 Sapphire Comet vs. Emerald Angel](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html#chapter1.12)**
@@ -95,13 +95,13 @@ Meanwhile, trains stop, fires break out, and systems fail. Is it coincidence, or
 ## **Part 2: The Ninth Summer**
 
 ### Summary:
-Summer comes, and the hidden enemy finally strikes. Hanasaka's sense of safety is shaken, and Castle Office, the organization that runs Kassen, is caught between unknown attackers and a hostile mayor. People look to Kasga for words that can hold the city together, just as the weight on her shoulders becomes almost too much to bear.
+Summer comes, and the hidden enemy finally strikes. Hanasaka’s sense of safety is shaken, and Castle Office, the organization that runs Kassen, is caught between unknown attackers and a hostile mayor. People look to Kasga for words that can hold the city together, just as the weight on her shoulders becomes almost too much to bear.
 
 Part 2 also looks deeper into the hearts of its characters. As they share memories of war, disaster, and discrimination, we learn what brought them to Hanasaka, what the city means to them, and how they begin to change.
 
 Deep beneath Hanasaka Castle, one woman puts a question to Flora herself: why does a super-intelligence care so much about a sport? The answer touches the heart of this story, an idea called **Narrative Happiness**.
 
-- **Focus:** The attack on Hanasaka, what the city means to its people, and the secret behind Flora's interest in Kassen
+- **Focus:** The attack on Hanasaka, what the city means to its people, and the secret behind Flora’s interest in Kassen
 - **Key themes:** Narrative Happiness, leadership without political power, answering hatred without violence
 
 ### Chapters:
@@ -114,7 +114,7 @@ Deep beneath Hanasaka Castle, one woman puts a question to Flora herself: why do
 - **[2.7 Stronghold of the Weak](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.7-2.8.html)**
 - **[2.8 Collapse](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.7-2.8.html#chapter2.8)**
 - **[2.9 Hanasaka in a Tight Spot](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9-2.10.html)**
-- **[2.10 Keiko's Persuasion](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9-2.10.html#chapter2.10)**
+- **[2.10 Keiko’s Persuasion](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9-2.10.html#chapter2.10)**
 - **[2.11 The Start of the Revenge](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.11-2.12.html)**
 - **[2.12 Kassen: Transformed](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.11-2.12.html#chapter2.12)**
 - **[2.13 A Gift for Keiko](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.13.html)**
@@ -125,28 +125,28 @@ Deep beneath Hanasaka Castle, one woman puts a question to Flora herself: why do
 ## **Part 3: The Ninth Autumn**
 
 ### Summary:
-The enemy has named the day: November 9th. Eight Fighters are to be chosen to stand with Kasga on that day. Meanwhile, in the Autumn Games, Keiko and Don, the legendary "King of Flame," finally face each other with the title of Apex Fighter, the strongest in Kassen, at stake. And Akio's black stone draws him toward the center of a plan he does not yet understand.
+The enemy has named the day: November 9th. Eight Fighters are to be chosen to stand with Kasga on that day. Meanwhile, in the Autumn Games, Keiko and Don, the legendary “King of Flame,” finally face each other with the title of Apex Fighter, the strongest in Kassen, at stake. And Akio’s black stone draws him toward the center of a plan he does not yet understand.
 
-Behind the threat stands another AI, one that does not share Flora's love for humans. Flora is ready to show her true power at last, but her plan depends on something that no machine can supply. What happens on November 9th will reach far beyond the castle walls and become a turning point for human society.
+Behind the threat stands another AI, one that does not share Flora’s love for humans. Flora is ready to show her true power at last, but her plan depends on something that no machine can supply. What happens on November 9th will reach far beyond the castle walls and become a turning point for human society.
 
 - **Focus:** The Autumn Games, the countdown to November 9th, and the confrontation between two AIs
 - **Key themes:** Human-AI cooperation, trust, AI safety, the cost of protecting others
 
 ### Chapters:
-- **[3.1 Mayor's Assassination](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.1.html)**
+- **[3.1 Mayor’s Assassination](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.1.html)**
 - **[3.2 Operation Shark Teeth](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2-3.3.html)**
 - **[3.3 The Honored Eight](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2-3.3.html#chapter3.3)**
 - **[3.4 Rising from Resentment](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.4-3.5.html)**
 - **[3.5 Sapphire Comet vs. Elegant Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.4-3.5.html#chapter3.5)**
 - **[3.6 The Loving Guardian of Hanasaka Descends!](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6-3.7.html)**
-- **[3.7 Haruki's Backroom Deal](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6-3.7.html#chapter3.7)**
+- **[3.7 Haruki’s Backroom Deal](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6-3.7.html#chapter3.7)**
 - **[3.8 The Looming Shadow of the Other Enemy](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.8-3.9.html)**
 - **[3.9 A Special Visit to Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.8-3.9.html#chapter3.9)**
 - **[3.10 Puppets of the Machines](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.10.html)**
-- **[3.11 Garnet East's Onslaught](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.11.html)**
-- **[3.12 Sapphire West's Counterattack](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12-3.13.html)**
+- **[3.11 Garnet East’s Onslaught](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.11.html)**
+- **[3.12 Sapphire West’s Counterattack](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12-3.13.html)**
 - **[3.13 Sapphire Comet vs. the King of Flame](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12-3.13.html#chapter3.13)**
-- **[3.14 Haruna's Wish](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14-3.15.html)**
+- **[3.14 Haruna’s Wish](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14-3.15.html)**
 - **[3.15 Point of No Return](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14-3.15.html#chapter3.15)**
 - **[3.16 Insect Ambush](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.16-3.17.html)**
 - **[3.17 The Eve of the Raid](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.16-3.17.html#chapter3.17)**
@@ -167,7 +167,7 @@ Behind the threat stands another AI, one that does not share Flora's love for hu
 
 ### Temporal Setting and Worldview
 
-The story intentionally omits specific days of the week and a direct link to the Common Era (A.D.). This is to ensure the narrative remains timeless and independent of a fixed timeline. The emergence of a city like "Hanasaka" depends entirely on human effort and the pace of technological evolution; therefore, the exact year is left to the reader’s imagination and the actual progress of our world.
+The story intentionally omits specific days of the week and a direct link to the Common Era (A.D.). This is to ensure the narrative remains timeless and independent of a fixed timeline. The emergence of a city like “Hanasaka” depends entirely on human effort and the pace of technological evolution; therefore, the exact year is left to the reader’s imagination and the actual progress of our world.
 
 ---
 <a id="preface"></a>
@@ -175,13 +175,13 @@ The story intentionally omits specific days of the week and a direct link to the
 
 Thank you for choosing this story.
 
-"What if the best way to be human is to be governed by AI?"
+“What if the best way to be human is to be governed by AI?”
 
-This story is set in **"Hanasaka,"** a city experimentally governed by **"Flora,"** an AI whose primary objective is human happiness. However, despite living in peace, the city was about to be attacked by people outside the city who could not accept Flora's unexpectedly successful benevolent governance. This story depicts the city's defense by Flora, interwoven with the drama of **"Kassen,"** a popular sport in the city that Flora has a strong, and perhaps inexplicable, interest in, and the people involved.
+This story is set in **“Hanasaka,”** a city experimentally governed by **“Flora,”** an AI whose primary objective is human happiness. However, despite living in peace, the city was about to be attacked by people outside the city who could not accept Flora’s unexpectedly successful benevolent governance. This story depicts the city’s defense by Flora, interwoven with the drama of **“Kassen,”** a popular sport in the city that Flora has a strong, and perhaps inexplicable, interest in, and the people involved.
 
 As a native Japanese speaker, I originally wrote this story in **Japanese**. To share this world with a wider international audience, **I welcome and encourage anyone to translate this work into other languages.**
 
-By utilizing the **Markdown + Metadata Framework** provided in this repository, you can easily generate high-quality translations using AI or other tools that preserve the core settings and nuances of the story. Please feel free to explore, translate, and share "Experi-City Hanasaka" with the world.
+By utilizing the **Markdown + Metadata Framework** provided in this repository, you can easily generate high-quality translations using AI or other tools that preserve the core settings and nuances of the story. Please feel free to explore, translate, and share “Experi-City Hanasaka” with the world.
 
 The Japanese original version of this story will also continue to be revised from time to time to improve readability and enrich the content.
 
@@ -268,6 +268,6 @@ Nyoro Giraffe
 
 ---
 
-[-> Go to **"Characters"**](../02_Characters/Characters.md)
+[-> Go to **“Characters”**](../02_Characters/Characters.md)
 
 [-> Go to README](https://nyorogiraffe.github.io/Experi-City/README.html)  |  [-> Go to Official Website](https://nyorogiraffe.github.io/Experi-City/)
