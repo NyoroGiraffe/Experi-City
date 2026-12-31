@@ -15,7 +15,7 @@ redirect_from:
 ---
 # A Sport of Structured Competition under Identical Conditions for All Participants
 
-_An Analysis Derived from "Experi-City Hanasaka"_,
+_An Analysis Derived from “Experi-City Hanasaka”_,
 Based on the world of Nyoro Giraffe,
 Analysed by Claude (Anthropic) Sonnet 5.5,
 October 2026
@@ -33,25 +33,25 @@ In this analysis report, we explore the following two key questions:
 <a id="analysis-q1"></a>
 # **Question 01**: The Intersection of AI Governance and High-Stakes Sport
 
-**Background & Context:** In the world of **Hanasaka**, a popular sport called **"Kassen"** is the center of everyone's attention. A character named Julia even suggests that Kassen isn't just a game—it's a way for the AI **Flora** to improve her "Combined Combat Power" (CCP). The AI and the sport are deeply linked.
+**Background & Context:** In the world of **Hanasaka**, a popular sport called **“Kassen”** is the center of everyone’s attention. A character named Julia even suggests that Kassen isn’t just a game—it’s a way for the AI **Flora** to improve her “Combined Combat Power” (CCP). The AI and the sport are deeply linked.
 
 Reference Material: [Story: Part 2, Chapter 2.2 (Narrative Happiness)](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2-2.3.html)
 
-**The Literary Mystery:** From a writer's perspective, choosing to create a brand-new sport is a big risk.
+**The Literary Mystery:** From a writer’s perspective, choosing to create a brand-new sport is a big risk.
 
 - **The Easy Way:** The author could have used soccer or basketball. Everyone already knows the rules, so the story could focus entirely on AI and philosophy.
     
-- **The Hard Way:** By creating "Kassen," the author has to spend a lot of time explaining new rules and describing intense matches. This takes up about one-third of the story!
+- **The Hard Way:** By creating “Kassen,” the author has to spend a lot of time explaining new rules and describing intense matches. This takes up about one-third of the story!
 
-Some might say this is a risk because the story might feel like it's "blurring" between a serious Sci-Fi novel and a sports action novel.
+Some might say this is a risk because the story might feel like it’s “blurring” between a serious Sci-Fi novel and a sports action novel.
 
 **Questions for Analysis:**
 
 Why did the author take the risk of creating a whole new sport and describing it in such great detail?
 
-1. **The "Why Not Soccer?" Question:** If Kassen is just a tool for the AI to learn about human emotions and strategy, why didn't the author use a common sport like soccer? What is it about the specific rules of "Kassen" that makes it necessary for a story about an AI-governed city?
+1. **The “Why Not Soccer?” Question:** If Kassen is just a tool for the AI to learn about human emotions and strategy, why didn’t the author use a common sport like soccer? What is it about the specific rules of “Kassen” that makes it necessary for a story about an AI-governed city?
     
-2. **The Risk of Blurring Genres:** Is the heavy focus on sports a mistake that distracts from the theme of "AI and Humans," or is it a deliberate technique? How does seeing humans compete in this specific game help us understand the "Happiness" that Flora is trying to create?
+2. **The Risk of Blurring Genres:** Is the heavy focus on sports a mistake that distracts from the theme of “AI and Humans,” or is it a deliberate technique? How does seeing humans compete in this specific game help us understand the “Happiness” that Flora is trying to create?
 
 ---
 <a id="q1"></a>
@@ -69,23 +69,23 @@ I think it is deliberate. The matches let readers feel the happiness Flora creat
 <a id="analysis-q2"></a>
 # **Question 02**: The Rules of the Game — Can Machines Create True Equality?
 
-**Background & Context:** In **Hanasaka**, Kassen is built on a philosophy of **"Formal Equality."** This means the rules are exactly the same for everyone, with no exceptions. The system uses four strict constraints to make this happen:
+**Background & Context:** In **Hanasaka**, Kassen is built on a philosophy of **“Formal Equality.”** This means the rules are exactly the same for everyone, with no exceptions. The system uses four strict constraints to make this happen:
 
 - **Gender Balance:** Every team must have an equal number of male and female players.
     
-- **A Universal Language:** All technical terms and names for equipment are in **English**. This creates a single "baseline" for players from all over the world.
+- **A Universal Language:** All technical terms and names for equipment are in **English**. This creates a single “baseline” for players from all over the world.
     
 - **No Human Referees:** The game is managed by **machine-animals** (mech-animals). These machines use sensors and data to make 100% objective decisions. There is no human error or bias.
     
-- **Equal Equipment:** Every player wears the exact same gear. There are no special "buffs" for smaller players. A 160cm woman like Keiko must face a massive opponent using the same tools and under the same physical laws.
+- **Equal Equipment:** Every player wears the exact same gear. There are no special “buffs” for smaller players. A 160cm woman like Keiko must face a massive opponent using the same tools and under the same physical laws.
 
 You can see the detailed rules here: [World Building: Kassen](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Kassen.html).
 
 **Questions for Analysis:**
 
-1. **The Methodology (How is it possible?):** In a world where there are no "handicaps" or head-starts, how can people with completely different body types and genders compete on the same field? How do strict machine-referees and a universal language help human skill move beyond our biological differences?
+1. **The Methodology (How is it possible?):** In a world where there are no “handicaps” or head-starts, how can people with completely different body types and genders compete on the same field? How do strict machine-referees and a universal language help human skill move beyond our biological differences?
     
-2. **A New Human Potential (What is the purpose?):** Imagine a field where men and women from every corner of the planet, with all kinds of body shapes, play together. There are no human judges to argue with—only a cold, perfect machine system. By forcing humans to play in this "perfectly managed" environment, what are we trying to find? Does this create a new kind of "energy" or "possibility" for the human race that old-world sports could never show us?
+2. **A New Human Potential (What is the purpose?):** Imagine a field where men and women from every corner of the planet, with all kinds of body shapes, play together. There are no human judges to argue with—only a cold, perfect machine system. By forcing humans to play in this “perfectly managed” environment, what are we trying to find? Does this create a new kind of “energy” or “possibility” for the human race that old-world sports could never show us?
 
 ---
 <a id="q2"></a>
@@ -101,7 +101,7 @@ The city may be testing whether people can be valued for what they do, not for g
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Core Concepts**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html)
 	- [**Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)

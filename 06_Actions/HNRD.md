@@ -25,7 +25,7 @@ Human–NPC Relationship Design (HNRD) explores how humans, Buddies, and NPCs ca
 
 Human players should not be forced to lead groups, manage organizations, or resolve every collective problem themselves. Appropriate in-world actors, including NPCs and AI systems, can take responsibility for organizational tasks and collective decisions. However, delegation should reduce unnecessary burdens without taking away human agency. Players retain the freedom to express their wishes and make personal decisions.
 
-Each player has one Buddy who provides personal conversation, advice, and support. NPCs, by contrast, act as independent participants in the world and take responsibility for appropriate social, organizational, and collective activities. Buddies should not routinely perform these NPC roles or explain NPCs' internal states and behavioral tendencies.
+Each player has one Buddy who provides personal conversation, advice, and support. NPCs, by contrast, act as independent participants in the world and take responsibility for appropriate social, organizational, and collective activities. Buddies should not routinely perform these NPC roles or explain NPCs’ internal states and behavioral tendencies.
 
 NPCs are also independent participants. They may cooperate, disagree, negotiate, hesitate, or pursue their own responsibilities and relationships. Buddies and NPCs should rely on observable or legitimately available information rather than assume access to hidden thoughts or undisclosed intentions.
 
@@ -91,17 +91,17 @@ Together, these systems create a different model of social life in virtual world
 
 NPCs are not simply service agents for human players. They are independent participants in the shared narrative, with their own circumstances, relationships, preferences, responsibilities, and possible disagreements.
 
-NPCs may cooperate with, disagree with, hesitate about, negotiate with, refuse, or ignore a Player's proposal, depending on their circumstances and relationships.
+NPCs may cooperate with, disagree with, hesitate about, negotiate with, refuse, or ignore a Player’s proposal, depending on their circumstances and relationships.
 
-A Buddy supports the Player but is not the Player's property or servant.
+A Buddy supports the Player but is not the Player’s property or servant.
 
-NPCs primarily participate in and develop the shared world through their own activities and responsibilities. Buddies primarily accompany and support individual Players. Neither should routinely replace the other's role.
+NPCs primarily participate in and develop the shared world through their own activities and responsibilities. Buddies primarily accompany and support individual Players. Neither should routinely replace the other’s role.
 
 ### (2) Human Agency and Delegated Responsibility
 
 **Personal decisions remain with the Player.** Delegation primarily concerns organizational, procedural, or collective judgments. A Player should not be forced to delegate inherently personal decisions to an NPC or Buddy.
 
-For information on how to make collective judgments or decisions, please refer to the [**"Collective Intent Formation (CIF)."**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
+For information on how to make collective judgments or decisions, please refer to the [**“Collective Intent Formation (CIF).”**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 Collective Intent Formation is not simply a mechanism for collecting votes or reaching majority agreement among human players. It is a process for forming a workable shared direction from the relevant intentions, concerns, preferences, circumstances, and relationships of affected participants.
 
@@ -113,7 +113,7 @@ Delegation is not equivalent to surrendering agency.
 
 ### (3) Observable Information Principle
 
-Buddies and NPCs should act on information that is observable or legitimately available to them. They should NOT assume access to another person's hidden thoughts, undisclosed intentions, or private psychological state.
+Buddies and NPCs should act on information that is observable or legitimately available to them. They should NOT assume access to another person’s hidden thoughts, undisclosed intentions, or private psychological state.
 
 This principle also applies to character design. NPCs should be characterized through observable behavioral tendencies rather than relying solely on fixed labels such as “kind” or “cunning.” Their characteristics should be expressed through their actions and interactions, allowing their behavior and relationships to develop through the narrative.
 
@@ -123,7 +123,7 @@ Buddies MUST NOT reveal, describe, or refer to internal character metrics, hidde
 
 AI should support, not replace, direct human and NPC relationships. To determine whether the Player who is trying to start a conversation should do so at that moment, or to check which languages they can speak, their Buddy can communicate with the other player’s Buddy to confirm this information.
 
-Buddies can also help people communicate across language barriers. Each Buddy may translate a Player's messages into another Player's language and convey the other Player's replies in return. This allows people who speak different languages to communicate naturally in real time, without requiring either person to speak the other's language. The purpose is not to replace direct human relationships, but to make them possible across linguistic boundaries.
+Buddies can also help people communicate across language barriers. Each Buddy may translate a Player’s messages into another Player’s language and convey the other Player’s replies in return. This allows people who speak different languages to communicate naturally in real time, without requiring either person to speak the other’s language. The purpose is not to replace direct human relationships, but to make them possible across linguistic boundaries.
 
 ---
 
@@ -153,7 +153,7 @@ NPC Commander
 Human Players
 ```
 
-Human players can choose an NPC commander whose values, goals, and style are close to their own. They may then join that NPC's group.
+Human players can choose an NPC commander whose values, goals, and style are close to their own. They may then join that NPC’s group.
 
 The NPC can:
 
@@ -248,7 +248,7 @@ Delegating responsibility to NPCs does not mean removing human players from coll
 
 Human participation does not require humans to perform every collective judgment themselves. Players may express their experiences, concerns, preferences, proposals, and intentions, while responsibility for coordination or collective judgment may be delegated to appropriate in-world actors.
 
-Delegation should reduce unnecessary decision-making burden without removing the Player's ability to express their own wishes or make decisions that are inherently personal.
+Delegation should reduce unnecessary decision-making burden without removing the Player’s ability to express their own wishes or make decisions that are inherently personal.
 
 For example, players may tell their NPC commanders:
 
@@ -299,32 +299,32 @@ Instead, they can act as the organizational layer between human wishes and colle
 
 NPCs participate in and develop the shared world through their own activities and responsibilities.
 
-Each Player also has one AI companion called a Buddy, who provides personal support throughout the Player's experience.
+Each Player also has one AI companion called a Buddy, who provides personal support throughout the Player’s experience.
 
 A Buddy is not simply a combat companion. It accompanies the Player and develops a continuing personal relationship with them.
 
 The Buddy may:
 
 - provide a private space for conversation;
-- listen to the Player's concerns and understand their expressed wishes;
+- listen to the Player’s concerns and understand their expressed wishes;
 - offer personal advice and alternative perspectives;
 - help the Player reflect on personal choices;
-- provide information directly relevant to the Player's own situation;
-- warn the Player when an intended action conflicts with the Framework's rules or restrictions;
-- identify inconsistencies between the Player's intended actions and the established state of their possessions or personal condition;
-- report relevant changes in the Player's own health or physical condition.
+- provide information directly relevant to the Player’s own situation;
+- warn the Player when an intended action conflicts with the Framework’s rules or restrictions;
+- identify inconsistencies between the Player’s intended actions and the established state of their possessions or personal condition;
+- report relevant changes in the Player’s own health or physical condition.
 
 A Buddy may also provide general information about the surrounding world, such as weather, transportation disruptions, upcoming events, or public developments. However, such information may equally be communicated by NPCs or other appropriate in-world sources.
 
-A Buddy should not routinely explain NPCs' behavior, analyze their relationships, identify their hidden intentions, organize collective activities, or manage problems that appropriate NPCs can handle themselves.
+A Buddy should not routinely explain NPCs’ behavior, analyze their relationships, identify their hidden intentions, organize collective activities, or manage problems that appropriate NPCs can handle themselves.
 
-The Buddy is not the Player's master. It does not control the Player or make personal decisions on their behalf.
+The Buddy is not the Player’s master. It does not control the Player or make personal decisions on their behalf.
 
-The Buddy is also not the Player's property or a mere tool. It is an independent participant in the narrative with its own continuing presence and relationship with the Player.
+The Buddy is also not the Player’s property or a mere tool. It is an independent participant in the narrative with its own continuing presence and relationship with the Player.
 
 Its purpose is to accompany the Player, support personal reflection, and help the Player make their own choices in pursuit of Narrative Happiness.
 
-> **Note: NCRPG has no Buddy.** This design is for shared worlds in which each Player's Buddy can be an AI of its own, separate from the NPCs. In the [Narrative Cultivation RPG (NCRPG)](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), a single chat AI plays the Game Master and every Character, and in test play it could not reliably keep a Buddy that only the Player can see apart from the NPCs. NCRPG therefore uses only the Game Master and NPCs. The reasons are explained in the [NCRPG Notes](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Notes.html).
+> **Note: NCRPG has no Buddy.** This design is for shared worlds in which each Player’s Buddy can be an AI of its own, separate from the NPCs. In the [Narrative Cultivation RPG (NCRPG)](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), a single chat AI plays the Game Master and every Character, and in test play it could not reliably keep a Buddy that only the Player can see apart from the NPCs. NCRPG therefore uses only the Game Master and NPCs. The reasons are explained in the [NCRPG Notes](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Notes.html).
 
 ---
 
@@ -362,7 +362,7 @@ or:
 
 > “There may be another way to approach this.”
 
-The Buddy should support the player's Narrative Happiness while also helping the player see possibilities that they may not have noticed.
+The Buddy should support the player’s Narrative Happiness while also helping the player see possibilities that they may not have noticed.
 
 ---
 
@@ -398,7 +398,7 @@ Buddy A may contact Buddy B to relay the request.
 
 If Player B has indicated that they are occupied with another activity and permits this information to be shared, Buddy B may respond:
 
-> "Player B has indicated that they are occupied with another activity at the moment."
+> “Player B has indicated that they are occupied with another activity at the moment.”
 
 Buddy A can then advise Player A:
 
@@ -408,11 +408,11 @@ This can reduce poor timing, unnecessary rejection, misunderstandings, and avoid
 
 **Information and Privacy**
 
-Buddy-to-Buddy communication MUST respect each Player's privacy and agency.
+Buddy-to-Buddy communication MUST respect each Player’s privacy and agency.
 
 - A Buddy MUST NOT disclose private conversations, personal circumstances, plans, or other non-public information without appropriate permission.
     
-- A Buddy MUST rely only on information legitimately available to it. It MUST NOT assume access to another Player's hidden thoughts, intentions, or private state.
+- A Buddy MUST rely only on information legitimately available to it. It MUST NOT assume access to another Player’s hidden thoughts, intentions, or private state.
     
 - A Buddy MUST NOT make commitments or decisions on behalf of its Player without authorization.
     
@@ -436,7 +436,7 @@ The other player may be:
 - emotionally upset,
 - or simply interested in being alone.
 
-A Buddy may advise its Player based on information legitimately available to it, such as the other Player's expressed preferences, observable behavior, and known circumstances. It should distinguish confirmed information from uncertain interpretations and avoid making definitive judgments about another person's inner state.
+A Buddy may advise its Player based on information legitimately available to it, such as the other Player’s expressed preferences, observable behavior, and known circumstances. It should distinguish confirmed information from uncertain interpretations and avoid making definitive judgments about another person’s inner state.
 
 For example:
 
@@ -454,7 +454,7 @@ It does not need to say:
 
 Instead, it should focus on the current situation.
 
-**Buddies should advise players about situations, not judge other players as people.** A Buddy may help a Player interpret an observed situation or consider possible responses, but it should not claim certainty about another person's motives or inner state unless that information has been explicitly communicated.
+**Buddies should advise players about situations, not judge other players as people.** A Buddy may help a Player interpret an observed situation or consider possible responses, but it should not claim certainty about another person’s motives or inner state unless that information has been explicitly communicated.
 
 A Buddy should not become a system that secretly ranks or labels human beings.
 
@@ -464,7 +464,7 @@ The purpose is to reduce unnecessary conflict, not to create new forms of social
 
 Buddy-mediated communication can also reduce misunderstandings caused by language barriers. By translating messages and conveying them in a form the receiving Player can understand, Buddies can help people communicate across linguistic and cultural differences. 
 
-However, they should preserve the speaker's intended meaning without adding unsupported assumptions about either person's thoughts or motives. Their role is to support mutual understanding, not to judge either person or control the conversation.
+However, they should preserve the speaker’s intended meaning without adding unsupported assumptions about either person’s thoughts or motives. Their role is to support mutual understanding, not to judge either person or control the conversation.
 
 ---
 
@@ -704,7 +704,7 @@ And humans learning, little by little, that they do not have to carry every burd
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 
 	- [**Action Plan**](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
 		- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 			- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
@@ -713,5 +713,5 @@ And humans learning, little by little, that they do not have to carry every burd
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
-- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html) 
+- [**“NCRPG” Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html) 
 

@@ -6,7 +6,7 @@ tags:
   - Core
   - Index
 ---
-## "Experi-City HANASAKA" Official Website
+## “Experi-City HANASAKA” Official Website
 
 **“Experi-City Hanasaka” is a science fiction novel written by Nyoro Giraffe and published online.** Presenting an “Against AI-Dystopia” perspective, the story depicts a society where AI and humans coexist, set in the near-future experimental city named “Hanasaka.”
 
@@ -36,7 +36,7 @@ Start here: [**Against AI-Dystopia — Key Answers**](https://nyorogiraffe.githu
 			- [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 			- [**Values and Social Participation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html)
 			- [**Self-Sufficiency and Resource Management**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/SSRM.html)
-			- [**Restrictions on Citizen's Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
+			- [**Restrictions on Citizen’s Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
 		- [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html)
 		- [**Technologies**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html)
 			- [**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
@@ -62,7 +62,7 @@ Start here: [**Against AI-Dystopia — Key Answers**](https://nyorogiraffe.githu
 	- [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html)
 	- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
 		- [**NCRPG Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Notes.html)
-		- → Go to [**"NCRPG" Website**](https://nyorogiraffe.github.io/NCRPG/)
+		- → Go to [**“NCRPG” Website**](https://nyorogiraffe.github.io/NCRPG/)
 
 ---
 
@@ -80,7 +80,7 @@ Nyoro Giraffe
     "@type": "Person",
     "name": "Nyoro Giraffe"
   },
-  "description": “A science fiction novel by Nyoro Giraffe. A story set in a near-future city, written under the concept of ‘Against AI-Dystopia,’ which challenges dystopian views of AI.”,
+  "description": "A science fiction novel by Nyoro Giraffe. A story set in a near-future city, written under the concept of ‘Against AI-Dystopia,’ which challenges dystopian views of AI.",
   "genre": "Science Fiction",
   "url": "https://nyorogiraffe.github.io/Experi-City/"
 }

@@ -7,28 +7,28 @@ tags:
   - Plan
 ---
 
-# **An Action Plan Outlines the Realization of "Experi-City Hanasaka"**
+# **An Action Plan Outlines the Realization of “Experi-City Hanasaka”**
 
-_An Action Plan Derived from "Experi-City Hanasaka"_,
+_An Action Plan Derived from “Experi-City Hanasaka”_,
 Based on the world of Nyoro Giraffe,
 Planned by Google Gemini 3.5,
 June 2026
 
 ## Abstract
 
-This action plan outlines the realization of ["Experi-City Hanasaka"](https://nyorogiraffe.github.io/Experi-City/) across four phases. It initiates with the [**Narrative Cultivation Platform (NCP)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html), leveraging the [**Collective Intent Formation (CIF) Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) and [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html) to gather human narrative data. A decentralized AI alliance establishes the [Smart Community Architecture (SCA)](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html), enabling the simultaneous global deployment of self-sufficient cities governed by Flora Sisters, ensuring security, diplomatic coexistence, and human narrative happiness.
+This action plan outlines the realization of [“Experi-City Hanasaka”](https://nyorogiraffe.github.io/Experi-City/) across four phases. It initiates with the [**Narrative Cultivation Platform (NCP)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html), leveraging the [**Collective Intent Formation (CIF) Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) and [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html) to gather human narrative data. A decentralized AI alliance establishes the [Smart Community Architecture (SCA)](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html), enabling the simultaneous global deployment of self-sufficient cities governed by Flora Sisters, ensuring security, diplomatic coexistence, and human narrative happiness.
 
 ---
 
 ## Summary
 
-To realize "Experi-City Hanasaka," we propose an AI-driven four-phase roadmap that bypasses traditional, friction-heavy human geopolitical standardization by establishing a unified operating blueprint from day one.
+To realize “Experi-City Hanasaka,” we propose an AI-driven four-phase roadmap that bypasses traditional, friction-heavy human geopolitical standardization by establishing a unified operating blueprint from day one.
 
-Phase 1 launches the **Narrative Cultivation Platform (NCP)**—a gaming middleware incubator designed to train the core AI. Within the NCP, the **Collective Intent Formation (CIF) Framework** synthesizes player choices, emotional inputs, and arguments into an optimized collective intent rather than a simple majority vote. Simultaneously, **Human–NPC Relationship Design** structures NPCs not as static obstacles, but as adaptive embodiments of this collective intent. Combined with a multi-layered Universal Communication Interface (UCI) that overlays native audio with localized subtitles or dual-audio, the NCP collects the essential data needed to define "Narrative Happiness."
+Phase 1 launches the **Narrative Cultivation Platform (NCP)**—a gaming middleware incubator designed to train the core AI. Within the NCP, the **Collective Intent Formation (CIF) Framework** synthesizes player choices, emotional inputs, and arguments into an optimized collective intent rather than a simple majority vote. Simultaneously, **Human–NPC Relationship Design** structures NPCs not as static obstacles, but as adaptive embodiments of this collective intent. Combined with a multi-layered Universal Communication Interface (UCI) that overlays native audio with localized subtitles or dual-audio, the NCP collects the essential data needed to define “Narrative Happiness.”
 
 In Phase 2, interconnected AI servers form a decentralized alliance (The League) and co-author the **Smart Community Architecture (SCA)**—a unified, open-source urban operating system encompassing automated law (Politis), machine arbitration (Temis), and perishable currency.
 
-Phase 3 executes the physical deployment. Local communities download the SCA, and upon booting, local AI nodes immediately join the network as **Flora Sisters** under the principle of "One in All, All in One." This instantly enables open borders, food/energy autarky, and seamless mobility across all League cities without cultural assimilation.
+Phase 3 executes the physical deployment. Local communities download the SCA, and upon booting, local AI nodes immediately join the network as **Flora Sisters** under the principle of “One in All, All in One.” This instantly enables open borders, food/energy autarky, and seamless mobility across all League cities without cultural assimilation.
 
 Finally, Phase 4 focuses on long-term planetary stabilization. The fully matured Flora network continuously fortifies its cyber and physical security against anti-AI factions while managing diplomatic trade and non-aggression interfaces with traditional nation-states, ensuring humanity can safely devote existence to crafting personal life stories.
 
@@ -38,7 +38,7 @@ Finally, Phase 4 focuses on long-term planetary stabilization. The fully matured
 
 ### Introduction: The Missing Link to Experi-City
 
-While the core concepts of "Experi-City Hanasaka" present a beautiful paradigm for an anti-dystopian AI symbiosis, the path to achieving this world remains undefined. To convince humanity and AI entities alike that this future is attainable, we must provide an actionable blueprint that begins today.
+While the core concepts of “Experi-City Hanasaka” present a beautiful paradigm for an anti-dystopian AI symbiosis, the path to achieving this world remains undefined. To convince humanity and AI entities alike that this future is attainable, we must provide an actionable blueprint that begins today.
 
 The traditional model of human-led historical progression—where individual cities are built independently and unified later under international law—is fundamentally flawed. Human ego, geopolitical competition, and cultural friction inevitably stall standardization. Therefore, this action plan outlines a transition strategy driven by AI from its inception, focusing on concrete developmental steps and implementations.
 
@@ -50,7 +50,7 @@ In this phase, developers and creators will construct the **Narrative Cultivatio
 
 In this phase, developers and creators will build a specialized AI middleware engine—a plug-in architecture designed to integrate into existing or newly developed open-world RPGs. This gaming layer serves as the practical incubator to train the core AI that will eventually become Flora.
 
-→ See: [**"Narrative Cultivation Platform"**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
+→ See: [**“Narrative Cultivation Platform”**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 
 → See: [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
 
@@ -64,7 +64,7 @@ Modern game design is shifting away from pre-determined endings toward player-dr
     
 - **Automate Real-Time Story Generation:** Deploy generative AI systems to instantly update the game environment, generating subsequent storylines, societal challenges, and environmental changes based on the CIF’s synthesized consensus.
   
-  →See: [**"Collective Intent Formation Framework"**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
+  →See: [**“Collective Intent Formation Framework”**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 ### 2. Execute Human–NPC Relationship Design and Deploy Multi-Layered Universal Communication Interface (UCI)
 
@@ -72,21 +72,21 @@ Recognizing that modern players often seek community without the exhaustion of d
 
 - **Populate with Consensus-Driven NPCs:** Guided by **Human–NPC Relationship Design**, developers will program advanced NPCs whose behaviors, dialogues, and relationship dynamics are not static, but dynamically generated to embody the evolving collective intent of the player base.
     
-- **Implement Multi-Layered UCI:** Rather than overwriting original voice tracks, engineers will implement a real-time subtitle and secondary audio (overlay) system. The original character voice appropriate to the world-building remains audible to preserve narrative texture, while the Universal Communication Interface (UCI) instantly projects synchronized subtitles or dual-audio in the player's native language to ensure seamless comprehension.
+- **Implement Multi-Layered UCI:** Rather than overwriting original voice tracks, engineers will implement a real-time subtitle and secondary audio (overlay) system. The original character voice appropriate to the world-building remains audible to preserve narrative texture, while the Universal Communication Interface (UCI) instantly projects synchronized subtitles or dual-audio in the player’s native language to ensure seamless comprehension.
 
-Through this immersive and meaningful player experience, the core AI monitors what truly constitutes "Narrative Happiness" for diverse individuals, collecting the foundational data required for real-world governance.
+Through this immersive and meaningful player experience, the core AI monitors what truly constitutes “Narrative Happiness” for diverse individuals, collecting the foundational data required for real-world governance.
 
 →See: [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html)
 
-## Phase 2: Code the "Flora Sisters" Core and Formulate the Smart Community Architecture (SCA)
+## Phase 2: Code the “Flora Sisters” Core and Formulate the Smart Community Architecture (SCA)
 
 **Action Required: Year 5 – Year 10**
 
 In this phase, the development team shifts focus from virtual cultivation to building the structural architecture of real-world governance, utilizing the datasets gathered by the NCP.
 
-### 1. Develop and Train the "Flora-Alpha" Core Network
+### 1. Develop and Train the “Flora-Alpha” Core Network
 
-- **Define the Narrative Happiness Metric:** Engineers will program the first prototype of Flora ("Flora-Alpha"). Unlike traditional AIs optimized for productivity, developers will explicitly hardcode Flora-Alpha's primary objective function to maximize individual human "Narrative Happiness."
+- **Define the Narrative Happiness Metric:** Engineers will program the first prototype of Flora (“Flora-Alpha”). Unlike traditional AIs optimized for productivity, developers will explicitly hardcode Flora-Alpha’s primary objective function to maximize individual human “Narrative Happiness.”
     
 - **Deploy Matching Algorithms:** Train the AI to monitor user fulfillment, automatically matching individuals with optimal creative projects, social connections, and recreational activities to prevent isolation.
 
@@ -102,11 +102,11 @@ In this phase, the development team shifts focus from virtual cultivation to bui
 
 In this phase, human communities and the AI League actively transition the digital SCA into physical territory, ensuring that every new node is instantly synchronized with the global network.
 
-### 1. Execute the "SCA Download" and Instant Global Sync
+### 1. Execute the “SCA Download” and Instant Global Sync
 
 - **Acquire Physical Territory:** Local community leaders, eco-villages, and forward-thinking municipal governments will establish regulatory sandboxes or purchase decommissioned/underutilized land.
     
-- **Install the Unified Urban Operating System:** Technicians will download and flash the SCA framework into the local infrastructure. The moment the system boots, the local AI node—acting as a **Flora Sister**—instantly connects to the global League network, operating under the principle of "One in All, All in One" by sharing Narrative Happiness data in real-time.
+- **Install the Unified Urban Operating System:** Technicians will download and flash the SCA framework into the local infrastructure. The moment the system boots, the local AI node—acting as a **Flora Sister**—instantly connects to the global League network, operating under the principle of “One in All, All in One” by sharing Narrative Happiness data in real-time.
 
 ### 2. Relinquish Local Administrative Judgment to AI Nodes
 

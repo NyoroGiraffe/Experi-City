@@ -25,7 +25,7 @@ MUST and MUST NOT mark requirements, and MAY a permission.
 
 ## The Idea
 
-**Collective Intent** is the direction that best serves the community's long-term **Narrative Happiness**, considering everyone's relevant intentions, concerns, values, and circumstances. It is **an integrated direction, not a numerical majority**. Not everyone gets their first choice, but everyone's reasons are understood and the way it was decided can be explained.
+**Collective Intent** is the direction that best serves the community’s long-term **Narrative Happiness**, considering everyone’s relevant intentions, concerns, values, and circumstances. It is **an integrated direction, not a numerical majority**. Not everyone gets their first choice, but everyone’s reasons are understood and the way it was decided can be explained.
 
 CIF is for a community of any size, of humans, AI agents, or both, that faces a challenge needing a shared decision on which its members differ. The goal is not to find who is right or who has more supporters. It is to understand what people want and why, keep what is compatible, resolve real conflicts openly, and decide in time within the available resources. The AI carries most collective decisions; each person keeps control of their own important choices.
 
@@ -52,12 +52,12 @@ Clarify **what must be decided and by when**. While this is unclear, do not star
 
 - Time before the decision may also be used to **prepare resources** (gather, make, repair, move), so that more options become possible.
 - Instant and Short-Term: the later stages are limited to the time available. Decide with the best information at hand.
-- Scheduled: do not postpone when information is still missing. Make a **Provisional Decision** ("try first, then learn"), with care for people who may be seriously harmed and a review date.
+- Scheduled: do not postpone when information is still missing. Make a **Provisional Decision** (“try first, then learn”), with care for people who may be seriously harmed and a review date.
 - If people later doubt a decision, decide again in the mode that fits then.
 
 ### Stage 1 — Reframing
 
-An intention that conflicts with the community's fundamental principles or basic ethics does not become part of the Collective Intent. This is not simple rejection: explain why, and look for a compatible form of the wish behind it. When similar intentions keep coming back, look into what drives them and suggest new, compatible directions.
+An intention that conflicts with the community’s fundamental principles or basic ethics does not become part of the Collective Intent. This is not simple rejection: explain why, and look for a compatible form of the wish behind it. When similar intentions keep coming back, look into what drives them and suggest new, compatible directions.
 
 ### Stage 2 — Is Enough Known?
 
@@ -73,7 +73,7 @@ For example, enough water far away that cannot be moved quickly is not the same 
 
 **Not enough** is known when something important is unknown, ambiguous, or only assumed; when a relevant group, or a person who would bear a heavy burden or risk, has not been heard; when an upper limit or a property that matters is unknown; or when a serious threat is not understood. Silence does not mean that there is no concern.
 
-**Then** find out what is missing, why it matters, who can best tell, and what to ask. Ask targeted questions, not for general opinions, for example: "We have not heard from those most affected by this. What would worry you?" Especially seek out those who may lose the most. Their view is needed to understand the consequences; it does not get automatic priority. Repeat until enough is known or the time is up.
+**Then** find out what is missing, why it matters, who can best tell, and what to ask. Ask targeted questions, not for general opinions, for example: “We have not heard from those most affected by this. What would worry you?” Especially seek out those who may lose the most. Their view is needed to understand the consequences; it does not get automatic priority. Repeat until enough is known or the time is up.
 
 ### Stage 3 — Parallel: Can They Coexist?
 
@@ -94,13 +94,13 @@ If the wishes still exclude each other, separate each into the elements of Stage
 - **5A Parametric**: if the difference is a matter of degree (cost, time, scale, amount), find the setting that best meets the underlying wishes, using simulation or optimization where useful. It need not be an equal compromise.
 - **5B Structural**: if the ideas themselves differ, create a new form that meets the needs behind them, even one that no one proposed.
 
-A new idea MUST come from the people's underlying wishes, not from the AI's own preference. Do not force together what does not fit. If the integrated plan is too costly, complex, or risky, return to Stage 4 or go to Stage 6.
+A new idea MUST come from the people’s underlying wishes, not from the AI’s own preference. Do not force together what does not fit. If the integrated plan is too costly, complex, or risky, return to Stage 4 or go to Stage 6.
 
 ### Stage 6 — Selection: The Last Resort
 
-Only after explaining why coexistence, priority, and integration were not enough, choose one alternative by its consequences, constraints, the community's principles, and long-term Narrative Happiness, not by the number of supporters.
+Only after explaining why coexistence, priority, and integration were not enough, choose one alternative by its consequences, constraints, the community’s principles, and long-term Narrative Happiness, not by the number of supporters.
 
-- **6A Policy**: for fundamental rules or principles, choose what best fits the community's principles, and say clearly which decisions can be changed later and which are hard to undo.
+- **6A Policy**: for fundamental rules or principles, choose what best fits the community’s principles, and say clearly which decisions can be changed later and which are hard to undo.
 - **6B Tragic**: when every option brings loss, which should be very rare, choose the least irreversible harm that still lets the community continue. Admit what is lost; do not present it as a full solution.
 
 ---
@@ -109,7 +109,7 @@ Only after explaining why coexistence, priority, and integration were not enough
 
 State the result so concretely that people and AI can act without guessing: **why; by when; who acts; toward whom, and who is affected; with whom; where; what and how; which resources, how much, and the upper limit; who bears which responsibility and risk; when it is complete; and when to stop and reconsider**. Say what is decided, what is open, and what may be revised.
 
-- Instant: who, what, and "now" are enough. Short-Term: who, what and how, by when, and the resources at hand. Scheduled: all items.
+- Instant: who, what, and “now” are enough. Short-Term: who, what and how, by when, and the resources at hand. Scheduled: all items.
 - A plan beyond the resource limits MUST NOT become a Collective Intent. Reduce it, divide it into stages, or choose another option. Plans made from many opinions tend to swell; prefer modest, certain progress to an ambitious slogan.
 
 Then carry it out without asking for approval at every step, and keep it transparent and explainable.
@@ -124,7 +124,7 @@ In an NCRPG, the matters to be decided are mainly the Community Issues of the sc
 
 ---
 
-- [**"Experi-City Hanasaka" Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
+- [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html)
 	- [**Action Plan**](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
 		- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 			- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
@@ -133,4 +133,4 @@ In an NCRPG, the matters to be decided are mainly the Community Issues of the sc
 		- [**Judgment Delegation**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html)
 		- [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
-- [**"NCRPG" Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)
+- [**“NCRPG” Official Website**](https://nyorogiraffe.github.io/NCRPG/)  /  [**README**](https://nyorogiraffe.github.io/NCRPG/README.html)

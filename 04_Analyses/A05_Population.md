@@ -9,7 +9,7 @@ tags:
 
 # **Experimental Cities Do Not Aim to Increase Population**
 
-_An Analysis Derived from "Experi-City Hanasaka"_,
+_An Analysis Derived from “Experi-City Hanasaka”_,
 Based on the world of Nyoro Giraffe,
 Analysed by ChatGPT (OpenAI) 5.5,
 June 2026
@@ -23,7 +23,7 @@ Experimental Cities do not pursue population growth or population decline. Their
 
 ## Summary
 
-Experimental Cities are designed to maximize Narrative Happiness rather than to pursue economic growth, military power, or population expansion. Because they emphasize self-sufficiency in food, energy, and essential resources, unlimited population growth would place pressure on the environment and reduce citizens' quality of life.
+Experimental Cities are designed to maximize Narrative Happiness rather than to pursue economic growth, military power, or population expansion. Because they emphasize self-sufficiency in food, energy, and essential resources, unlimited population growth would place pressure on the environment and reduce citizens’ quality of life.
 
 At the same time, Experimental Cities do not seek population decline. The cities recognize that human relationships, creativity, and diverse personal stories are important sources of Narrative Happiness. A society with too few people could lose social vitality and opportunities for meaningful interaction.
 
@@ -147,7 +147,7 @@ Resources are finite.
 
 Computational capacity is finite.
 
-Even Flora's governance capability is finite.
+Even Flora’s governance capability is finite.
 
 At some point, a city can become too large to maintain its intended culture and quality of life.
 
@@ -182,7 +182,7 @@ If the answer is no, expansion should be delayed.
 The limiting factor could include:
 
 - Availability of land and sustainable resources.
-- The League's ability to deploy and support additional Flora sisters.
+- The League’s ability to deploy and support additional Flora sisters.
 - Availability of qualified citizens capable of founding new communities.
 - Preservation of the Charter and Philosophy.
 - Maintenance of social cohesion.
