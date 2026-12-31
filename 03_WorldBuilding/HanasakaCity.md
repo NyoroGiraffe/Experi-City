@@ -37,7 +37,7 @@ An [**Experimental City**](./ExperimentalCities.md) established by an island nat
 
 - **Post-Assassination Reform:** Following the **assassination of the third Mayor**, Goblino, in October of 9 E.E., the citizens increasingly viewed the concept of a human mayor with substantial power as outdated and unnecessary.
 
-- **Ceremonial Role and Lottery System:** Effective December 1st, 9 E.E., the Mayor was stripped of all final administrative authority, which was transferred entirely to Flora. The position was redefined as a **purely formal and ceremonial role**. Starting from January of 10 E.E., the Mayor is no longer elected but is instead **chosen from the citizenry by lottery**, with five individuals selected each month to serve a one-month term.
+- **Ceremonial Role and Lottery System:** Effective December 1st, 9 E.E., the Mayor was stripped of all final administrative authority, which was transferred entirely to Flora. The position was redefined as a **purely formal and ceremonial role**. Starting from January of 10 E.E., the Mayor is no longer elected but is instead **chosen from the citizenry by lottery**, with five individuals selected each month to serve a 50-day term. A citizen who is chosen may decline.
 
 • **Population:** The city has a population of **over 600,000**. 
 

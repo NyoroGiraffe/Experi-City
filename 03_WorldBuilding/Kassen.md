@@ -467,6 +467,13 @@ The Kassen community maintains strict codes of conduct to ensure the fairness, s
 - Exemptions: This reporting obligation applies to gifts from anyone other than the Fighter's immediate family or relatives.
 - Purpose: This rule reinforces the philosophy that "Fighters serve all citizens" and is intended to prevent Fighters from being exploited or influenced by specific organizations, wealthy individuals, or anti-social forces.
 
+### 3. Other Work by Fighters
+
+- General Rule: Fighters may take other jobs without permission from their club.
+- Dangerous Work: Work that could endanger the Fighter or other people requires the club's permission in advance.
+- Schedule Conflicts: Fighters must notify their club in advance if other work would keep them from a match, team practice, or club event.
+- Rival Organizations: Fighters may not work for a competing club or for the [**Kassen Liberty League**](./HanasakaCity.md).
+
 ---
 # Unifier
 
