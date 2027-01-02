@@ -81,6 +81,20 @@ Consonants that stand alone are easily missed, especially at the end of a word.
 2. **Elsewhere, consonants may follow one another**, even three or more in a row.
 3. When the first of two consonants tends to disappear, as in *ct* or *pt*, careful speakers add a very faint vowel after it before moving to the next one.
 
+## Saying Single Letters Aloud
+
+When letters are read out one at a time, as in a citizen number, Hanasaka basically uses the English letter names. Five letters are pronounced differently so that they are not misheard:
+
+| Letter | Said as |
+| --- | --- |
+| D | *dei* |
+| F | *efe* |
+| L | *ele* |
+| M | *eme* |
+| N | *ene* |
+
+These readings follow the vowel rules above: *efe*, for example, has two syllables, *e-fe*.
+
 ---
 
 - [**“Experi-City Hanasaka” Official Website**](https://nyorogiraffe.github.io/Experi-City/)  /  [**README**](https://nyorogiraffe.github.io/Experi-City/README.html) 

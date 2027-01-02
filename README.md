@@ -10,6 +10,7 @@ tags:
 
 - **Title:** Experi-City Hanasaka 
 - **Author:** Nyoro Giraffe 
+	- The novel itself (the Japanese story text) was written by a human, not by AI.
 - **Genre:** Science Fiction 
 - **License:** CC BY 4.0 (Creative Commons Attribution 4.0 International) 
 - **Language:** 
