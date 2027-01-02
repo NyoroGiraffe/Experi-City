@@ -44,7 +44,7 @@ This article is part of the Analysis Series on _Experi-City Hanasaka_ by Nyoro G
 - [GitHub Repository](https://github.com/NyoroGiraffe/Experi-City)
 - Subject: [Values and Social Participation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Value.html)
 - Related: [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Judgment.html), [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html), [Narrative Cultivation RPG Framework](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
-- Story source: [Chapter 2.14](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14-2.15.html)
+- Story source: [Chapter 2.14](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14.html)
 
 ---
 

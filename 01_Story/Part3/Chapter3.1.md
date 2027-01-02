@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.1: Mayor’s Assassination"
+description: "Chapter 3.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. It is early October, and tensions are rising in Hanasaka City."
+meta-og:description: "Chapter 3.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. It is early October, and tensions are rising in Hanasaka City."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.1 Mayor's Assassination
+  - "3.1 Mayor's Assassination"
 tags:
   - Story
   - Core
@@ -479,4 +480,4 @@ Akioよりも先にYugoのほうが問いただした.  Yugoもそう考える�
 Lemolainはとんでもない謎を抱えてしまっていた.
 
 ---
-[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.16.html) | [-> Next](Chapter3.2-3.3.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.16.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

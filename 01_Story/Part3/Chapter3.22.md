@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.22: The Aftermath of the Raid"
+description: "Chapter 3.22 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. With the enemy defeated and the children safe, Kasga steps into the Palace garden to greet the Fighters and formally declare victory."
+meta-og:description: "Chapter 3.22 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. With the enemy defeated and the children safe, Kasga steps into the Palace garden to greet the Fighters and formally declare victory."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.22 The Aftermath of the Raid
+  - "3.22 The Aftermath of the Raid"
 tags:
   - Story
   - Core
@@ -306,4 +307,4 @@ Zeronainが言及した, Kasgaが“Hanasaka CityのUnifier”と変化してい
 さて, このPart 3を終えて, 次の話に進む前に, 歴史上の講釈から一気に個人的な恋愛話になるが, AkioとKeikoがようやく心の清算をするシーンを最後に見ておく.
 
 ---
-[<- Previous](Chapter3.21.md) | [-> Next](Chapter3.23.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.21.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.23.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

@@ -11,7 +11,7 @@ tags:
 
 # **Overview** 
 
-**Kassen** is a popular sport developed alongside the establishment of **[Hanasaka City](./HanasakaCity.md)** to provide human-centric, physical entertainment in a society managed by advanced technology. While the sport is themed after the historical warfare associated with **Hanasaka Castle**, it is designed as a modern competition with strict safety rules and primarily uses English terminology. Official matches are held at the **Hanasaka Arena**, a stadium characterized by its white granite structure and movable petal-shaped walls.
+**Kassen** is a popular sport developed alongside the establishment of **[Hanasaka City](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html)** to provide human-centric, physical entertainment in a society managed by advanced technology. While the sport is themed after the historical warfare associated with **Hanasaka Castle**, it is designed as a modern competition with strict safety rules and primarily uses English terminology. Official matches are held at the **Hanasaka Arena**, a stadium characterized by its white granite structure and movable petal-shaped walls.
 
 The sport is played by **Fighters**, who are citizens aged 20 or older. These athletes belong to one of the four official **Kassen clubs**—“Garnet East”, “Topaz South”, “Sapphire West”, or “Emerald North”—each based in a different administrative district of the city. Furthermore, there are 16 recognized **Alliance clubs** located outside Hanasaka that follow the official regulations and maintain cooperative relationships with the city’s clubs.
 
@@ -472,7 +472,7 @@ The Kassen community maintains strict codes of conduct to ensure the fairness, s
 - General Rule: Fighters may take other jobs without permission from their club.
 - Dangerous Work: Work that could endanger the Fighter or other people requires the club’s permission in advance.
 - Schedule Conflicts: Fighters must notify their club in advance if other work would keep them from a match, team practice, or club event.
-- Rival Organizations: Fighters may not work for a competing club or for the [**Kassen Liberty League**](./HanasakaCity.md).
+- Rival Organizations: Fighters may not work for a competing club or for the [**Kassen Liberty League**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html).
 
 ---
 # Unifier

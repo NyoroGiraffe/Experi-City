@@ -23,7 +23,7 @@ October 2026
 
 **“Experi-City Hanasaka”** is a science fiction novel written by Nyoro Giraffe and published online.
 
-[**Kassen**](./03_WorldBuilding/Kassen.md) is a sport developed for the entertainment of the citizens of Hanasaka City. Two teams of 51 players, known as Fighters, face each other on opposite sides of a field.
+[**Kassen**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Kassen.html) is a sport developed for the entertainment of the citizens of Hanasaka City. Two teams of 51 players, known as Fighters, face each other on opposite sides of a field.
 
 In this analysis report, we explore the following two key questions:
 - **Question 01:** The Intersection of AI Governance and High-Stakes Sport
@@ -35,7 +35,7 @@ In this analysis report, we explore the following two key questions:
 
 **Background & Context:** In the world of **Hanasaka**, a popular sport called **“Kassen”** is the center of everyone’s attention. A character named Julia even suggests that Kassen isn’t just a game—it’s a way for the AI **Flora** to improve her “Combined Combat Power” (CCP). The AI and the sport are deeply linked.
 
-Reference Material: [Story: Part 2, Chapter 2.2 (Narrative Happiness)](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2-2.3.html)
+Reference Material: [Story: Part 2, Chapter 2.2 (Narrative Happiness)](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2.html)
 
 **The Literary Mystery:** From a writer’s perspective, choosing to create a brand-new sport is a big risk.
 

@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 2.16: Conflicted Feelings"
+description: "Chapter 2.16 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. With the threat assessment suggesting relative safety until November, Kasga is finally permitted limited outings."
+meta-og:description: "Chapter 2.16 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. With the threat assessment suggesting relative safety until November, Kasga is finally permitted limited outings."
 meta-author: Nyoro Giraffe
 aliases:
-  - 2.16 Conflicted Feelings
+  - "2.16 Conflicted Feelings"
 tags:
   - Story
   - Core
@@ -424,6 +425,5 @@ KasgaはKeikoの頭をぐっと自分の胸元に抱き寄せた.  そしてそ
 
 (End of Part 2.  Continued in Part 3.)
 
-
 ---
-[<- Previous](Chapter2.14-2.15.md) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.1.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.15.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.1.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

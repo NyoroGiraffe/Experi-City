@@ -20,7 +20,7 @@ redirect_from:
 ### Definition 
 
 **23** cities established around the globe as centers for conducting various social experiments aimed at creating a safe and happy living environment for everyone. These cities were formed by carving out portions of territories from several existing nations at the time. However, they were completely independent cities, both administratively and judicially, beyond the reach of the constitutions and laws of the countries that ceded the land. In everyday conversation, they are often abbreviated as “**Experi-City**” or “**Experi-Cities**.”
-[**Hanasaka**](./HanasakaCity.md), **Kochipina,** and **Nadiapolis** featured in this story are the Experimental Cities.
+[**Hanasaka**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html), **Kochipina,** and **Nadiapolis** featured in this story are the Experimental Cities.
 
 ---
 # **League of Experimental Cities**
@@ -41,9 +41,9 @@ The text of the “Philosophy of the Experimental Cities” established by the L
 
 ## 2. **“Charter”**
 
-The supreme legal framework established by the League of Experimental Cities, translating the Philosophy’s founding ideals into binding obligations enforceable upon citizens, organizations, and the Governing Intelligence alike. It is formally known as the [**“Charter of the Experimental Cities.”**](./Charter.md)
+The supreme legal framework established by the League of Experimental Cities, translating the Philosophy’s founding ideals into binding obligations enforceable upon citizens, organizations, and the Governing Intelligence alike. It is formally known as the [**“Charter of the Experimental Cities.”**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html)
 
-The provisions of the “Charter of the Experimental Cities” established by the League of Experimental Cities are set forth [here](./Charter.md).
+The provisions of the “Charter of the Experimental Cities” established by the League of Experimental Cities are set forth [here](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html).
 
 ## 3. **“SCA”** (Smart Community Architecture)
 

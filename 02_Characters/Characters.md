@@ -11,7 +11,7 @@ tags:
 
 Here are some of the characters who appear in [“**Experi-City Hanasaka**.”](https://nyorogiraffe.github.io/Experi-City/)
 
-→ [**Outline and Overview of Story**](../01_Story/Story_Overview.md)
+→ [**Outline and Overview of Story**](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)
 
 ---
 ## Notes:

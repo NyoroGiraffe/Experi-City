@@ -13,7 +13,7 @@ tags:
 
 ### Definition: 
 
-An [**Experimental City**](./ExperimentalCities.md) established by an island nation off the eastern coast of the Eurasian continent, which carved out a part of its territory based on international commitments.
+An [**Experimental City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html) established by an island nation off the eastern coast of the Eurasian continent, which carved out a part of its territory based on international commitments.
 
 # **1. Geographical Information**
 
@@ -61,7 +61,7 @@ An [**Experimental City**](./ExperimentalCities.md) established by an island nat
 
 ### **Overview**:
 
-**Castle Park** is a lush, green public space covering approximately **1 square kilometer** in the heart of Hanasaka City. It is a nearly square-shaped park that serves as a vital recreational area for the citizens (Hanafolk). The park encompasses the entire **[Hanasaka Castle](./HanasakaCastle.md)** complex, including its multi-layered moats and defense zones.
+**Castle Park** is a lush, green public space covering approximately **1 square kilometer** in the heart of Hanasaka City. It is a nearly square-shaped park that serves as a vital recreational area for the citizens (Hanafolk). The park encompasses the entire **[Hanasaka Castle](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCastle.html)** complex, including its multi-layered moats and defense zones.
 The park is entirely owned and managed by the **Castle Office**.
 
 ### **Key Facilities in Castle Park:**
@@ -73,7 +73,7 @@ The Castle Office’s main building, the **“Green House”** (named for its di
 The Castle Office’s temporary field office to oversee the ongoing restoration and construction work within the castle grounds (named for its pale-blue tiled roof). It is located within the **Southern Section of the Outer Defense Zone**, situated at the southern end of the **Rose Bridge**. 
 
 **3. Hanasaka Arena** 
-Located just east of the castle’s Outer Moat, this stadium is the primary venue for [**Kassen**](./Kassen.md) matches. 
+Located just east of the castle’s Outer Moat, this stadium is the primary venue for [**Kassen**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Kassen.html) matches. 
 
 ### **Surroundings:**
 

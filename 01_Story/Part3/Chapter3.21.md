@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.21: The Battle Guardian of Hanasaka Descends!"
+description: "Chapter 3.21 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. As the enemy lingers in the Palace courtyard, burning through precious time, the Fighters must receive a crucial weapon before the final confrontation can begin."
+meta-og:description: "Chapter 3.21 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. As the enemy lingers in the Palace courtyard, burning through precious time, the Fighters must receive a crucial weapon before the final confrontation can begin."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.21 The Battle Guardian of Hanasaka Descends!
+  - "3.21 The Battle Guardian of Hanasaka Descends!"
 tags:
   - Story
   - Core
@@ -431,4 +432,4 @@ Monicaは, 最初からこうなることは分かっていたかのようなコ
 そしてその1分後, Floraは, Kasgaに, Stone Coldは再起不能となり, 戦いに勝ったことを彼女の口から全世界に向けて発表するよう求めた.
 
 ---
-[<- Previous](Chapter3.20.md) | [-> Next](Chapter3.22.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.20.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.22.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

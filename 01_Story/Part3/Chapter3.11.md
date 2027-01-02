@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.11: Garnet East’s Onslaught"
+description: "Chapter 3.11 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. November 4th brings the final match of the Autumn Kassen Games: Sapphire West versus Garnet East, with the championship — and the right to guard Hanasaka Castle’s Main Keep — on the line."
+meta-og:description: "Chapter 3.11 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. November 4th brings the final match of the Autumn Kassen Games: Sapphire West versus Garnet East, with the championship — and the right to guard Hanasaka Castle’s Main Keep — on the line."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.11 Garnet East's Onslaught
+  - "3.11 Garnet East's Onslaught"
 tags:
   - Story
   - Core
@@ -466,4 +467,4 @@ SapphireのCaptain Soaは, first-halfを振り返って, 自分たちが相手�
 *“まあ, 悪くないシナリオだから, 乗ってあげただけなんだけどね.  だって, 私も見たいから.  Apex Fighterの称号をかけた, Fighter Keikoの本気の熱い戦いを.”*
 
 ---
-[<- Previous](Chapter3.8-3.9.md) | [-> Next](Chapter3.12-3.13.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.10.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

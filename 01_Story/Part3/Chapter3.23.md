@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.23: At Fortuna Station: Until We Meet Again"
+description: "Chapter 3.23 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Nearly a month after the battle, Akio and Keiko finally meet in person at Fortuna Station’s Nerine Deck — a vast observation walkway above the platforms."
+meta-og:description: "Chapter 3.23 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Nearly a month after the battle, Akio and Keiko finally meet in person at Fortuna Station’s Nerine Deck — a vast observation walkway above the platforms."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.23 At Fortuna Station: Until We Meet Again
+  - "3.23 At Fortuna Station: Until We Meet Again"
 tags:
   - Story
   - Core
@@ -297,6 +298,5 @@ Akioがうれし泣きで目を輝かせているKeikoを優しく見つめて�
 
 (Part 3 finished.  Part 4 will be continued, but it is still a work in progress.)
 
-
 ---
-[<- Previous](Chapter3.22.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.22.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

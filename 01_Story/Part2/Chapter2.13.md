@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 2.13: A Gift for Keiko"
+description: "Chapter 2.13 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Yugo, Akio’s fellow Inspector — for dinner at a restaurant outside the city."
+meta-og:description: "Chapter 2.13 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Keiko meets Lui Cefiro — a police officer on assignment in Hanasaka, and older half-brother of Yugo, Akio’s fellow Inspector — for dinner at a restaurant outside the city."
 meta-author: Nyoro Giraffe
 aliases:
-  - 2.13 A Gift for Keiko
+  - "2.13 A Gift for Keiko"
 tags:
   - Story
   - Core
@@ -413,4 +414,4 @@ Lemolainは, 今日, すなわち8月4日を特別な日として自らの記憶
 >“吾道一以之貫” roughly translates to “My way is all along one thread.” in English, and “夫子之道, 忠恕而已矣” translates to “The Master’s way is simply to show consideration to others.” However, there are various translations, so if you are interested, please look into them.
 
 ---
-[<- Previous](Chapter2.11-2.12.md) | [-> Next](Chapter2.14-2.15.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.12.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

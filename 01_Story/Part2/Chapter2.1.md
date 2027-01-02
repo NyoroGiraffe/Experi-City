@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 2.1: Memories Best Forgotten"
+description: "Chapter 2.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Part 2 opens with a recap of Part 1’s key events. Akio and Yugo share lunch after the Spring Games, and Yugo raises an observation about Keiko’s unusually warm behavior toward Akio during the match."
+meta-og:description: "Chapter 2.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Part 2 opens with a recap of Part 1’s key events. Akio and Yugo share lunch after the Spring Games, and Yugo raises an observation about Keiko’s unusually warm behavior toward Akio during the match."
 meta-author: Nyoro Giraffe
 aliases:
-  - 2.1 Memories Best Forgotten
+  - "2.1 Memories Best Forgotten"
 tags:
   - Story
   - Core
@@ -177,4 +178,4 @@ Akioにとっては長めのセリフを, 小休止を挟みながらがんば�
 *“でもAkioさん...  Fighter KeikoはAkioさんのことがきっと好きですよ.  まっすぐで優しい人なんだったら, 今でも自分を助けようとしてくれたことを覚えていますよ.  Akioさんは最小限の関係でいいかもしれませんけど, 彼女は..., きっと違いますよ.  しかも, よりによってあなたはInspectorですよ.  Equipmentを介してあいさつ程度の会話しかできないなんて, それは彼女にとってつらすぎませんか.  Flash Lightningに最強だと言われたFighter Keikoは, Kassenの規則上, 好きな人に思いを伝えることもできないんですよ...”*
 
 ---
-[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html#chapter1.13) | [-> Next](Chapter2.2-2.3.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.13.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

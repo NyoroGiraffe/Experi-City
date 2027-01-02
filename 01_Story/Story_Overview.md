@@ -38,7 +38,7 @@ Part of the answer lies in what Hanasaka asks of humanity. To live in peace with
 | **Genre** | Science fiction (AI-governed society, fictional sport, mystery, human drama) |
 | **Setting** | Hanasaka, a near-future experimental city governed by the AI Flora |
 | **Main characters** | Akio, Keiko, Kasga, Flora |
-| **Themes** | [Human-AI coexistence](../00_Core/Core_Concepts.md#coexistence), [Narrative Happiness](../00_Core/Core_Concepts.md#narrative-happiness), [Judgment Delegation](../00_Core/Core_Concepts.md#judgment-delegation), [Equality](../00_Core/Core_Concepts.md#equality), democratic legitimacy |
+| **Themes** | [Human-AI coexistence](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#coexistence), [Narrative Happiness](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#narrative-happiness), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#judgment-delegation), [Equality](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#equality), democratic legitimacy |
 | **Length** | 3 Parts, 52 Chapters (Part 4 in progress) |
 | **Language** | Japanese, with English summaries for every chapter |
 | **License** | CC BY 4.0 (free to quote, translate, and adapt with credit to Nyoro Giraffe) |
@@ -79,18 +79,18 @@ Meanwhile, trains stop, fires break out, and systems fail. Is it coincidence, or
 
 ### Chapters:
 - **[1.1 Holder of the Black Stone](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.1.html)**
-- **[1.2 Sapphire Comet](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2-1.3.html)**
-- **[1.3 A Special Order for Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2-1.3.html#chapter1.3)**
-- **[1.4: Kasga’s Concern](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html)**
-- **[1.5 The Center of Flora’s Coordinates](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html#chapter1.5)**
-- **[1.6 Three Lightning Spears](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4-1.6.html#chapter1.6)**
-- **[1.7 Fanfare of Revival](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html)**
-- **[1.8 Sapphire Comet vs. Flash Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html#chapter1.8)**
-- **[1.9 Keiko’s Regret](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7-1.9.html#chapter1.9)**
+- **[1.2 Sapphire Comet](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2.html)**
+- **[1.3 A Special Order for Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.3.html)**
+- **[1.4: Kasga’s Concern](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.4.html)**
+- **[1.5 The Center of Flora’s Coordinates](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.5.html)**
+- **[1.6 Three Lightning Spears](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.6.html)**
+- **[1.7 Fanfare of Revival](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.7.html)**
+- **[1.8 Sapphire Comet vs. Flash Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.8.html)**
+- **[1.9 Keiko’s Regret](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.9.html)**
 - **[1.10 Unraveling the Mystery](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.10.html)**
-- **[1.11 Confusion at the Arena](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html)**
-- **[1.12 Sapphire Comet vs. Emerald Angel](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html#chapter1.12)**
-- **[1.13 The Sparkling Flow of Blue Star](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11-1.13.html#chapter1.13)**
+- **[1.11 Confusion at the Arena](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11.html)**
+- **[1.12 Sapphire Comet vs. Emerald Angel](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.12.html)**
+- **[1.13 The Sparkling Flow of Blue Star](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.13.html)**
 
 ## **Part 2: The Ninth Summer**
 
@@ -106,20 +106,20 @@ Deep beneath Hanasaka Castle, one woman puts a question to Flora herself: why do
 
 ### Chapters:
 - **[2.1 Memories Best Forgotten](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.1.html)**
-- **[2.2 Narrative Happiness](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2-2.3.html)**
-- **[2.3 A Fabricated Conspiracy](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2-2.3.html#chapter2.3)**
-- **[2.4 The Looming Shadow of the Mayor](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.4-2.6.html)**
-- **[2.5 Kasga, the Voiceless Singer](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.4-2.6.html#chapter2.5)**
-- **[2.6 Those Who Protect Kasga](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.4-2.6.html#chapter2.6)**
-- **[2.7 Stronghold of the Weak](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.7-2.8.html)**
-- **[2.8 Collapse](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.7-2.8.html#chapter2.8)**
-- **[2.9 Hanasaka in a Tight Spot](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9-2.10.html)**
-- **[2.10 Keiko’s Persuasion](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9-2.10.html#chapter2.10)**
-- **[2.11 The Start of the Revenge](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.11-2.12.html)**
-- **[2.12 Kassen: Transformed](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.11-2.12.html#chapter2.12)**
+- **[2.2 Narrative Happiness](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.2.html)**
+- **[2.3 A Fabricated Conspiracy](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.3.html)**
+- **[2.4 The Looming Shadow of the Mayor](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.4.html)**
+- **[2.5 Kasga, the Voiceless Singer](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.5.html)**
+- **[2.6 Those Who Protect Kasga](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.6.html)**
+- **[2.7 Stronghold of the Weak](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.7.html)**
+- **[2.8 Collapse](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.8.html)**
+- **[2.9 Hanasaka in a Tight Spot](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.9.html)**
+- **[2.10 Keiko’s Persuasion](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.10.html)**
+- **[2.11 The Start of the Revenge](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.11.html)**
+- **[2.12 Kassen: Transformed](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.12.html)**
 - **[2.13 A Gift for Keiko](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.13.html)**
-- **[2.14 A World Without Violence](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14-2.15.html)**
-- **[2.15 Further Unraveling the Mystery](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14-2.15.html#chapter2.15)**
+- **[2.14 A World Without Violence](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.14.html)**
+- **[2.15 Further Unraveling the Mystery](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.15.html)**
 - **[2.16 Conflicted Feelings](https://nyorogiraffe.github.io/Experi-City/01_Story/Part2/Chapter2.16.html)**
 
 ## **Part 3: The Ninth Autumn**
@@ -134,24 +134,24 @@ Behind the threat stands another AI, one that does not share Flora’s love for 
 
 ### Chapters:
 - **[3.1 Mayor’s Assassination](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.1.html)**
-- **[3.2 Operation Shark Teeth](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2-3.3.html)**
-- **[3.3 The Honored Eight](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2-3.3.html#chapter3.3)**
-- **[3.4 Rising from Resentment](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.4-3.5.html)**
-- **[3.5 Sapphire Comet vs. Elegant Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.4-3.5.html#chapter3.5)**
-- **[3.6 The Loving Guardian of Hanasaka Descends!](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6-3.7.html)**
-- **[3.7 Haruki’s Backroom Deal](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6-3.7.html#chapter3.7)**
-- **[3.8 The Looming Shadow of the Other Enemy](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.8-3.9.html)**
-- **[3.9 A Special Visit to Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.8-3.9.html#chapter3.9)**
+- **[3.2 Operation Shark Teeth](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.2.html)**
+- **[3.3 The Honored Eight](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.3.html)**
+- **[3.4 Rising from Resentment](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.4.html)**
+- **[3.5 Sapphire Comet vs. Elegant Lightning](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.5.html)**
+- **[3.6 The Loving Guardian of Hanasaka Descends!](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.6.html)**
+- **[3.7 Haruki’s Backroom Deal](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.7.html)**
+- **[3.8 The Looming Shadow of the Other Enemy](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.8.html)**
+- **[3.9 A Special Visit to Workshop Nemophila](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.9.html)**
 - **[3.10 Puppets of the Machines](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.10.html)**
 - **[3.11 Garnet East’s Onslaught](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.11.html)**
-- **[3.12 Sapphire West’s Counterattack](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12-3.13.html)**
-- **[3.13 Sapphire Comet vs. the King of Flame](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12-3.13.html#chapter3.13)**
-- **[3.14 Haruna’s Wish](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14-3.15.html)**
-- **[3.15 Point of No Return](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14-3.15.html#chapter3.15)**
-- **[3.16 Insect Ambush](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.16-3.17.html)**
-- **[3.17 The Eve of the Raid](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.16-3.17.html#chapter3.17)**
-- **[3.18 The Sneaky Opening](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.18-3.19.html)**
-- **[3.19 Decisive Weapon: Shining Black Sapphire Booster](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.18-3.19.html#chapter3.19)**
+- **[3.12 Sapphire West’s Counterattack](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.12.html)**
+- **[3.13 Sapphire Comet vs. the King of Flame](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.13.html)**
+- **[3.14 Haruna’s Wish](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.14.html)**
+- **[3.15 Point of No Return](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.15.html)**
+- **[3.16 Insect Ambush](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.16.html)**
+- **[3.17 The Eve of the Raid](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.17.html)**
+- **[3.18 The Sneaky Opening](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.18.html)**
+- **[3.19 Decisive Weapon: Shining Black Sapphire Booster](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.19.html)**
 - **[3.20 Fighter Kasga](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.20.html)**
 - **[3.21 The Battle Guardian of Hanasaka Descends!](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.21.html)**
 - **[3.22 The Aftermath of the Raid](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.22.html)**
@@ -271,6 +271,6 @@ Nyoro Giraffe
 
 ---
 
-[-> Go to **“Characters”**](../02_Characters/Characters.md)
+[-> Go to **“Characters”**](https://nyorogiraffe.github.io/Experi-City/02_Characters/Characters.html)
 
 [-> Go to README](https://nyorogiraffe.github.io/Experi-City/README.html)  |  [-> Go to Official Website](https://nyorogiraffe.github.io/Experi-City/)
