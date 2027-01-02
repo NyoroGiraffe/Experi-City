@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.20: Fighter Kasga"
+description: "Chapter 3.20 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. The white robots and their eight hostages arrive at Rose Bridge, where the Fighters are waiting."
+meta-og:description: "Chapter 3.20 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. The white robots and their eight hostages arrive at Rose Bridge, where the Fighters are waiting."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.20 Fighter Kasga
+  - "3.20 Fighter Kasga"
 tags:
   - Story
   - Core
@@ -379,4 +380,4 @@ Kasgaは, Stone Coldが人間の無意識を使った因果関係の連鎖によ
 “何とでも言え.  今から5分以内だ.  それを過ぎれば, 子供らを爆破する.”
 
 ---
-[<- Previous](Chapter3.18-3.19.md) | [-> Next](Chapter3.21.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.19.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.21.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

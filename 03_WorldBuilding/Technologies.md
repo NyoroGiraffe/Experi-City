@@ -27,9 +27,9 @@ This story features a variety of objects and items created with advanced technol
 An information terminal carried by almost everyone, used to communicate with various city systems and exchange information. It is often referred to simply as “**Nexus**.” 
 
 The terminal has no screen; instead, it links with smart glasses and is operated through an augmented reality view displayed in front of the user’s eyes.
-Citizens of the [Experimental Cities](./ExperimentalCities.md) use Nexus Units provided by the city, and the use of any units not authorized by the city is prohibited.
+Citizens of the [Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html) use Nexus Units provided by the city, and the use of any units not authorized by the city is prohibited.
 
-During [Kassen](./Kassen.md) matches, specialized Nexus Units are used to track and record a Fighter’s **Hit Points (HP)**.
+During [Kassen](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Kassen.html) matches, specialized Nexus Units are used to track and record a Fighter’s **Hit Points (HP)**.
 
 → [Related Information: Human-System Interface](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)
 

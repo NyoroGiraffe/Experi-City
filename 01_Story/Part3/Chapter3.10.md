@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 3.10: Puppets of the Machines"
+description: "Chapter 3.10 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Julia rushes Akio to the Police Department, where detectives Lemolain and Orango deliver alarming news about his condition."
+meta-og:description: "Chapter 3.10 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Julia rushes Akio to the Police Department, where detectives Lemolain and Orango deliver alarming news about his condition."
 meta-author: Nyoro Giraffe
 aliases:
-  - 3.10 Puppets of the Machines
+  - "3.10 Puppets of the Machines"
 tags:
   - Story
   - Core
@@ -262,4 +263,4 @@ Hanasakaでの決戦の日に, 敵が, 任意に選ばれた複数のユーザ�
 OrangoとLemolainも自分たちの仮説が単なる妄想であることを願った.  証拠がないからこそ, そう願うことができたのだ.
 
 ---
-[<- Previous](Chapter3.8-3.9.md) | [-> Next](Chapter3.11.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.9.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part3/Chapter3.11.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

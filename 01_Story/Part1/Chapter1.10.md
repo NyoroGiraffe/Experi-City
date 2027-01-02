@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 1.10: Unraveling the Mystery"
+description: "Chapter 1.10 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. EIS manager Julia convenes a team meeting to discuss the growing threats against Hanasaka and the Kassen community, including a rival league and rising calls to abolish Kassen."
+meta-og:description: "Chapter 1.10 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. EIS manager Julia convenes a team meeting to discuss the growing threats against Hanasaka and the Kassen community, including a rival league and rising calls to abolish Kassen."
 meta-author: Nyoro Giraffe
 aliases:
-  - 1.10 Unraveling the Mystery
+  - "1.10 Unraveling the Mystery"
 tags:
   - Story
   - Core
@@ -388,4 +389,4 @@ Moglaが思案していると, 今度は彼のAR viewに突然, “エージェ�
 “緊急通知.  Akio DiasおよびNew Moon in the Dark, 要保護対象.”
 
 ---
-[<- Previous](Chapter1.7-1.9.md) | [-> Next](Chapter1.11-1.13.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[<- Previous](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.9.html) | [-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.11.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

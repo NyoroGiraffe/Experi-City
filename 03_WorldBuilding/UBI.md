@@ -34,7 +34,7 @@ Because UBI provides basic living security directly to each individual, people d
 
 ### Reference Amounts
 
-Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**, paid on the first day of each month. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
+Each city sets its own UBI. In [**Hanasaka City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html), every citizen receives **1,000 XC per month**, paid on the first day of each month. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
 
 The following figures are approximate guides to living costs in Hanasaka:
 

@@ -1,9 +1,10 @@
 ---
-description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
-meta-og:description: A science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist.
+title: "Chapter 1.1: Holder of the Black Stone"
+description: "Chapter 1.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Akio Dias, a staff member at Castle Office near Hanasaka Castle, takes his lunch break with his younger colleague Yugo Cefiro."
+meta-og:description: "Chapter 1.1 of “Experi-City Hanasaka,” a science fiction novel by Nyoro Giraffe that depicts a society where AI and humans coexist. Akio Dias, a staff member at Castle Office near Hanasaka Castle, takes his lunch break with his younger colleague Yugo Cefiro."
 meta-author: Nyoro Giraffe
 aliases:
-  - 1.1 Holder of the Black Stone
+  - "1.1 Holder of the Black Stone"
 tags:
   - Story
   - Core
@@ -54,7 +55,7 @@ Floraは, 正確にこれと指差すことができない存在だが, それ�
 このCastle Keepが建つ城の中心地はおおよそ五角形であり, それを取り巻く堀が二重にめぐらされ, さらにその外の周辺を含めて, 一辺が約1キロメートルの正方形に近い緑豊かな土地がHanasaka Cityの人たちの憩いの公園になっていた. 
 
 >補足: 城の構造やその周辺について
->― 二重の堀はそれぞれ, “Outer Moat”と“Inner Moat”と呼ばれる.  城を含むこの公園は, “Castle Park”と呼ばれている.  詳しくは“[Hanasaka Castle](../../03_WorldBuilding/HanasakaCastle.md)”を参照ください.
+>― 二重の堀はそれぞれ, “Outer Moat”と“Inner Moat”と呼ばれる.  城を含むこの公園は, “Castle Park”と呼ばれている.  詳しくは“[Hanasaka Castle](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCastle.html)”を参照ください.
 
 そのOuter Moatの北東部分から少し外に離れたところにある, 木々の中にたたずむ, 木造2階建てのやや灰色がかった壁の, モスグリーン色の屋根を持つ建物の近くを, Akio Diasが歩いていた.
 
@@ -85,7 +86,7 @@ Floraは, 正確にこれと指差すことができない存在だが, それ�
 このような外付けの人体補強装置を“Enhancers”といい, 10年ほど前から世界的に普及が進み, 多種多様なものが日々, 世界のあちこちで作られていた.  Smart glassesもその一種といえ, また, Yugoが付けている“Air Enhancer”は就寝中も入浴中も常に付けっぱなしであり, 人体の一部と化しているといえるものもある. 
 
 >補足: この物語で出てくる特徴的な日用品について
->― 詳しくは, “[Technologies](../../03_WorldBuilding/Technologies.md)”を参照ください.
+>― 詳しくは, “[Technologies](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html)”を参照ください.
 
 Enhancersによって人間の感覚器官や腕や脚などを機械的に気軽に調整したり補強したりすることができるようになったことは, 単に人々の生活を便利にしただけではなかった.  自分たちが同じ種類の生き物であっても身体の様々な設定値がそれぞれ異なっていることを改めて気づかせ, そうした個体差のある人が一緒に暮らし, または暮らせる社会の実現を人々がより意識するようになったのだ. 
 
@@ -158,7 +159,7 @@ Experimental Citiesは, その当時存在していたいくつかの国の一�
 さらに, すべての市民に, つまり生まれたての赤ん坊も所得のある人も含めて市民権を有する者すべてに, 所定の金額を毎月各々に付与し最低限の所得を保障する, “Universal Basic Income”または略して“UBI”といわれる制度が導入され, 働かなくても, あるいは働けなくても, 衣食住に困窮することのない生活が約束されていた. 
 
 >補足: Experimental Citiesの特徴的な社会制度について
->― 詳しくは, [Experimental Cities](../../03_WorldBuilding/ExperimentalCities.md)を参照ください.
+>― 詳しくは, [Experimental Cities](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)を参照ください.
 
 こうした社会環境の中で生活している人間はどう変化していくのか, そしてそもそもそのような社会環境をどうやって維持するのか, それを観察し試行錯誤するための舞台がExperimental Citiesであった. 
 
@@ -310,4 +311,4 @@ Castle Officeの最寄り駅から3つ離れた駅で足止めされたJuliaは,
 Juliaの考えは正しかった.  多くの場合, 敵はいきなりド派手に登場しない.  様子をうかがいながらじわじわと忍び寄ってくるのである.
 
 ---
-[-> Next](./Chapter1.2-1.3.md)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)
+[-> Next](https://nyorogiraffe.github.io/Experi-City/01_Story/Part1/Chapter1.2.html)  |  [-> Story Overview](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)  |  [-> README](https://nyorogiraffe.github.io/Experi-City/README.html)

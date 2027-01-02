@@ -1,0 +1,26 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en-US">
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ page.redirect.to | escape }}">
+  <script>
+    // Old story pages held several chapters, for example Chapter2.14-2.15.html#chapter2.15.
+    // Send each link to the page of the chapter it names. Otherwise, use the normal target.
+    (function () {
+      var target = {{ page.redirect.to_js }};
+      var chapter = /^#chapter(\d+\.\d+)$/.exec(location.hash);
+      if (chapter && /\/Chapter[\d.]+\.html$/.test(target)) {
+        target = target.replace(/Chapter[\d.]+\.html$/, "Chapter" + chapter[1] + ".html");
+      } else {
+        target += location.hash;
+      }
+      location.replace(target);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ page.redirect.to | escape }}"></noscript>
+  <meta name="robots" content="noindex">
+  <h1>Redirecting&hellip;</h1>
+  <a href="{{ page.redirect.to | escape }}">Click here if you are not redirected.</a>
+</html>

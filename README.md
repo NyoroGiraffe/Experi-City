@@ -70,7 +70,7 @@ Through these conflicts, the story challenges the assumption that AI-led societi
 
 → [**Read Full Overview**](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)
 
-→ [**Characters**](./02_Characters/Characters.md) in the story
+→ [**Characters**](https://nyorogiraffe.github.io/Experi-City/02_Characters/Characters.html) in the story
 
 ---
 <a id="worldbuilding"></a>
@@ -78,7 +78,7 @@ Through these conflicts, the story challenges the assumption that AI-led societi
 
 The following notes contain the foundational information required to understand this story.
 
-- [**Experimental Cities**](./03_WorldBuilding/ExperimentalCities.md): 23 independent cities established globally to conduct social experiments using [**advanced technology**](./03_WorldBuilding/Technologies.md) ([**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)) and AI governance to ensure human happiness and safety.
+- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html): 23 independent cities established globally to conduct social experiments using [**advanced technology**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Technologies.html) ([**Human-System Interface**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Interface.html)) and AI governance to ensure human happiness and safety.
 	- [**Charter of the Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Charter.html): The supreme legal framework translating the Philosophy’s ideals into binding obligations for all subjects.
 	- [**Sanctions, Revocation, and Expulsion**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Sanctions.html): How the cities respond to crime and to conduct against the Philosophy, and when a person may be required to leave.
 	- [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html): How the names of people and places are spelled the way they sound, so that everyone can read them.
@@ -95,8 +95,8 @@ The following notes contain the foundational information required to understand 
 	- [**Self-Sufficiency and Resource Management**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/SSRM.html)
 	- [**Restrictions on Citizen’s Daily Lives**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Restrictions.html)
 
-- [**Hanasaka City**](./03_WorldBuilding/HanasakaCity.md): One of the 23 Experimental Cities, built around a centuries-old castle “[**Hanasaka Castle**](./03_WorldBuilding/HanasakaCastle.md).”
-	- [**Kassen**](./03_WorldBuilding/Kassen.md): A sport developed for the entertainment of the citizens of Hanasaka City. Two teams of 51 players, known as Fighters, face each other on opposite sides of a field.
+- [**Hanasaka City**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCity.html): One of the 23 Experimental Cities, built around a centuries-old castle “[**Hanasaka Castle**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/HanasakaCastle.html).”
+	- [**Kassen**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Kassen.html): A sport developed for the entertainment of the citizens of Hanasaka City. Two teams of 51 players, known as Fighters, face each other on opposite sides of a field.
 
 [→ **Comprehensive Structural Reference**](https://nyorogiraffe.github.io/Experi-City/00_Core/AI_Reference.html)
 
