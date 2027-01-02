@@ -35,6 +35,7 @@ Part of the answer lies in what Hanasaka asks of humanity. To live in peace with
 |---|---|
 | **Title** | Experi-City Hanasaka |
 | **Author** | Nyoro Giraffe |
+| **Written by** | A human. The novel itself (the Japanese story text) was written by the author, not by AI. |
 | **Genre** | Science fiction (AI-governed society, fictional sport, mystery, human drama) |
 | **Setting** | Hanasaka, a near-future experimental city governed by the AI Flora |
 | **Main characters** | Akio, Keiko, Kasga, Flora |
