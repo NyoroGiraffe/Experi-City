@@ -260,7 +260,9 @@ Judgment Delegation frees citizens from risks, complex rules, and too many daily
 
 **Continuous Representation (Short)**: Citizens are represented all the time, not only at periodic elections.
 
-Without a parliament, Politis continuously gathers citizens’ feedback and turns it into ordinances that citizens vote on directly. This aims to reduce misinformation, emotional politics, and unequal influence, and to let the system adjust quickly to people’s real lives.
+There is no parliament, and ordinances are not decided by vote. Politis continuously gathers citizens’ opinions, forms a collective intent from them, and revises the rules in real time. When something feels wrong in daily life, citizens speak up and a revision follows. This aims to reduce misinformation, emotional politics, and unequal influence.
+
+→ See: [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)
 
 ---
 
@@ -545,6 +547,7 @@ Experi-City challenges the assumption that AI dominance leads to human decline. 
 - [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 - [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html)
 - [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html)
+- [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)
 
 
 ---

@@ -81,7 +81,7 @@ The same idea applies to the “small harmless tasks” trick from Section 1. A 
 
 ### 2-2. Against Data Tampering: Chains of Cause and Effect
 
-Digital signatures prove that data has not been changed since it was signed. But they cannot catch changes that are *formally valid but wrong in meaning*: for example, a policy in Politis, the city’s AI system that turns citizens’ opinions and votes into laws, quietly rewritten away from citizens’ real intentions, yet carrying a valid signature.
+Digital signatures prove that data has not been changed since it was signed. But they cannot catch changes that are *formally valid but wrong in meaning*: for example, a policy in Politis, the city’s AI system that turns citizens’ opinions into laws, quietly rewritten away from citizens’ real intentions, yet carrying a valid signature.
 
 Narrative Happiness is built on chains of cause and effect:
 

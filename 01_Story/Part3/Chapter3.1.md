@@ -51,7 +51,7 @@ Autumn Gamesの開会式まであと10日に迫った10月4日, AkioとYugoは, 
 
 Castle Office以外に視野を広げると, 8月11日に警備員に関する市の条例が制定され, 1級警備員は, exoskeletonを装着し, 武装して襲いかかる者に対して, 条例で定義づけられている“限定武装” (槍, 刀, 弓矢を含む刀剣類と致死性の低い銃器を指し, 催涙ガスの使用は認められていない.) で対処できるようになった. 
 
-人を殺傷し得る武器の所持を禁止するExperimental Citiesにはふさわしくないように思える条例だが, 特別な許可を得た者以外がそうした武器を使用することは禁止されていることに違いはなく, “Charter of the Experimental Cities”には抵触しない.  実際にいくつかのExperimental Citiesでは同様の条例はすでにあり, Hanasaka Cityでも, “The Great Keep Arson”の後, 治安維持に対する市民の意識が高まり, トントン拍子に成立した. 
+人を殺傷し得る武器の所持を禁止するExperimental Citiesにはふさわしくないように思える条例だが, 特別な許可を得た者以外がそうした武器を使用することは禁止されていることに違いはなく, “Charter of the Experimental Cities”には抵触しない.  実際にいくつかのExperimental Citiesでは同様の条例はすでにあり, Hanasaka Cityでも, “The Great Keep Arson”の後, 治安維持に対する市民の意識が高まり, トントン拍子に発効した. 
 
 そしてこの条例は, スポーツ・プレイヤーであるFighterたちに, 犯罪組織との戦いへの門戸を開き, Fighterたちの生き方を大きく変えることになるのではないかと懸念された. 
 

@@ -50,7 +50,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 - **Citizens’ Deep Distrust of Human Judgment:** Citizens (“Hanafolk”) strongly believe that human political and judicial decisions are inherently biased, emotional, corruptible, and driven by self-interest. Thus, they reject traditional human rulers and place absolute trust in impartial AI systems.
 - **Specialized Sub-Systems (Primary Layer):** Daily legislative, judicial, and administrative tasks are executed by specialized, automated AI systems:
-    - **Politis (Legislative):** Automatically converts citizen feedback and voting results directly into executable software code (ordinances).
+    - **Politis (Legislative):** Forms a collective intent from citizens’ everyday opinions and turns it into executable code, without voting. Publishes readable ordinances translated from the code and invites public comments.
     - **Temis (Judicial):** An automated AI court system delivering binding legal rulings without human judges or lawyers.
     - **Vulcan (Transit):** A central AI that manages all public transportation, traffic signals, and autonomous road traffic.
     - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange. Also judges problem conduct that is not a crime and freezes accounts; its judgments can be challenged before Temis.
@@ -135,7 +135,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 The work answers six common fears about AI-led societies (details: [Core Concepts — Key Answers](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)):
 - **Freedom:** Delegating routine judgment removes needless burdens, while core life choices stay with each person.
-- **Democracy:** No parliament; Politis represents citizens continuously through feedback and direct votes on the platform.
+- **Democracy:** No parliament; no voting on laws. Politis listens to citizens every day and revises rules in real time.
 - **Privacy:** Data is visible to desire-free AI systems but shielded from human misuse.
 - **Inequality:** UBI, perishable money, public land, and renounced prior identities prevent large gaps by design.
 - **Human Value:** Humans are valued for doing and living (growing, building, caring), not for giving orders.

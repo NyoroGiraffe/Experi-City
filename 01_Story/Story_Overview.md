@@ -39,7 +39,7 @@ Part of the answer lies in what Hanasaka asks of humanity. To live in peace with
 | **Genre** | Science fiction (AI-governed society, fictional sport, mystery, human drama) |
 | **Setting** | Hanasaka, a near-future experimental city governed by the AI Flora |
 | **Main characters** | Akio, Keiko, Kasga, Flora |
-| **Themes** | [Human-AI coexistence](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#coexistence), [Narrative Happiness](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#narrative-happiness), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#judgment-delegation), [Equality](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#equality), democratic legitimacy |
+| **Themes** | [Human-AI coexistence](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#coexistence), [Narrative Happiness](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#narrative-happiness), [Judgment Delegation](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#judgment-delegation), [Equality](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#equality), [Democratic legitimacy](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html) |
 | **Length** | 3 Parts, 52 Chapters (Part 4 in progress) |
 | **Language** | Japanese, with English summaries for every chapter |
 | **License** | CC BY 4.0 (free to quote, translate, and adapt with credit to Nyoro Giraffe) |
@@ -268,7 +268,7 @@ Nyoro Giraffe
 - Unified the quotation marks and fixed typos in Chapters 1.1-1.7, 1.9, 1.10, 2.1-2.4, 2.6-2.12, 2.14-2.16 and 3.1-3.22.
 
 **Ver. 1.2.16:** January 2, 2027
-- Some changes to Chapter 2.15, where the health management system is now named Salus.
+- Some changes to Chapters 2.12, 2.13, 2.15, 2.16, 3.1 and 3.9.
 
 ---
 
