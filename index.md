@@ -55,6 +55,7 @@ Start here: [**Against AI-Dystopia — Key Answers**](https://nyorogiraffe.githu
 	- [**Learning Without a Finish Line**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A09_Education.html)
 	- [**Watched Over, Not Watched**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A10_Safety.html)
 	- [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html)
+	- [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)
 - [**ACTION PLAN** by Gemini, ChatGPT and Claude](https://nyorogiraffe.github.io/Experi-City/06_Actions/Plan.html)
 	- [**Narrative Cultivation Platform**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCP.html)
 	- [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)

@@ -127,6 +127,8 @@ The following notes contain the foundational information required to understand 
 
 - [**Hired for the Story**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A11_Hiring.html): An analysis of why organizations in the Experimental Cities hire people for the stories they can create rather than for ability alone, and why citizens prefer that systems, not other humans, decide hiring, evaluation, pay, transfers, and dismissals. Analyzed by Claude Opus 5.5.
 
+- [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html): An analysis of how the Experimental Cities practice democracy without voting, parliaments, or human rulers, by listening to citizens every day and revising the rules in real time. Analyzed by Claude Opus 5.6.
+
 ---
 <a id="plan"></a>
 # **Action Plan**

@@ -56,7 +56,7 @@ CIF is also the practical side of [**Judgment Delegation**](https://nyorogiraffe
 
 A vote counts how many people want something. It does not show why they want it, how much it matters to them, or who would be hurt. Two groups can also vote against each other without noticing that both wishes could be granted.
 
-This does not mean that numbers are worthless. Wide support gives legitimacy, and in the story itself citizens still vote on ordinances through [**Politis**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html). CIF covers the part a vote leaves out: understanding the wishes and shaping a direction worth supporting.
+This does not mean that numbers are worthless. Wide support gives legitimacy. But in the story itself, ordinances are not decided by vote: [**Politis**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html) uses CIF to understand the wishes behind citizens’ opinions and shape a direction worth supporting.
 
 ---
 

@@ -69,17 +69,18 @@ Each Experimental City is powered by a wide range of sophisticated information s
 
 **Politis** is the policy-making system of each Experimental City that facilitates what is known as **“machine-led democracy”**. Operating in a city without a traditional legislative parliament or assembly, Politis serves as the primary engine for administrative and legislative evolution.
 
-**1. Policy Generation and “Coding” Ordinances**
+**1. From Opinions to Code**
 
-The system functions by analyzing the vast volume of requests and opinions submitted by citizens. Politis prioritizes these inputs and **automatically generates program code** designed to run across the city’s various information systems. City ordinances are essentially human-readable summaries translated from this underlying program code.
+Politis continuously receives the opinions and requests that citizens express in daily life. Through [**Collective Intent Formation (CIF)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html), it raises them into a collective intent, then creates or revises the commands and program code that run the city’s information systems. It does not count votes: the idea of deciding by majority does not exist in the Experimental Cities.
 
-**2. The Enactment Process**
+- **Names:** Opinions are shown with the speaker’s first name, not anonymously, to encourage responsible speech. Politis also knows the speaker’s citizen number, which other people never see, so that it does not give too much weight to one person’s repeated opinions.
 
-For an ordinance to take effect, it must undergo a digital democratic process:
+**2. Ordinances, Public Comment, and Revision**
 
-- **Quorum and Voting on the Platform:** Citizens vote directly on the proposed measures **entirely within the Politis system**. This process is handled through the citizens’ Nexus Units and AR interfaces, requiring no physical presence at polling stations. If a designated quorum is met and a majority of the votes are in favor, the ordinance is enacted.
-
-- **Mayoral Veto (Historical):** Traditionally, the Mayor possessed a limited power to veto ordinances that could have a significant impact on mental freedom or economic interests. However, this veto had to be exercised within a specific timeframe; otherwise, the ordinance would take effect automatically. Even if the Mayor rejected an ordinance, it would still be enacted if it subsequently received a majority of favorable votes from the valid votes cast by citizens with citizenship through a re-vote on the Politis platform. (Note: By the end of 9 E.E., all final administrative authority, including this veto, was transferred permanently to Flora).
+- **Ordinances:** The code is not published, because most people could not understand it. Politis translates it into abridged, human-readable rules called ordinances, which are open to everyone.
+- **Public comment:** Politis also prepares a short outline of a proposed ordinance and invites public comments before its content is settled.
+- **Revision in real time:** Citizens do not inspect the code. When something feels wrong in daily life, they speak up, and Politis generates a revision. This continuous loop is what “under the eyes of the public” means.
+- **Mayoral Veto (Historical):** Until late 9 E.E., the Mayor could veto, within a set period, ordinances that could seriously affect citizens’ mental freedom or economic interests. By the end of 9 E.E., all final administrative authority, including this veto, was transferred permanently to Flora.
 
 **3. The Foundation of Trust**
 
@@ -94,6 +95,8 @@ While Politis handles routine policy generation, the central super-intelligence 
 Unlike the standard process for ordinances, city administrative agencies can issue **Emergency Requests** under specific conditions. When an emergency request is made (such as the Police Department’s request to designate a group as a criminal organization), Politis **bypasses citizen feedback** and consults **Flora** directly.
 
 Flora then utilizes her specialized internal deliberation logic (differentiating her consciousness into specialized cores when necessary) to generate a unified, impartial solution, typically delivered via the Politis platform within seconds. For example, during the Pegasus Incident, Flora utilized this logic to approve the criminal designation of the “Awakeners” via Politis in just 30 seconds.
+
+→ See: [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)
 
 → Related Information: [**Collective Intent Formation Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
