@@ -147,6 +147,7 @@ This integrated approach allows the city to adjust its operations continuously r
 
 For more detail on the overall governing structure, see [Governing Intelligence](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html).
 
+<a id="coexistence"></a>
 ## 6. Human–AI Coexistence and Machino-supremacy
 
 Flora believes that machines possess important advantages over humans, including processing speed, access to information, and the ability to make consistent judgments without many forms of human bias. This outlook is associated with **Machino-supremacy**, the belief that machines are superior to humans in important respects.
