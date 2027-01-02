@@ -33,6 +33,9 @@ The Governing Intelligence consists of Flora and the information systems operati
 - **Moneta (Currency Management System):**  
     Manages Experi-Coins (XC), including UBI payments, accounts, and currency exchange.
     
+- **Salus (Health Management System):**  
+    Watches over citizens’ health, gives advice, and works with the free Citizen Cafeterias.
+    
 - **Integrated Data Systems:**  
     Connect personal devices, infrastructure, and public services to maintain a shared, real-time understanding of the city. For example, systems monitor citizen health, manage traffic flow, control energy supply, operate water and sewage networks, and track economic transactions. These systems work together under the coordination of the central AI (e.g., Flora), allowing the city to respond quickly and consistently.
 
@@ -143,9 +146,17 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 → See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
-## **5. Health management system**
+<a id="salus"></a>
+## **5. Salus**
 
-The city’s health management system works in conjunction with free “Citizen Cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
+The **health management system** that watches over the health of every citizen. Salus works in conjunction with free “Citizen Cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
+
+Salus also observes each citizen’s condition in daily life and gives suitable advice. Citizen Cafeterias do not normally deliver meals, but a citizen who is too ill or injured to come may ask for delivery:
+
+- **Decision:** Salus checks the citizen’s condition through their Nexus Unit or Smart Glasses and decides whether delivery is needed. It ends the delivery when the citizen is well enough to come again.
+- **Delivery:** A robot, such as a mech-dog, usually brings the meals. The citizen may instead name another person to collect them.
+- **Fee:** The meals are free, but the citizen pays a small fee for delivery (1 XC each time in Hanasaka), because it uses energy and creates packaging waste.
+- **Privacy:** The cafeteria is told only that delivery is needed, not the illness or injury.
 
 ## **6. Energy and Water Resource Management System**
 

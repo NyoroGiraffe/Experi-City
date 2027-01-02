@@ -34,7 +34,7 @@ Because UBI provides basic living security directly to each individual, people d
 
 ### Reference Amounts
 
-Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
+Each city sets its own UBI. In [**Hanasaka City**](./HanasakaCity.md), every citizen receives **1,000 XC per month**, paid on the first day of each month. Children receive the same amount as adults, because the Charter guarantees UBI regardless of age. Each child has a separate account (see _Accounts of Children and Supported Adults_ below).
 
 The following figures are approximate guides to living costs in Hanasaka:
 
@@ -48,12 +48,17 @@ The following figures are approximate guides to living costs in Hanasaka:
 | Water and electricity | 40–50 XC per person per month |
 | City trains and buses | 1 XC per ride, up to 30 XC per month |
 | Citizen Cafeterias | Free for citizens, up to three meals a day |
+| Delivery from a Citizen Cafeteria | 1 XC per delivery, only when a citizen’s health requires it |
 | Meal at a private restaurant | 8–15 XC |
 | Tuition at an institution of higher education | 100–150 XC per month |
 | Basic healthcare | Free for citizens |
 | Pay for a regular job, in addition to UBI | 600–1,000 XC per month |
 
 Rent is based on floor area, at about 4 XC per square meter, and is adjusted by a factor of 0.8 to 1.3 for comfort. A citizen without a job can therefore pay for housing and daily needs from UBI alone and still have money left for hobbies, study, and time with others. Special allowances for dangerous or hard work are paid separately.
+
+Citizen Cafeterias do not deliver meals to everyone who would like it, because delivery creates packaging waste and uses energy for transport. They deliver only to citizens whose health keeps them from coming. The meal itself is still free, but the citizen pays a delivery fee of 1 XC that reflects the burden on the environment.
+
+→ See: [**Governing Intelligence / Salus**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#salus)
 
 ---
 

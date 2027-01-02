@@ -364,6 +364,16 @@ A fictional currency management system operating within the Governing Intelligen
 
 ---
 
+## Salus
+
+**Salus (Short)**: The system that watches over citizens’ health.
+
+A fictional health management system operating within the Governing Intelligence. It observes each citizen’s condition, gives suitable advice, and works with the free Citizen Cafeterias to provide balanced meals. It also decides when a citizen is too ill or injured to come and needs meals delivered.
+
+→ See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#salus)
+
+---
+
 ## IHE (Institutions of Higher Education)
 
 **IHE (Short)**: Low-cost schools open to citizens of any age after compulsory education, with no graduation.
