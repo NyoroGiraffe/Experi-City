@@ -122,6 +122,7 @@ The goal is not to eliminate ambition or differences in achievement. It is to pr
 
 ---
 
+<a id="equality"></a>
 ## 4. Citizenship, Identity, and New Elites
 
 ### Citizenship and Personal Identity
