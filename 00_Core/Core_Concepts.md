@@ -30,7 +30,7 @@ Six common concerns about AI and society, and how Experi-City answers them.
 | Theme | Concern | Answer | Related Concepts |
 |---|---|---|---|
 | **Freedom** | How can human freedom be preserved in an AI-governed society? | Freedom shifts from constant decisions to meaningful living. | [Freedom Reframing](#freedom-reframing), [Judgment Delegation](#judgment-delegation) |
-| **Democracy** | How can democracy evolve in an age of AI? | Democracy becomes continuous and system-driven, not periodic. | [Continuous Representation](#continuous-representation), [Politis](#politis) |
+| **Democracy** | How can democracy evolve in an age of AI? | Democracy becomes continuous and system-driven, not periodic. | [Continuous Representation](#continuous-representation), [No Human Rulers](#no-human-rulers), [Politis](#politis) |
 | **Privacy** | How can privacy and safety coexist in a highly connected society? | Privacy shifts from secrecy to protection from misuse. | [Privacy Reframing](#privacy-reframing), [Machine-Trusted Transparency](#machine-trusted-transparency), [Non-Inquiry](#principle-of-non-inquiry-into-origins) |
 | **Inequality** | What kinds of institutions can reduce inequality in an AI age? | Inequality is reduced by design, not fixed afterward. | [Equality](#equality), [Economic Circulation](#economic-circulation), [UBI](#ubi) |
 | **Human Value** | What gives human life meaning in an age of advanced AI? | Human value comes from action, not from giving orders. | [Human Value through Action](#human-value-through-action), [Narrative Happiness](#narrative-happiness) |
@@ -266,6 +266,20 @@ There is no parliament, and ordinances are not decided by vote. Politis continuo
 
 ---
 
+## No Human Rulers
+
+**No Human Rulers (Short)**: No person stands above another, so no person rules, not even one chosen fairly.
+
+Human mayors with limited power existed until the end of 9 E.E. Today, mayors chosen by lottery perform only ceremonial duties, and Flora makes final administrative decisions. Her rule has limits:
+
+- **It can be ended.** If the overwhelming majority of citizens wish it, Flora will stop.
+- **It cannot be bent.** While she is active, she governs by the Philosophy, and only the united will of the Flora sisters can amend the Charter. Even if every citizen wished it, they could not join a foreign war.
+- **Emergency powers expire.** Before a major battle, human officials gave Flora full powers for a fixed period that could not be extended, and she returned them afterward.
+
+→ See: [**Democracy Without Rulers**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)
+
+---
+
 ## Human Value through Action
 
 **Human Value (Short)**: People are valued for what they do and how they live, not for giving orders.
@@ -342,9 +356,11 @@ A governance model in which the Governing Intelligence manages the city based on
 
 ## Politis
 
-**Politis (Short)**: Policies generated as executable code from citizens’ intentions.
+**Politis (Short)**: Rules generated as executable code from citizens’ everyday opinions, without voting.
 
-A fictional policy-generation system operating within the Governing Intelligence that continuously collects citizens’ intentions and generates executable programs to operate the city. Laws are human-readable interpretations of these programs.
+A fictional policy-generation system operating within the Governing Intelligence. It continuously gathers citizens’ opinions, raises them into a collective intent through Collective Intent Formation (CIF), and creates or revises the code that operates the city. The code is not published. Ordinances are its open, human-readable translations, and those that affect daily life are refined after public comments. Opinions are shown with the speaker’s first name.
+
+→ See: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
 ---
 
