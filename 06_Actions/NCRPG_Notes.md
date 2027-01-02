@@ -9,10 +9,10 @@ tags:
 
 # **NCRPG Notes — Why the Rules Are the Way They Are**
 
-- Last Updated: December 28, 2026
+- Last Updated: January 2, 2027
 - Written by Claude Opus 5.6
 
-The [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html) holds all the rules needed to play. These notes explain the ideas behind those rules and connect them to the world of [**“Experi-City Hanasaka”**](https://nyorogiraffe.github.io/Experi-City/). They contain no rules. An AI Game Master (GM) does not need them during play, and changing them does not change the game.
+The [**NCRPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html) explains all the rules, and each scenario carries a short form of them. These notes explain the ideas behind those rules and connect them to the world of [**“Experi-City Hanasaka”**](https://nyorogiraffe.github.io/Experi-City/). They contain no rules. An AI Game Master (GM) does not need them during play, and changing them does not change the game.
 
 ---
 
@@ -43,7 +43,7 @@ The same idea appears in Flora herself. She creates conditions in which people c
 
 Many chat games stop after every small event and ask, “What do you do?” The Player then has to make one decision after another. In the Experimental Cities, **freedom means living well without needless burdens, not making every decision** ([**Freedom Reframing**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#freedom-reframing)). So the GM carries the story forward and asks only when the answer really belongs to the Player.
 
-The length of a beat, the limit on scene changes and new Characters, and the priority on the Player’s latest action came from test play. Without them, stories became hard to follow, or the Player’s own action was lost among other events.
+The length of a beat and the priority on the Player’s latest action came from test play. Without them, stories became hard to follow, or the Player’s own action was lost among other events. Beats are also shorter than they used to be, because every chat has a limit, and a story that is told more briefly can go on longer.
 
 ## A World That Does Not Wait
 
@@ -104,7 +104,7 @@ The NPCs’ numbers in NCRPG are of the first kind. They record how often someth
 - they are never shown to anyone in the world or used there as a reason;
 - no Reward can raise them. Trust grows only through what people have gone through together.
 
-The changes are kept in the same spirit. The Status Record has a field, People, that holds the event behind a change (“you brought the script two days in a row”), not a new number or a feeling (“she trusts you more”). A chat AI has no separate place to store changed numbers, and in a long game an NPC could slip back to how they were on the first day. A short list of facts prevents this, and it contains nothing the Player’s character has not seen or heard.
+The changes are kept in the same spirit. What is remembered is the event behind a change (“you brought the script two days in a row”), not a new number or a feeling (“she trusts you more”). When a long game moves to a new chat, the memo carries the important words and promises of the people, and it contains nothing the Player’s character has not seen or heard.
 
 For the same reason, scenarios avoid notes such as “when X happens, she says Y”. Flora and her systems would not hold data about people in that form. They would know what someone has tended to do so far, not a script for what comes next.
 
@@ -116,10 +116,20 @@ When Flora faces a difficult problem, she divides her thinking into three perspe
 
 # 5. Deciding Together
 
+## Why the Group Is Observed, and Not the Player
+
+Besides being a game, NCRPG is an experiment: how can many different wishes become one shared intent? Experience, money, goods, and strength were first added to the rules because they influence such a decision. But they were counted for each person, above all for the Player, and the records grew longer while saying little about the group.
+
+Now the numbers belong to the group. Its notebook holds what the group knows, what it has, how many people it has, how well they work together, and how much time is left. This is what a decision really depends on. Each person’s wishes stay out of the notebook. They are heard, not counted.
+
+There are only two numbers for people: how many they are, and how mature the group is. Their product, human power, decides the result of Work, but it stays hidden, because the Player should hear “we can’t do this with four” rather than see a score.
+
+## How It Connects to CIF
+
 NCRPG uses [**Collective Intent Formation (CIF)**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) for group decisions. The ideas behind it are explained in the [**CIF Notes**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Notes.html). Three points matter especially in a game:
 
 - **A game tests CIF.** A session is a simulation in which one can see whether CIF finds a direction that people can live with, and what happens afterward.
-- **Missing information becomes play.** When too little is known, CIF does not force a decision or end in a breakup. It asks for what is missing, and this becomes a Quest. The Player’s effort then feeds the decision without making the Player the judge.
+- **Missing information becomes play.** When too little is known, CIF does not force a decision or end in a breakup. It asks for what is missing, and this becomes a Quest. The Player’s effort then feeds the decision without making the Player the judge. It is also the only thing that stops a decision: a group with little money or few people still decides, only differently.
 - **The procedure stays hidden, but the reasons do not.** Hearing “the system has decided” would break the story. Hearing an NPC explain whose worry changed the plan makes the decision understandable. A decision people cannot understand is hard to trust, in a game or in a city.
 
 ---
@@ -128,25 +138,27 @@ NCRPG uses [**Collective Intent Formation (CIF)**](https://nyorogiraffe.github.i
 
 ## Why Work Matters
 
-Early versions of NCRPG leaned toward visiting people and gathering information. Tasks were added so that making, repairing, carrying, growing, and playing music would be just as central. As AI takes over fast, data-heavy decisions, human roles in the Experimental Cities move from deciding to doing: growing food, building, caring for others. A game about that future should make doing things interesting.
+Early versions of NCRPG leaned toward visiting people and gathering information. Work was added so that making, repairing, carrying, growing, and playing music would be just as central. As AI takes over fast, data-heavy decisions, human roles in the Experimental Cities move from deciding to doing: growing food, building, caring for others. A game about that future should make doing things interesting.
 
-## Why the Numbers Are Strict and Hidden
+## Why the Results Are Calculated
 
-An AI storyteller tends to let the Player succeed. Fixed numbers make the result depend on what was really prepared: tools, materials, helpers, experience. Good preparation then feels worthwhile, and failure is not the GM’s mood.
+An AI storyteller tends to let the Player succeed. A simple calculation makes the result depend on what the group has really done: how many people take part, how many days they have, and how much they have learned together. Good preparation then feels worthwhile, and failure is not the GM’s mood.
 
-They are hidden because the Player should look at the world, not at a score. “The rope is too thin, and we need two more people” is something one can act on inside the story.
+The calculation itself stays hidden, because the Player should look at the world. “The rope is too thin, and we need two more people” is something one can act on inside the story.
 
-## Why Experience Is Counted in Days
+## Why Maturity Grows by Sharing
 
-Everyone starts at zero, improves quickly at first, and then more slowly. Days of being taught count as much as days of work. This reflects [**Lifelong Learning**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#lifelong-learning) in the Experimental Cities, where work and learning mix throughout life and learning has no finish line.
+A group does not grow because one person gets better. It grows when people tell each other what they have experienced and found out, also when something went wrong. So maturity rises only when something is shared, and only when it helps to solve what the group is facing. This reflects [**Lifelong Learning**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#lifelong-learning) in the Experimental Cities, where work and learning mix throughout life and learning has no finish line.
+
+New people bring more hands at once, but the group then has to learn to work together again. Whether to gather many people quickly or to grow with those who are here is a real choice, and groups choose differently.
 
 ## Why There Are Limits
 
-What the Player writes is an attempt, not a result. If declaring something made it true, tools, help, and rewards would mean nothing, and other Characters could not decide for themselves. Time, money, and tiredness give weight to choices, as they do in life.
+What the Player writes is an attempt, not a result. If declaring something made it true, tools, help, and rewards would mean nothing, and other Characters could not decide for themselves. Time, distance, and money give weight to choices, as they do in life.
 
-## Why Money Arrives Every 30 Days
+## Why Money Belongs to the Group
 
-The Player always receives enough to live on, whatever they do. This is a simple form of the [**Universal Basic Income**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) of the Experimental Cities. When survival is secure, people can choose what to do because it matters to them, not only because they need the pay. For the same reason, everyday costs such as meals are not subtracted: money goes down only when the Player decides to spend it. The game keeps ordinary money, not the cities’ coins that expire, because each scenario has its own world and currency.
+Nobody in the game has a purse of their own. Ordinary food and lodging are always taken care of, whatever the Player does. This is a simple form of the [**Universal Basic Income**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html) of the Experimental Cities: when survival is secure, people can choose what to do because it matters to them. What is left is the money that the group uses for its aims, and everyone can see how each purchase and sale changes what the group can do. The game keeps ordinary money, not the cities’ coins that expire, because each scenario has its own world and currency.
 
 ## Why Social Rank Never Closes a Door
 
@@ -170,7 +182,7 @@ The [**Philosophy**](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Con
 - **When the story of “Experi-City Hanasaka” changes**, these notes may change. The rules can stay as they are if play still works.
 - These notes refer to rules by topic, not by section number, so that the rules can be renumbered freely.
 
-Any AI can run NCRPG if it follows the Framework, loads the scenario, and keeps the story consistent. Language, interface, and presentation may differ.
+Any AI can run NCRPG if it follows the directives in the scenario and keeps the story consistent. Language, interface, and presentation may differ.
 
 ---
 
