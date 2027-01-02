@@ -65,7 +65,8 @@ The main city systems under Flora’s direction are:
 - **Temis:** judicial decisions
 - **Vulcan:** traffic control
 - **Moneta:** management of Experi-Coins, including UBI payments, accounts, currency exchange, and account freezes for problem conduct that is not a crime
-- **Other systems:** health management, energy and water management, and crime prevention and anomaly detection
+- **Salus:** health management, including advice to citizens and suitable meals at Citizen Cafeterias
+- **Other systems:** energy and water management, and crime prevention and anomaly detection
 
 → Detailed Information: [**Governing Intelligence**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html)
 
@@ -179,6 +180,20 @@ In Experimental Cities, minors from outside the city who are in financial distre
 In Experimental Cities, the names of citizens and places are written in the alphabet and spelled the way they sound. Each spelling has only one reading, so people from any country, and AI systems, can read a name correctly. Citizens may therefore have to change the spelling used in their homeland.
 
 → See: [**Naming and Spelling Rules**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/Naming.html)
+
+## **15. Citizen Cafeterias**
+
+Income alone does not guarantee a healthy diet, because some people spend little on food or eat only what they like. Experimental Cities therefore run **Citizen Cafeterias**, often called “**Citi-Cafe**,” in addition to paying UBI.
+
+- **Free meals:** Every citizen may eat there free of charge, up to three times a day. Hanasaka City has about 160 cafeterias, open from 6:00 to 20:00.
+- **Meals suited to each person:** The cafeteria reads the micro-chip in the citizen’s hand, and the health management system “Salus” offers balanced meals suited to that person’s health. Choices and portions are limited, and alcohol is not served.
+- **Local food:** In Hanasaka, about 80 percent of the ingredients are produced in the city, which keeps transport costs low. Robots do the cooking.
+- **Delivery only when needed:** As a rule, meals are not delivered, because delivery creates packaging waste and uses energy. If Salus judges that a citizen is too ill or injured to come, a robot such as a mech-dog, or a person the citizen names, brings the meals. The meals stay free, but the citizen pays a small delivery fee (1 XC in Hanasaka).
+- **Private restaurants:** People who want other food or drink can pay for it at private restaurants, so the two exist side by side.
+
+→ See: [**UBI and Perishable Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/UBI.html)
+
+→ See: [**Governing Intelligence / Salus**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/GovIntel.html#salus)
 
 ---
 <a id="defense"></a>
