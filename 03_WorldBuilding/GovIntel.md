@@ -143,9 +143,17 @@ The **currency management system** that administers Experi-Coins (XC). Moneta op
 
 → See: [**Experi-Coins and Foreign Currency**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ForeignCurrency.html)
 
+<a id="health-management"></a>
 ## **5. Health management system**
 
 The city’s health management system works in conjunction with free “Citizen Cafeterias” located throughout the city to identify microchips implanted in individual citizens’ hands, providing nutritionally balanced meals tailored to each person’s health condition and managing and controlling their monthly food consumption.
+
+The system also observes each citizen’s condition in daily life and gives suitable advice. Citizen Cafeterias do not normally deliver meals, but a citizen who is too ill or injured to come may ask for delivery:
+
+- **Decision:** The system checks the citizen’s condition through their Nexus Unit or Smart Glasses and decides whether delivery is needed. It ends the delivery when the citizen is well enough to come again.
+- **Delivery:** A robot, such as a mech-dog, usually brings the meals. The citizen may instead name another person to collect them.
+- **Fee:** The meals are free, but the citizen pays a small fee for delivery, because it uses energy and creates packaging waste.
+- **Privacy:** The cafeteria is told only that delivery is needed, not the illness or injury.
 
 ## **6. Energy and Water Resource Management System**
 
