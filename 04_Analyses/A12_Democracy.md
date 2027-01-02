@@ -97,7 +97,7 @@ The system that does this work is **Politis**. Its process can be described in f
 2. **Forming an intent.** Through CIF, it raises those scattered voices into a collective intent.
 3. **Writing the rule.** It creates or revises the commands and program code that run the city’s information systems. In this city, the code is the law in action.
 4. **Translating.** Code means little to most people, and it is not published. Politis therefore writes an abridged, human-readable version, called an **ordinance**, which is open to everyone.
-5. **Asking again.** It also prepares a still shorter outline and invites public comments.
+5. **Asking again.** If an ordinance affects citizens’ daily lives, Politis also prepares a still shorter outline and invites public comments for a set period. Even people who are not citizens may comment. Politis then refines the ordinance and puts it into effect.
 
 ### 3-2. Checking by living
 
@@ -129,7 +129,7 @@ Politis itself knows more. It records the speaker’s citizen number, which othe
 
 ### 4-1. The last mayors with power
 
-The cities did not start out this way. Hanasaka, the city in which the story is set, had human mayors with real authority. By the ninth year, little of it remained: chiefly a limited right to reject proposals that could seriously affect citizens’ freedom or economic interests.
+The cities did not start out this way. Hanasaka, the city in which the story is set, had human mayors with real authority. By the ninth year, little of it remained: chiefly a limited right to veto ordinances that could seriously affect citizens’ freedom or economic interests. Even then, a veto only made Politis think again. If many citizens repeated their support, Politis could tell the mayor that it had reconsidered and would not change its mind (Chapter 2.12).
 
 Even that small power caused trouble. One mayor used it again and again to show that he still mattered. Some citizens rallied behind him, fearing that a popular singer with no official post was becoming the city’s real leader. The office did little to improve policy, but it gave people something to fight over.
 

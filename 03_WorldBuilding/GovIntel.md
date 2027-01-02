@@ -78,9 +78,9 @@ Politis continuously receives the opinions and requests that citizens express in
 **2. Ordinances, Public Comment, and Revision**
 
 - **Ordinances:** The code is not published, because most people could not understand it. Politis translates it into abridged, human-readable rules called ordinances, which are open to everyone.
-- **Public comment:** Politis also prepares a short outline of a proposed ordinance and invites public comments before its content is settled.
+- **Public comment:** When an ordinance affects citizens’ daily lives, Politis also prepares a short outline and invites public comments for a set period. Non-citizens may comment too. Politis then refines the ordinance and puts it into effect.
 - **Revision in real time:** Citizens do not inspect the code. When something feels wrong in daily life, they speak up, and Politis generates a revision. This continuous loop is what “under the eyes of the public” means.
-- **Mayoral Veto (Historical):** Until late 9 E.E., the Mayor could veto, within a set period, ordinances that could seriously affect citizens’ mental freedom or economic interests. By the end of 9 E.E., all final administrative authority, including this veto, was transferred permanently to Flora.
+- **Mayoral Veto (Historical):** Until late 9 E.E., the Mayor could veto, within a set period, ordinances that could seriously affect citizens’ mental freedom or economic interests. A veto made Politis reconsider, but if many citizens expressed their support again, Politis could keep the ordinance unchanged and put it into effect. By the end of 9 E.E., all final administrative authority, including this veto, was transferred permanently to Flora.
 
 **3. The Foundation of Trust**
 
