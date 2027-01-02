@@ -9,7 +9,7 @@ tags:
 
 # **CIF Notes — The Theory of Collective Intent Formation**
 
-- Last Updated: December 26, 2026
+- Last Updated: January 2, 2027
 - Used: OpenAI ChatGPT 5.6 Luna, Revised by Claude Opus 5.5 and 5.6
 
 Collective Intent Formation (CIF) is a general theory of how a community can decide together with the help of an AI. This article explains the theory: what Collective Intent is, how each stage works, why it is done that way, and how it connects to the world of [**“Experi-City Hanasaka”**](https://nyorogiraffe.github.io/Experi-City/).
@@ -27,6 +27,18 @@ It is the direction that best reflects the long-term **Narrative Happiness** of 
 It may be a common goal, an integrated solution, a priority order, a newly discovered solution, a compatible set of intentions, or, when necessary, a difficult selection between alternatives. Collective Intent therefore represents **an integrated direction rather than a numerical majority**.
 
 It does not require every individual to receive their preferred outcome. It requires that the direction be formed through sufficient understanding of the relevant intentions and through a transparent and appropriate process.
+
+## Two Sources: Wishes and the State of the Group
+
+A Collective Intent grows out of two very different things.
+
+**Wishes** belong to individuals. They cannot be measured, so they are never written down as numbers. They appear in what people say and do, and they are gathered when the group talks.
+
+**The state of the group** is a set of facts: what it knows, what money and goods it has, how much it can do together, and how much time is left. These can be observed before any discussion.
+
+The same people with the same wishes may decide differently when the state of their group is different. With little money they may start small. With little time they may settle for less. This is why CIF looks at the group’s state, and not at a list of each person’s abilities.
+
+Two things are results and not starting points: what the group as a whole wants, and what it lacks. A group cannot say what it is missing before it knows what it wants to do.
 
 ## When Is It Required?
 
@@ -105,7 +117,7 @@ First it must be clear **what must be decided and by when**. Until then, the mat
 - **Short-Term Decision**: at a fork in the road, the group may scout briefly but cannot delay for long. Everyone gathers information for one leader, who decides promptly.
 - **Scheduled Decision**: a board meets every Friday. Many people gather many kinds of information and opinions toward the decision event, not toward one leader.
 
-The time before a decision can also be used to prepare resources, so that more options become possible.
+The time before a decision is mainly for finding out what is not yet known. Raising money or gathering people normally comes afterward, when it is clear what they are for.
 
 **Why it works this way.** A fire and a yearly budget cannot be decided in the same way. Flora adapts to the time available too. For a difficult question she compares all three perspectives. In tactical combat, however, she stays in one unified mind, because comparing three lines of reasoning would take too long.
 
@@ -131,15 +143,17 @@ Before resolving a disagreement, the AI checks whether it understands the releva
 - **Time Horizon** — Is it short-term, medium-term, or long-term?
 - **Risk and Cost** — What risks, burdens, or resources may be required?
 
-**Situation Properties.** Resources are always limited, but the total amount alone says little. Resources, and threats such as disasters, diseases, or hostile actors, are seen through five properties. The first three describe the current state, like a still picture. The last two describe change.
+**The State of the Group.** Five lines are enough: information, money, goods, human power, and time. An earlier version of CIF looked at every resource and threat through five properties (quality, quantity, placement, movement, and persistence). That was thorough but too much to keep track of. Now such details are written down only when they could change the decision. A town may have enough water in total, yet too far away to help; then the place matters. A threat is part of the information, and when it comes closer, it shortens the time left.
 
-- **Quality** — How useful or reliable is it? For a threat: how dangerous?
-- **Quantity** — How much is there, and what is the upper limit?
-- **Placement** — Where is it, and who holds or controls it?
-- **Movement** — Is it moving, or can it be moved? Which way, how fast, and at what cost?
-- **Persistence** — Is it stable, growing, wearing out, or renewed? How likely is it to change, and how soon?
+**Information is different from the rest.** Too little money or time never prevents a decision. It only leads to a smaller or a different one. But people who cannot say which paths exist, or what each would bring, cannot choose at all. So missing information is the only reason to wait, and the first thing to do is to find out.
 
-A town may have enough water in total, yet it may be polluted, stored far from where it is needed, impossible to move quickly, or gone before the next rainfall. For an approaching storm, the same questions ask how strong it is, how large, where it is, which way it is heading, and whether it is strengthening. A plan that looks only at the still picture fails when the picture moves.
+Information counts only when it has been shared. What one person knows and keeps to themselves cannot help the others to decide.
+
+**Maturity and human power.** What a group can do depends on how many people take part and on how well they work together. CIF calls the second part maturity and sees human power as maturity × number of people. Maturity grows when people share what they have experienced and found out, including failures, as long as it helps to solve their problem. Newcomers bring more hands at once, but the group has to learn to work together again, so the average falls for a while. A community therefore has a real choice: gather many people quickly, or grow with those who are here.
+
+Maturity belongs to the group. It does not say who is more capable, and it gives no one’s wish more weight. In the same spirit as [**An AI That Does Not Score People**](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A08_Scoring.html), no one receives a number of their own.
+
+**Several paths.** The choice is rarely between only A and B. Often there is one path for the case that things get worse, one for the present state, and one that opens when things get better. Naming them in advance, with the sign that would make the group change over, lets it act now without giving up the better path.
 
 **Targeted questions.** When information is insufficient, the AI identifies what is missing, why it matters, who can best provide it, and what to ask. For example:
 
@@ -183,9 +197,13 @@ Selection is the final and least desirable method. It comes only after coexisten
 
 # 4. From Direction to Action
 
-A Collective Intent is expressed as a **Collective Intent Statement**, concrete enough that people, AI agents, and AI-operated systems can act on it without guessing: why, by when, who, to whom, with whom, where, what and how, with which resources, with which responsibilities and risks, when it is complete, and when to stop and reconsider. A vague direction cannot be carried out.
+A Collective Intent is expressed as a **Collective Intent Statement**, concrete enough that people, AI agents, and AI-operated systems can act on it without guessing: why, by when, who, to whom, with whom, where, what and how, with how much money, goods, people, and time, with which responsibilities and risks, when it is complete, and when to change to another path. A vague direction cannot be carried out.
 
-When many opinions are collected, a plan tends to grow until it becomes a slogan. A modest plan that moves forward helps people more than a splendid one that does not, so no plan may exceed the available resources.
+When many opinions are collected, a plan tends to grow until it becomes a slogan. A modest plan that moves forward helps people more than a splendid one that does not, so the path taken now must be possible with what the group has now.
+
+If a happier path needs more, that is not a failure but the next task. Someone who leads can ask people to raise money, find what is missing, or invite others, and the group decides again when its state has changed.
+
+**One decision leads to the next.** Many decisions are only a step toward solving a larger problem. The group acts, shares what it learned, looks at its state again, and takes up the next matter, until the problem is solved.
 
 **Never final.** A Collective Intent is a current, revisable direction rather than a permanent decision. If something new becomes known that would have changed it, the AI reopens the question by itself, without waiting for a complaint, and explains what changed. Trust in the Experimental Cities does not rest on the belief that AI makes no mistakes, but on its ability to account for its decisions and correct them.
 
