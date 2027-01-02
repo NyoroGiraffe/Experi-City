@@ -88,7 +88,7 @@ It is not enough when something important is unknown, ambiguous, or only assumed
 
 ### Finding the Paths
 
-Before Stage 3, name the **paths that are possible in the present state of the group**, two or more, and often three: for example, one for the case that things get worse, one for things as they are, and one that becomes possible if they get better. Stages 3 to 6 compare these paths with the wishes.
+Before Stage 3, look at the present state of the group and name the **possible paths**, two or more, and often three: for example, one for the case that things get worse, one for things as they are, and one that becomes possible if they get better. Stages 3 to 6 compare these paths with the wishes.
 
 ### Stage 3 — Parallel: Can They Coexist?
 
