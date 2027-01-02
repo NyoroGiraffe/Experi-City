@@ -268,8 +268,7 @@ Nyoro Giraffe
 - Unified the quotation marks and fixed typos in Chapters 1.1-1.7, 1.9, 1.10, 2.1-2.4, 2.6-2.12, 2.14-2.16 and 3.1-3.22.
 
 **Ver. 1.2.16:** January 2, 2027
-- Some changes to Chapter 2.15, where the health management system is now named Salus.
-- Some changes to Chapters 2.12, 2.13, 2.16, 3.1 and 3.9. Ordinances are no longer decided by vote: Politis drafts them and finalizes them after public comments.
+- Some changes to Chapters 2.12, 2.13, 2.15, 2.16, 3.1 and 3.9.
 
 ---
 
