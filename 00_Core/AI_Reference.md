@@ -50,13 +50,14 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 - **Citizens’ Deep Distrust of Human Judgment:** Citizens (“Hanafolk”) strongly believe that human political and judicial decisions are inherently biased, emotional, corruptible, and driven by self-interest. Thus, they reject traditional human rulers and place absolute trust in impartial AI systems.
 - **Specialized Sub-Systems (Primary Layer):** Daily legislative, judicial, and administrative tasks are executed by specialized, automated AI systems:
-    - **Politis (Legislative):** Forms a collective intent from citizens’ everyday opinions and turns it into executable code, without voting. Publishes readable ordinances translated from the code and invites public comments.
+    - **Politis (Legislative):** Forms a collective intent from citizens’ everyday opinions through Collective Intent Formation (CIF) and turns it into executable code, without voting. The code is not published; readable ordinances translated from it are. Ordinances that affect daily life are refined after public comments, which non-citizens may also submit. Opinions are shown with the speaker’s first name; only Politis knows the citizen number.
     - **Temis (Judicial):** An automated AI court system delivering binding legal rulings without human judges or lawyers.
     - **Vulcan (Transit):** A central AI that manages all public transportation, traffic signals, and autonomous road traffic.
     - **Moneta (Currency):** Manages Experi-Coins, including UBI payments, accounts, expiry, and currency exchange. Also judges problem conduct that is not a crime and freezes accounts; its judgments can be challenged before Temis.
     - **Salus (Health):** The health management system. Watches over citizens’ health, gives advice, chooses suitable meals at Citizen Cafeterias, and decides who needs meal delivery.
     - **City Office Systems:** Automated digital operations handling welfare, resource management, and public services.
 - **Governing Intelligence Flora (Super-Intelligence Layer):** Flora sits at the top of this digital hierarchy as the overarching super-intelligence. While sub-systems independently process routine tasks, they consult Flora whenever encountering complex ethical dilemmas, legal gray areas, or emergencies exceeding standard protocols.
+- **Limits on Flora’s Rule:** Flora will stop if the overwhelming majority of citizens wish it. While active, she governs by the Philosophy, and citizens cannot make her set it aside (for example, to join a foreign war). Only the united will of the Flora sisters can amend the Charter. Before the battle of November 9, 9 E.E., human officials gave her full powers for a fixed period that could not be extended, and she returned them afterward.
 - **Ceremonial Mayor:** After the 3rd Mayor’s assassination, citizens stripped the office of administrative power, transferring it permanently to Flora. The Mayor is now a purely ceremonial role selected from ordinary citizens by monthly lottery. Five are chosen each month for a 50-day term, and anyone chosen may decline.
 
 #### **4. Geography & Key Neighborhoods**
@@ -135,7 +136,7 @@ _This document provides a comprehensive structural reference for Experi-City Han
 
 The work answers six common fears about AI-led societies (details: [Core Concepts — Key Answers](https://nyorogiraffe.github.io/Experi-City/00_Core/Core_Concepts.html#AAD)):
 - **Freedom:** Delegating routine judgment removes needless burdens, while core life choices stay with each person.
-- **Democracy:** No parliament; no voting on laws. Politis listens to citizens every day and revises rules in real time.
+- **Democracy:** No parliament, no voting on laws, and no human rulers. Politis listens to citizens every day and revises rules in real time (details: [Democracy Without Rulers](https://nyorogiraffe.github.io/Experi-City/04_Analyses/A12_Democracy.html)).
 - **Privacy:** Data is visible to desire-free AI systems but shielded from human misuse.
 - **Inequality:** UBI, perishable money, public land, and renounced prior identities prevent large gaps by design.
 - **Human Value:** Humans are valued for doing and living (growing, building, caring), not for giving orders.
